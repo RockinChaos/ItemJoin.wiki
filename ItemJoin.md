@@ -1,0 +1,48 @@
+![](https://i.imgur.com/oQ5d9NF.png)
+
+<p align="center">
+  Welcome to ItemJoin's Wiki!<br>
+  Here you will find full documentation on ItemJoin<br>
+</p>
+
+
+
+## Introduction
+* [Getting Started](https://www.spigotmc.org/wiki/learning-the-items-yml/) - General tips for how to use ItemJoin, this includes questions users ask the most.
+* [Commands and Permissions](https://www.spigotmc.org/wiki/commands-and-permissions/) - The list of commands and permissions that exist within ItemJoin, including detailed explanations of what they are used for.
+
+## Video Help
+* If you need some help and are too lazy to read like I am or you are unable to find what is wrong with your plugin setup, refer to these great lists of videos!
+
+<p align="center">
+  <b>English</b><br>
+</p>
+
+[![](http://img.youtube.com/vi/qNsUj5qJMJc/0.jpg)](http://www.youtube.com/watch?v=qNsUj5qJMJc "")
+[![](http://img.youtube.com/vi/jEF6H_H5g_w/0.jpg)](http://www.youtube.com/watch?v=jEF6H_H5g_w "")
+[![](http://img.youtube.com/vi/pBpvsSK7O2U/0.jpg)](http://www.youtube.com/watch?v=pBpvsSK7O2U "")
+[![](http://img.youtube.com/vi/LkJMuLxWNjI/0.jpg)](http://www.youtube.com/watch?v=LkJMuLxWNjI "")
+
+<p align="center">
+  <b>Italian</b><br>
+</p>
+
+[![](http://img.youtube.com/vi/DV0urQaeO44/0.jpg)](http://www.youtube.com/watch?v=DV0urQaeO44 "")
+
+## Configs
+* [Configurations](https://www.spigotmc.org/wiki/configurations/) - More in-depth explanations on how to configure each YAML file.
+* [API / Hooks](https://www.spigotmc.org/wiki/api-hooks/) - How to take advantage of hooking into other plugins and what each one can do to make your experience with ItemJoin even better.
+
+## Info
+* [Resolution Center](https://www.spigotmc.org/wiki/resolution-center/) - If you need help, see this list of common problems users run into while using ItemJoin and see the provided resolutions.
+* [Recent Changes](https://www.spigotmc.org/wiki/recent-changes/) - If you want to know what's happening next or are interested in new changes with ItemJoin.
+* [DevLog](https://www.spigotmc.org/wiki/devlog/) - If you want to know what's happening in the most recent snapshots that have been released and what's to come for this next official update with ItemJoin.
+* [Dye Color Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) - List of dye colors you can use.
+* [Sound Effect Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) - List of effects you can use.
+* [Potion Effect Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) - List of effects you can use.
+* [Enchant Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html) - List of enchants you can use.
+* [Material Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) - List of material id's you can use.
+* [Pattern Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) - List of patterns used for custom banners.
+* [FireworkEffect Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html) - List of shapes that custom fireworks explode into.
+* [Legacy Java Docs](https://www.craftationgaming.com/javadocs) - Here you can find certain dye colors, sounds, potions, etc.. that are specific to your version of Minecraft. Useful when spigot changes their existing java docs to show only the latest released version of Minecraft.
+   
