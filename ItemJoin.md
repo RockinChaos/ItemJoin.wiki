@@ -5,8 +5,6 @@
   Here you will find full documentation on ItemJoin<br>
 </p>
 
-
-
 ## Introduction
 * [Getting Started](https://www.spigotmc.org/wiki/learning-the-items-yml/) - General tips for how to use ItemJoin, this includes questions users ask the most.
 * [Commands and Permissions](https://www.spigotmc.org/wiki/commands-and-permissions/) - The list of commands and permissions that exist within ItemJoin, including detailed explanations of what they are used for.
