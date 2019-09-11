@@ -11,7 +11,8 @@
 
 ## Video Help
 * If you need some help and are too lazy to read like I am or you are unable to find what is wrong with your plugin setup, refer to these great lists of videos!
-
+<details>
+  <summary> Click to View<p align="center"><b>English Video(s)</b></p></summary>
 <p align="center">
   <b>English</b><br>
 </p>
@@ -20,12 +21,16 @@
 [![](http://img.youtube.com/vi/jEF6H_H5g_w/0.jpg)](http://www.youtube.com/watch?v=jEF6H_H5g_w "")
 [![](http://img.youtube.com/vi/pBpvsSK7O2U/0.jpg)](http://www.youtube.com/watch?v=pBpvsSK7O2U "")
 [![](http://img.youtube.com/vi/LkJMuLxWNjI/0.jpg)](http://www.youtube.com/watch?v=LkJMuLxWNjI "")
+</details>
 
+<details>
+  <summary> Click to View<p align="center"><b>Italian Video(s)</b></p></summary>
 <p align="center">
   <b>Italian</b><br>
 </p>
 
 [![](http://img.youtube.com/vi/DV0urQaeO44/0.jpg)](http://www.youtube.com/watch?v=DV0urQaeO44 "")
+</details>
 
 ## Configs
 * [Configurations](https://www.spigotmc.org/wiki/configurations/) - More in-depth explanations on how to configure each YAML file.
