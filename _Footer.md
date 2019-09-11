@@ -1,4 +1,5 @@
-[<img src="https://i.imgur.com/WR5dVKN.png">](https://discord.gg/D5FnJ7C)[<img src="https://i.imgur.com/CYWBKxL.png">](http://ci.craftationgaming.com/)
+![](https://i.imgur.com/ZvI0r5Z.png)[<img src="https://i.imgur.com/WR5dVKN.png">](https://discord.gg/D5FnJ7C)[<img src="https://i.imgur.com/CYWBKxL.png">](http://ci.craftationgaming.com/)
+
 
 <p align="center">
   Please see the <a href="https://www.spigotmc.org/wiki/itemjoin/">documentation</a> page if you need any help with these new updates!<br>
