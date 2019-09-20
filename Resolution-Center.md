@@ -65,7 +65,7 @@ If you need other extensions just look through the list `/papi ecloud list all`.
 
 
 ### Chest Commands GUI Issues
-<b>Scenario:</b> I am having issues with Chest Commands GUI.
+<b>Scenario:</b> I am having issues with [Chest Commands GUI](https://dev.bukkit.org/projects/chest-commands).
 Example; I have a custom command bound to a menu but when I execute the command using an ItemJoin item it says `unknown command!`
 
 The best way I can explain it is the custom commands that are registered from his plugin are not real. They are ghost commands that are registered after ALL of your plugins are done being enabled. Therefore we cannot grab the command or communicate with it in any way.
@@ -94,7 +94,7 @@ If you still don't understand or need more help on this issue? See this complete
 
 
 ### MyCommand Issues
-<b>Scenario:</b> I am having issues with MyCommand.
+<b>Scenario:</b> I am having issues with [MyCommand](https://www.spigotmc.org/resources/mycommand.22272/).
 Example; I have created a custom command but when I execute the command using an ItemJoin item it says unknown command!
 
 MyCommand has implemented a way for other plugins to use their commands via raw commands.
@@ -130,4 +130,4 @@ So basically console: mycmd-runas player %player% /putcommandhere
 
 
 ### I Need Help
-If your issue is not listed please send me a direct message or open a bug report on ItemJoin's Github Repository and I will get back to you ASAP. If you need to get a hold of me quickly, feel free to join the Discord Server!
+If your issue is not listed please send me a direct message or open a bug report on [ItemJoin's Github Repository](https://github.com/RockinChaos/ItemJoin/issues) and I will get back to you ASAP. If you need to get a hold of me quickly, feel free to join the [Discord Server](https://discord.gg/D5FnJ7C)!
