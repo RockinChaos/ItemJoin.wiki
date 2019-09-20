@@ -12,6 +12,7 @@ If you open a bug report I will work to resolve it and get back to you ASAP.<br>
 
 ### Item Permissions
 <b>Scenario:</b> I installed the plugin but I am not receiving any of the items.
+
 Example; De-oped players or players with the default permissions plugin group rank, do not get the items when they join but oped players do.
 
 This is happening because you didn't set up the permissions correctly. If you have a permissions-node defined under the items you must use that permission in the permissions group. Otherwise, you have to use one of the two default permissions;
@@ -38,6 +39,7 @@ This is because of java restrictions and hopefully will change in the future. So
 
 ### Config File(s) Resetting, Not Saving
 <b>Scenario:</b> I modified one of my config files, but it keeps resetting itself.
+
 Example; I have added new items to my items.yml or removed some of the default items from the items.yml and it is causing my items to not save. It resets itself back to the default items.yml and a new one is generated with numbers.
 
 This is because, when you modified the config file, you lost some spacing; "Correct Structure". YAML files are very, very specific and if there is a single missed space it won't be happy and it will throw a lot of error codes.
@@ -53,6 +55,7 @@ Then click Validate and it will tell you exactly where the issue exists.
 
 ### Placeholder Issues
 <b>Scenario:</b> I am having issues with PlaceholderAPI and placeholders not formatting correctly.
+
 Example; I have a problem with placeholders, My PlaceholderAPI is up to date, as well as ItemJoin and this is what I see;
 
 
@@ -66,6 +69,7 @@ If you need other extensions just look through the list `/papi ecloud list all`.
 
 ### Chest Commands GUI Issues
 <b>Scenario:</b> I am having issues with [Chest Commands GUI](https://dev.bukkit.org/projects/chest-commands).
+
 Example; I have a custom command bound to a menu but when I execute the command using an ItemJoin item it says `unknown command!`
 
 The best way I can explain it is the custom commands that are registered from his plugin are not real. They are ghost commands that are registered after ALL of your plugins are done being enabled. Therefore we cannot grab the command or communicate with it in any way.
@@ -95,6 +99,7 @@ If you still don't understand or need more help on this issue? See this complete
 
 ### MyCommand Issues
 <b>Scenario:</b> I am having issues with [MyCommand](https://www.spigotmc.org/resources/mycommand.22272/).
+
 Example; I have created a custom command but when I execute the command using an ItemJoin item it says unknown command!
 
 MyCommand has implemented a way for other plugins to use their commands via raw commands.
