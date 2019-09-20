@@ -14,7 +14,6 @@ Here you will find full documentation on ItemJoin<br>
 <details>
   <summary> Click to View<p align="center"><b>English Video(s)</b></p></summary>
 <p align="center">
-  <b>English</b><br>
 
 [![](http://img.youtube.com/vi/qNsUj5qJMJc/0.jpg)](http://www.youtube.com/watch?v=qNsUj5qJMJc "")
 
@@ -28,7 +27,6 @@ Here you will find full documentation on ItemJoin<br>
 <details>
   <summary> Click to View<p align="center"><b>Italian Video(s)</b></p></summary>
 <p align="center">
-  <b>Italian</b><br>
 
 [![](http://img.youtube.com/vi/DV0urQaeO44/0.jpg)](http://www.youtube.com/watch?v=DV0urQaeO44 "")
 </p></details>
