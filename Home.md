@@ -1,8 +1,8 @@
 ![](https://i.imgur.com/oQ5d9NF.png)
 
 <p align="center">
-  Welcome to ItemJoin's Wiki!<br>
-  Here you will find full documentation on ItemJoin<br>
+ Welcome to ItemJoin's Wiki!<br>
+Here you will find full documentation on ItemJoin<br>
 </p>
 
 ## Introduction
