@@ -5,12 +5,13 @@ Bugs or issues left in a review will not be answered.<br>
 If you open a bug report I will work to resolve it and get back to you ASAP.<br>
 
 ![](https://i.imgur.com/GiyZu8u.png)<br>
-![](https://i.imgur.com/IZxUo8o.png)<br>
+
+---
 </p>
 
 
 
-### Item Permissions
+## > Item Permissions
 <b>Scenario:</b> I installed the plugin but I am not receiving any of the items.
 
 Example; De-oped players or players with the default permissions plugin group rank, do not get the items when they join but oped players do.
@@ -37,7 +38,7 @@ This is because of java restrictions and hopefully will change in the future. So
 
 
 
-### Config File(s) Resetting, Not Saving
+## > Config File(s) Resetting, Not Saving
 <b>Scenario:</b> I modified one of my config files, but it keeps resetting itself.
 
 Example; I have added new items to my items.yml or removed some of the default items from the items.yml and it is causing my items to not save. It resets itself back to the default items.yml and a new one is generated with numbers.
@@ -53,7 +54,7 @@ Then click Validate and it will tell you exactly where the issue exists.
 
 
 
-### Placeholder Issues
+## > Placeholder Issues
 <b>Scenario:</b> I am having issues with PlaceholderAPI and placeholders not formatting correctly.
 
 Example; I have a problem with placeholders, My PlaceholderAPI is up to date, as well as ItemJoin and this is what I see;
@@ -67,7 +68,7 @@ If you need other extensions just look through the list `/papi ecloud list all`.
 
 
 
-### Chest Commands GUI Issues
+## > Chest Commands GUI Issues
 <b>Scenario:</b> I am having issues with [Chest Commands GUI](https://dev.bukkit.org/projects/chest-commands).
 
 Example; I have a custom command bound to a menu but when I execute the command using an ItemJoin item it says `unknown command!`
@@ -97,7 +98,7 @@ If you still don't understand or need more help on this issue? See this complete
 
 
 
-### MyCommand Issues
+## > MyCommand Issues
 <b>Scenario:</b> I am having issues with [MyCommand](https://www.spigotmc.org/resources/mycommand.22272/).
 
 Example; I have created a custom command but when I execute the command using an ItemJoin item it says unknown command!
@@ -134,5 +135,5 @@ So basically console: mycmd-runas player %player% /putcommandhere
 
 
 
-### I Need Help
+## > I Need Help
 If your issue is not listed please send me a direct message or open a bug report on [ItemJoin's Github Repository](https://github.com/RockinChaos/ItemJoin/issues) and I will get back to you ASAP. If you need to get a hold of me quickly, feel free to join the [Discord Server](https://discord.gg/D5FnJ7C)!
