@@ -1,8 +1,12 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 
-If you have any questions about anything feel free to send me a [Direct Message](https://www.spigotmc.org/conversations/add?to=RockinChaos).
+<p align="center">
+If you have any questions about anything feel free to contact me through spigot or join our discord server!<br>
+All plugins listed below are optional and are NOT required, ItemJoin has absolutely no required dependencies and can run independently.<br>
+</p>
 
 ---
+
 
 ## ItemJoin's Custom API?
 ItemJoin does in-fact allow other plugins to hook into it if needed. All API options are located under `me.RockinChaos.itemjoin.api.ItemJoinAPI`. There is currently only one method; `me.RockinChaos.itemjoin.api.ItemJoinAPI.getItems(player)`. You can as a plugin developer give all ItemJoin items to a player by hooking into ItemJoin's new API.
