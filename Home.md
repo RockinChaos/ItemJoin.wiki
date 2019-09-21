@@ -6,8 +6,8 @@ Here you will find full documentation on ItemJoin<br>
 </p>
 
 ## Introduction
-* [Getting Started](https://www.spigotmc.org/wiki/learning-the-items-yml/) - General tips for how to use ItemJoin, this includes questions users ask the most.
-* [Commands and Permissions](https://www.spigotmc.org/wiki/commands-and-permissions/) - The list of commands and permissions that exist within ItemJoin, including detailed explanations of what they are used for.
+* [Creating Items](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items) - General tips for how to use ItemJoin, this includes questions users ask the most about creating custom items.
+* [Commands and Permissions](https://github.com/RockinChaos/ItemJoin/wiki/Commands-&-Permissions) - The list of commands and permissions that exist within ItemJoin, including detailed explanations of what they are used for.
 
 ## Video Help
 * If you need some help and are too lazy to read like I am or you are unable to find what is wrong with your plugin setup, refer to these great lists of videos!
@@ -32,13 +32,13 @@ Here you will find full documentation on ItemJoin<br>
 </p></details>
 
 ## Configs
-* [Configurations](https://www.spigotmc.org/wiki/configurations/) - More in-depth explanations on how to configure each YAML file.
-* [API / Hooks](https://www.spigotmc.org/wiki/api-hooks/) - How to take advantage of hooking into other plugins and what each one can do to make your experience with ItemJoin even better.
+* [Configurations](https://github.com/RockinChaos/ItemJoin/wiki/Configurations) - More in-depth explanations on how to configure each YAML file.
+* [API / Hooks](https://github.com/RockinChaos/ItemJoin/wiki/API-&-Dependencies) - How to take advantage of hooking into other plugins and what each one can do to make your experience with ItemJoin even better.
 
 ## Info
-* [Resolution Center](https://www.spigotmc.org/wiki/resolution-center/) - If you need help, see this list of common problems users run into while using ItemJoin and see the provided resolutions.
-* [Recent Changes](https://www.spigotmc.org/wiki/recent-changes/) - If you want to know what's happening next or are interested in new changes with ItemJoin.
-* [DevLog](https://www.spigotmc.org/wiki/devlog/) - If you want to know what's happening in the most recent snapshots that have been released and what's to come for this next official update with ItemJoin.
+* [Resolution Center](https://github.com/RockinChaos/ItemJoin/wiki/Resolution-Center) - If you need help, see this list of common problems users run into while using ItemJoin and see the provided resolutions.
+* [Recent Changes](https://github.com/RockinChaos/ItemJoin/wiki/Recent-Changes) - If you want to know what's happening next or are interested in new changes with ItemJoin.
+* [DevLog](https://github.com/RockinChaos/ItemJoin/wiki/DevLog) - If you want to know what's happening in the most recent snapshots that have been released and what's to come for this next official update with ItemJoin.
 * [Dye Color Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) - List of dye colors you can use.
 * [Sound Effect Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) - List of effects you can use.
 * [Potion Effect Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) - List of effects you can use.
