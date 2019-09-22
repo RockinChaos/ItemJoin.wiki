@@ -1,4 +1,4 @@
-![](https://i.imgur.com/yOWx4OL.png)
+![](https://i.imgur.com/CYupj39.png)
 
 [Home](https://github.com/RockinChaos/ItemJoin/wiki)
 * [API & Dependencies](https://github.com/RockinChaos/ItemJoin/wiki/API-&-Dependencies)
