@@ -2,7 +2,7 @@
 
 <p align="center">
  Welcome to ItemJoin's Wiki!<br>
-Here you will find full documentation on ItemJoin<br>
+ Here you will find full documentation on ItemJoin<br>
 </p>
 
 ## Introduction
