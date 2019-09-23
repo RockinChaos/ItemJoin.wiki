@@ -14,7 +14,7 @@ You can either use /ItemJoin or /IJ to execute a command, permissions <b>with</b
 **Description**:  
 Shows the plugin information, specific version, and author including a redirect to the help menu.
 
-**Permission**:
+**Permission(s)**:
 * - [x] `itemjoin.use`
 
 **Example(s)**:  
@@ -26,7 +26,7 @@ Shows the plugin information, specific version, and author including a redirect 
 **Description**:  
 Displays a page of the available help menu showing the available commands.
 
-**Permission**:
+**Permission(s)**:
 * - [x] `itemjoin.use`
 
 **Argument(s)**:
@@ -41,7 +41,7 @@ Displays a page of the available help menu showing the available commands.
 **Description**:  
 Displays a page of every permission node showing which permissions are enabled/disabled for the player, including custom item nodes.
 
-**Permission**:
+**Permission(s)**:
 * - [x] `itemjoin.permissions`
 
 **Argument(s)**:
@@ -56,7 +56,7 @@ Displays a page of every permission node showing which permissions are enabled/d
 **Description**:  
 Opens a GUI Menu to allow the view, modification, and creation of all custom items.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.menu`
 
 **Example(s)**:  
@@ -68,7 +68,7 @@ Opens a GUI Menu to allow the view, modification, and creation of all custom ite
 **Description**:  
 Reloads all plugin configuration files and caches any new data.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.reload`
 
 **Example(s)**:  
@@ -80,7 +80,7 @@ Reloads all plugin configuration files and caches any new data.
 **Description**:  
 Displays any needed information for the item you are holding, such as material type and in legacy versions the data-value.
 
-**Permission**:
+**Permission(s)**:
 * - [x] `itemjoin.use`
 
 **Example(s)**:  
@@ -92,7 +92,7 @@ Displays any needed information for the item you are holding, such as material t
 **Description**:  
 Shows you what world you are in, useful for debugging purposes.
 
-**Permission**:
+**Permission(s)**:
 * - [x] `itemjoin.use`
 
 **Example(s)**:  
@@ -104,7 +104,7 @@ Shows you what world you are in, useful for debugging purposes.
 **Description**:  
 Shows you what items are defined and their respective enabled worlds.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.list`
 
 **Example(s)**:  
@@ -116,7 +116,7 @@ Shows you what items are defined and their respective enabled worlds.
 **Description**:  
 Checks for any available updates for the plugin.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.updates`
 
 **Example(s)**:  
@@ -128,7 +128,7 @@ Checks for any available updates for the plugin.
 **Description**:  
 Forces the plugin to update to the latest version if a new version is found, a server restart will be required for changes to take effect.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.autoupdate`
 
 **Example(s)**:  
@@ -140,7 +140,7 @@ Forces the plugin to update to the latest version if a new version is found, a s
 **Description**:  
 Gives the specified custom item and the amount you specified to the player's inventory.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.get`
 * - [ ] `itemjoin.get.others`
 
@@ -161,7 +161,7 @@ Gives the specified custom item and the amount you specified to the player's inv
 **Description**:  
 Gives the specified custom item and the amount to all online players.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.get.others`
 
 **Argument(s)**:
@@ -178,7 +178,7 @@ Gives the specified custom item and the amount to all online players.
 **Description**:  
 Disabled the use of custom items for all players or specified player globally or specified player and world.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.get`
 * - [ ] `itemjoin.get.others`
 
@@ -195,7 +195,7 @@ Disabled the use of custom items for all players or specified player globally or
 **Description**:  
 Removes the specified custom item and the amount you specified from the player's inventory.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.remove`
 * - [ ] `itemjoin.remove.others`
 
@@ -216,7 +216,7 @@ Removes the specified custom item and the amount you specified from the player's
 **Description**:  
 Removes the specified custom item and the amount from all online players.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.remove.others`
 
 **Argument(s)**:
@@ -233,7 +233,7 @@ Removes the specified custom item and the amount from all online players.
 **Description**:  
 Disabled the use of custom items for all players or specified player globally or specified player and world.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.remove`
 * - [ ] `itemjoin.remove.others`
 
@@ -250,7 +250,7 @@ Disabled the use of custom items for all players or specified player globally or
 **Description**:  
 Enables the use of custom items for all players or specified player globally or specified player and world.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.enable`
 * - [ ] `itemjoin.enable.others`
 
@@ -269,7 +269,7 @@ Enables the use of custom items for all players or specified player globally or 
 **Description**:  
 Disabled the use of custom items for all players or specified player globally or specified player and world.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.disable`
 * - [ ] `itemjoin.disable.others`
 
@@ -288,7 +288,7 @@ Disabled the use of custom items for all players or specified player globally or
 **Description**:  
 Purges ALL data or the specified data from the database file for ALL players or the specified player.
 
-**Permission**:
+**Permission(s)**:
 * - [ ] `itemjoin.purge`
 
 **Argument(s)**:
