@@ -1,13 +1,15 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 
-Still being transferred from the SpigotMC wiki, see the page here; https://www.spigotmc.org/wiki/commands-and-permissions/
-
-<p align="center">
-<b>Commands</b>
-</p>
 <p align="center">
 You can either use /ItemJoin or /IJ to execute a command, permissions <b>with</b> a check mark are enabled for all players by default.
 </p>
+
+**Index:**
+* [/itemjoin get](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-get)
+* [/itemjoin remove](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-remove)
+* [/itemjoin enable](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-enable)
+* [/itemjoin disable](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-disable)
+* [/itemjoin purge](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-purge)
 
 ---
 #### `/itemjoin`
