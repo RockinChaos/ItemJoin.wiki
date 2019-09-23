@@ -14,10 +14,7 @@ Please note; The information below is constantly changing so with each new snaps
 <b>ItemJoin-v5.0.5-SNAPSHOT</b>
 </p>
 
-<p align="center">
-<b>Changelog</b>
-</p>
-
+## Changelog
 
 **Added:**
 * ...
