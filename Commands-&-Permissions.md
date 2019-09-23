@@ -6,7 +6,7 @@ Still being transferred from the SpigotMC wiki, see the page here; https://www.s
 <b>Commands</b>
 </p>
 <p align="center">
-You can either use /ItemJoin or /IJ to execute a command, permissions with a check mark are enabled for all players by default.
+You can either use /ItemJoin or /IJ to execute a command, permissions <b>with</b> a check mark are enabled for all players by default.
 </p>
 
 ---
