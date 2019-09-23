@@ -17,6 +17,17 @@ I would like to apologize for this update taking so long. The snapshot branch ha
   * Allows the modification of existing items, creation of new items, and saving of existing items in your inventory, all through an in-game GUI Menu.
   * You now save existing items by dragging and dropping them into the GUI Menu's friendly little hopper.
   * Saving items now correctly saves; book pages, author, title, generation, skull-owners, skull-textures, banner patterns, charge colors, firework meta, leather meta, name, lore, count, durability, and more!
+  * There has also been a new section added to the lang.yml which will need to have these messages added for this command to function properly, please copy and paste the information below OR copy and regenerate your lang.yml;
+```
+  UI:
+    creatorLaunched: '&aItem creator has been opened.'
+    itemSaved: '&e%item% &ahas been successfully saved.'
+    notInteger: '&c&l&nERROR:&c The input value &4%input% &cis not an integer value!'
+    noMatch: '&c&l&nERROR:&c The input value &4%input% &cis not an proper material!'
+    inputType: '&aType the &e%type% &athat you want to have on your item.'
+    inputSet: '&aThe items &e%type% &ahas been successfully set!'
+    normalExample: '&aExample: %example%'
+```
 * An amount specified that can be removed from a player inventory for all remove commands.
   * `/itemjoin removeOnline <item> <qty>`
   * `/itemjoin remove <item> <qty>`
