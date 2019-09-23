@@ -1,13 +1,13 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 
 <p align="center">
-These are the recent changes in the latest versions of the snapshots.
+These are the changes in the latest versions of the snapshots and are pending official release.
 If you are interested in testing the latest snapshot and giving some feedback, test it here; <a href="http://ci.craftationgaming.com/job/ItemJoin/">Jenkins Server</a>
-Looking to provide feedback, send me the info on <a href="https://github.com/RockinChaos/ItemJoin/issues">GitHub</a> or <a href="https://discord.gg/D5FnJ7C">Join Our Discord Server</a>.
+Looking to provide feedback, let me know on <a href="https://github.com/RockinChaos/ItemJoin/issues">GitHub</a> or <a href="https://discord.gg/D5FnJ7C">Join Our Discord Server</a>.
 </p>
 
 <p align="center">
-Please note; The information below is constantly changing so with each new snapshot released will mean additional information will appear here. So if you don't see something you wanted to be added it means I have not completed it yet, which does not mean it will not be added when the official release is ready.
+<b>Notice:</b> This changelog is constantly changing so each new snapshot released will reflect additional information appearing in the changelog. If you don't see something you wanted to be added it likely means I have not completed it yet and does <b>not</b> mean it will not be added when the official release is ready.
 </p>
 
 <p align="center">
