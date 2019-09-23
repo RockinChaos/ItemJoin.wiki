@@ -7,7 +7,8 @@
 
 ## Introduction
 * [Creating Items](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items) - General tips for how to use ItemJoin, this includes questions users ask the most about creating custom items.
-* [Commands and Permissions](https://github.com/RockinChaos/ItemJoin/wiki/Commands-&-Permissions) - The list of commands and permissions that exist within ItemJoin, including detailed explanations of what they are used for.
+* [Commands](https://github.com/RockinChaos/ItemJoin/wiki/Commands) - The list of commands that can be executed showing examples and their respective permissions.
+* [Permissions](https://github.com/RockinChaos/ItemJoin/wiki/Permissions) - The list of permissions for custom items and command permissions.
 
 ## Video Help
 * If you need some help and are too lazy to read like I am or you are unable to find what is wrong with your plugin setup, refer to these great lists of videos!
