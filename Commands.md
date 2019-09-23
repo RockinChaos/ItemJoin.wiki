@@ -21,6 +21,7 @@ Shows the plugin information, specific version, and author including a redirect 
 
 **Example(s)**:  
 ```
+/ij
 /itemjoin
 ```
 ---
