@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 ---
 
-![](https://i.imgur.com/OKv2bJp.png)
+![](https://i.imgur.com/Iydjjkl.png)
 
 <p align="center">
 I would like to apologize for this update taking so long. The snapshot branch has been getting some-what frequent updates but I wanted to make sure that everything was as fleshed out as possible and bug-free before I pushed out such a massive update. Hopefully, the introduction of the new GUI Menu will make up for the delay!
