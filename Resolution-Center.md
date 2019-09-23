@@ -2,7 +2,7 @@
 
 <p align="center">
 Bugs or issues left in a review will not be answered.<br>
-If you open a bug report I will work to resolve it and get back to you ASAP.<br>
+If you <a href="https://github.com/RockinChaos/ItemJoin/issues">open a bug report</a> I will work to resolve it and get back to you ASAP.<br>
 
 ![](https://i.imgur.com/GiyZu8u.png)<br>
 
