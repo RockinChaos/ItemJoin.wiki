@@ -10,6 +10,7 @@
 <p align="center">
 Permissions <b>with</b> a check mark are enabled for all players by default.
 </p>
+
 ---
 #### `/itemjoin`
 **Description**:  
