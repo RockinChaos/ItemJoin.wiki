@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 
 <p align="center">
-If you have any questions about anything feel free to contact me through spigot or join our discord!<br>
+If you have any questions about anything feel free to contact me through <a href="https://www.spigotmc.org/conversations/add?to=RockinChaos">spigot</a> or <a href="https://discord.gg/D5FnJ7C">join our discord!</a><br>
 All plugins listed below are optional and are NOT required, ItemJoin has absolutely no required dependencies and can run independently.<br>
 </p>
 
