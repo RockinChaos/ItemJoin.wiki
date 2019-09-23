@@ -12,8 +12,8 @@ I would like to apologize for this update taking so long. The snapshot branch ha
 * Officially updated to Minecraft 1.14.
   * No notable changes, everything functioned as intended when compiled on 1.13 and ran on 1.14.
   * Excluding the book pages issue which has been fixed.
-* New command /itemjoin creator
-  * The alternative command is /itemjoin menu
+* New command `/itemjoin menu`
+  * The alternative command is `/itemjoin creator`
   * Allows the modification of existing items, creation of new items, and saving of existing items in your inventory, all through an in-game GUI Menu.
   * You now save existing items by dragging and dropping them into the GUI Menu's friendly little hopper.
   * Saving items now correctly saves; book pages, author, title, generation, skull-owners, skull-textures, banner patterns, charge colors, firework meta, leather meta, name, lore, count, durability, and more!
@@ -45,7 +45,7 @@ General:
   * This was formerly known as %hitplayer%.
   * This variable will be replaced by the player's name which was either right-clicked or left-clicked by the player wielding the item.
   * Added for the intention of being used with ItemCommands.
-  * Example of use; /duel %player_interact% - which will execute the duel command specifying the player that was right-clicked. Also great for trading plugins.
+  * Example of use; `/duel %player_interact%` - which will execute the duel command specifying the player that was right-clicked. Also great for trading plugins.
 * Custom TabCompleter [#228](https://github.com/RockinChaos/ItemJoin/issues/228).
 * New itemflag vanilla-control.
   * Allows the item to be given as a vanilla item although, commands, itemflags, and other ItemJoin features will still continue to function.
@@ -126,5 +126,5 @@ Clear-Items:
 * softDepends are now hooked into automatically, thus no longer requiring users to set it to true in the config.yml.
   * Since the toggle options in the config.yml are no longer needed, they have been removed.
   * You will still see the depends that ItemJoin successfully hooks into upon plugin startup in the console window in terms "Utility Options" separated by commas.
-* Removed the command /itemjoin save
+* Removed the command `/itemjoin save`
   * The GUI Creator now replaces this function.
