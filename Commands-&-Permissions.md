@@ -23,7 +23,7 @@ Shows the plugin information, specific version, and author including a redirect 
 **Description**:  
 Displays a page of the available help menu showing the available commands.
 
-**Arguments**:
+**Argument(s)**:
 * `<page>` - The page you want to view, currently there are nine pages.
 
 **Example**:  
