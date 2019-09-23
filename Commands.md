@@ -1,9 +1,5 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 
-<p align="center">
-You can either use /ItemJoin or /IJ to execute a command, permissions <b>with</b> a check mark are enabled for all players by default.
-</p>
-
 **Index:**
 * [/itemjoin get](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-get)
 * [/itemjoin remove](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-remove)
@@ -11,6 +7,9 @@ You can either use /ItemJoin or /IJ to execute a command, permissions <b>with</b
 * [/itemjoin disable](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-disable)
 * [/itemjoin purge](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-purge)
 
+<p align="center">
+Permissions <b>with</b> a check mark are enabled for all players by default.
+</p>
 ---
 #### `/itemjoin`
 **Description**:  
