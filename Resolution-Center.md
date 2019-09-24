@@ -30,7 +30,7 @@ default: false
 
 (I recommend `itemjoin.worldname.*` as it would be easier)
 
-or you can set your own custom permission nodes for each item. See; https://www.spigotmc.org/wiki/commands-and-permissions/
+or you can set your own custom permission nodes for each item. See; https://github.com/RockinChaos/ItemJoin/wiki/Commands
 just add `permission-node: 'itemjoin.ultra'` to your item. You can change the permission node to whatever you want just add the permissions to a permissions plugin afterward.
 
 Remember permissions are also case sensitive, even the world name!
