@@ -72,6 +72,9 @@ Grants access to the menu command.
 
 **Information**:  
 - [ ] `Given by default`
+
+Allows the executor to create, modify, and view all custom items.
+
 ---
 #### `itemjoin.use`
 **Description**:  
@@ -87,6 +90,9 @@ Grants access to basic plugin commands.
 
 **Information**:  
 - [x] `Given by default`
+
+Allows the executor to view the help menu, author credits, the world that they are in, and the material data of the item they are holding.
+
 ---
 #### `itemjoin.permissions`
 **Description**:  
@@ -99,6 +105,9 @@ Grants access to the permissions command
 
 **Information**:  
 - [x] `Given by default`
+
+Allows the executor to view which plugin permissions and custom item permissions are enabled and disabled for them.
+
 ---
 #### `itemjoin.reload`
 **Description**:  
@@ -111,6 +120,9 @@ Grants access to the reload command.
 
 **Information**:  
 - [ ] `Given by default`
+
+Allows the executor to reload the plugin configuration file(s).
+
 ---
 #### `itemjoin.updates`
 **Description**:  
@@ -135,6 +147,9 @@ Grants access to the autoupdate command.
 
 **Information**:  
 - [ ] `Given by default`
+
+<b>Warning:</b> Allows the executor to FORCE UPDATE the plugin to the latest version if a new version is detected.
+
 ---
 #### `itemjoin.list`
 **Description**:  
