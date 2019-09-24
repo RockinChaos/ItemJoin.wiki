@@ -1,13 +1,13 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 
 **Index:**
-* [item permissions](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoinworlditem)
 * [itemjoin.use](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoinuse)
 * [itemjoin.purge](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoinpurge)
 * [itemjoin.get](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoinget)
 * [itemjoin.remove](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoinremove)
 * [itemjoin.enable](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoinenable)
 * [itemjoin.disable](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoindisable)
+* [item permissions](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoinworlditem)
 
 <p align="center">
 Permissions are <b>case sensitive</b>, including the world names!​
