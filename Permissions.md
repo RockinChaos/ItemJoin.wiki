@@ -199,7 +199,7 @@ Grants access to all get commands that could affect other players.
 ```
 /itemjoin getOnline
 /itemjoin getAll <player>
-/itemjoin get <player>
+/itemjoin get <item> <player>
 ```
 
 **Information**:  
@@ -231,7 +231,7 @@ Grants access to all remove commands that could affect other players.
 ```
 /itemjoin removeOnline
 /itemjoin removeAll <player>
-/itemjoin remove <player>
+/itemjoin remove <item> <player>
 ```
 
 **Information**:  
