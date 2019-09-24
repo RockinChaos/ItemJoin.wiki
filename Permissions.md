@@ -46,7 +46,7 @@ itemjoin.world_the_end.ultra-item
 Bypasses any item movement restrictions.
 
 **Information**:  
-- [x] `Given by default`
+- [ ] `Given by default`
 
 Any player with this permission will bypass the inventory-modify itemflags and item movement restrictions for all items, allowing them to be able to move any item in their inventory.
 
