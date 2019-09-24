@@ -36,7 +36,7 @@ itemjoin.world_the_end.ultra-item
 ---
 #### `itemjoin.bypass.inventorymodify`
 **Description**:  
-Shows the plugin information, specific version, and author including a redirect to the help menu.
+Bypasses any item movement restrictions.
 
 **Information**:  
 - [x] `Given by default`
