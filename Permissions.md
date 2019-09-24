@@ -1,6 +1,13 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 
-Still being transferred from the SpigotMC wiki, see the page here; https://www.spigotmc.org/wiki/commands-and-permissions/
+**Index:**
+* [item permissions](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoin-<world>-<item>)
+* [itemjoin.use](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoin-use)
+* [itemjoin.purge](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoin-purge)
+* [itemjoin.get](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoin-get)
+* [itemjoin.remove](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoin-remove)
+* [itemjoin.enable](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoin-enable)
+* [itemjoin.disable](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoin-disable)
 
 <p align="center">
 Permissions are <b>case sensitive</b>, including the world names!​
@@ -42,3 +49,237 @@ Bypasses any item movement restrictions.
 - [x] `Given by default`
 
 Any player with this permission will bypass the inventory-modify itemflags and item movement restrictions for all items, allowing them to be able to move any item in their inventory.
+
+---
+#### `itemjoin.all`
+**Description**:  
+Grants access to all aspects of the plugin, including every permission node.
+
+**Information**:  
+- [ ] `Given by default`
+
+Alternative permission node is `itemjoin.*` as they have the same effect, although is not recommended.
+
+---
+#### `itemjoin.menu`
+**Description**:  
+Grants access to the menu command.
+
+**Command(s)**:  
+```
+/itemjoin menu
+```
+
+**Information**:  
+- [ ] `Given by default`
+---
+#### `itemjoin.use`
+**Description**:  
+Grants access to basic plugin commands.
+
+**Command(s)**:  
+```
+/itemjoin
+/itemjoin help
+/itemjoin info
+/itemjoin world
+```
+
+**Information**:  
+- [x] `Given by default`
+---
+#### `itemjoin.permissions`
+**Description**:  
+Grants access to the permissions command
+
+**Command(s)**:  
+```
+/itemjoin permissions
+```
+
+**Information**:  
+- [x] `Given by default`
+---
+#### `itemjoin.reload`
+**Description**:  
+Grants access to the reload command.
+
+**Command(s)**:  
+```
+/itemjoin reload
+```
+
+**Information**:  
+- [ ] `Given by default`
+---
+#### `itemjoin.updates`
+**Description**:  
+Grants access to the updates command.
+
+**Command(s)**:  
+```
+/itemjoin updates
+```
+
+**Information**:  
+- [ ] `Given by default`
+---
+#### `itemjoin.autoupdate`
+**Description**:  
+Grants access to the autoupdate command.
+
+**Command(s)**:  
+```
+/itemjoin autoupdate
+```
+
+**Information**:  
+- [ ] `Given by default`
+---
+#### `itemjoin.list`
+**Description**:  
+Grants access to the list command.
+
+**Information**:  
+- [ ] `Given by default`
+
+Allows the executor to view the active custom items and their respective worlds.
+
+---
+#### `itemjoin.purge`
+**Description**:  
+Grants access to the purge command.
+
+**Command(s)**:  
+```
+/itemjoin purge
+```
+
+**Information**:  
+- [ ] `Given by default`
+
+<b>Warning:</b> Allows the executor to purge ALL data from the database file!
+
+---
+#### `itemjoin.get`
+**Description**:  
+Grants access to the basic get commands.
+
+**Command(s)**:  
+```
+/itemjoin get
+```
+
+**Information**:  
+- [ ] `Given by default`
+
+Allows the executor to give themselves any of the custom items and specify an amount.
+
+---
+#### `itemjoin.get.others`
+**Description**:  
+Grants access to all get commands that could affect other players.
+
+**Command(s)**:  
+```
+/itemjoin getOnline
+/itemjoin getAll <player>
+/itemjoin get <player>
+```
+
+**Information**:  
+- [ ] `Given by default`
+
+Allows the executor to give any custom item to any or all players and any specified amount.
+
+---
+#### `itemjoin.remove`
+**Description**:  
+Grants access to the basic remove commands.
+
+**Command(s)**:  
+```
+/itemjoin remove
+```
+
+**Information**:  
+- [ ] `Given by default`
+
+Allows the executor to remove any custom items from themselves and any custom amount.
+
+---
+#### `itemjoin.remove.others`
+**Description**:  
+Grants access to all remove commands that could affect other players.
+
+**Command(s)**:  
+```
+/itemjoin removeOnline
+/itemjoin removeAll <player>
+/itemjoin remove <player>
+```
+
+**Information**:  
+- [ ] `Given by default`
+
+Allows the executor to remove any custom item from any or all players and any specified amount.
+
+---
+#### `itemjoin.enable`
+**Description**:  
+Grants access to the basic enable command.
+
+**Command(s)**:  
+```
+/itemjoin enable
+```
+
+**Information**:  
+- [ ] `Given by default`
+
+Allows the executor to enable custom items for ALL players.
+
+---
+#### `itemjoin.enable.others`
+**Description**:  
+Grants access to all enable commands that could affect other players individually.
+
+**Command(s)**:  
+```
+/itemjoin enable <player>
+```
+
+**Information**:  
+- [ ] `Given by default`
+
+Allows the executor to enable custom items for individual players in any or all worlds.
+
+---
+#### `itemjoin.disable`
+**Description**:  
+Grants access to the basic disable command.
+
+**Command(s)**:  
+```
+/itemjoin disable
+```
+
+**Information**:  
+- [ ] `Given by default`
+
+Allows the executor to disable custom items for ALL players.
+
+---
+#### `itemjoin.disable.others`
+**Description**:  
+Grants access to all disable commands that could affect other players individually.
+
+**Command(s)**:  
+```
+/itemjoin disable <player>
+```
+
+**Information**:  
+- [ ] `Given by default`
+
+Allows the executor to disable custom items for individual players in any or all worlds.
