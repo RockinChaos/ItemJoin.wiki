@@ -1,9 +1,10 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 
----
 <p align="center">
 This is a quick overview of the <a href="https://github.com/RockinChaos/ItemJoin/blob/master/files/configs/items.yml">default items.yml configuration</a>.
 </p>
+
+---
 
 **items-Version: 6**
 * This should never be touched, modifying this will cause the items.yml file to break and regenerate.
