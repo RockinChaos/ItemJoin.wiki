@@ -21,6 +21,8 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 
 **Fixed:**
 * Resolved a bug with the PlayerInteractEvent when performing a physical action such as stepping on a pressure plate.
+* Issue with a couple of lines being untranslated in the Chinese lang.
+* Bug with items not being saved properly when creating/saving in-game items, modifying worked as intended.
 
 **Changed:**
 * ...
