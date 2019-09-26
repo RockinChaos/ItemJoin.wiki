@@ -179,7 +179,7 @@ Gives the specified custom item and the amount to all online players.
 ---
 #### `/itemjoin getAll`
 **Description**:  
-Disabled the use of custom items for all players or specified player globally or specified player and world.
+Gives all custom items to the specified player.
 
 **Permission(s)**:
 * - [ ] `itemjoin.get`
@@ -234,7 +234,7 @@ Removes the specified custom item and the amount from all online players.
 ---
 #### `/itemjoin removeAll`
 **Description**:  
-Disabled the use of custom items for all players or specified player globally or specified player and world.
+Removes all custom items from the specified player.
 
 **Permission(s)**:
 * - [ ] `itemjoin.remove`
@@ -270,7 +270,7 @@ Enables the use of custom items for all players or specified player globally or 
 ---
 #### `/itemjoin disabled`
 **Description**:  
-Disabled the use of custom items for all players or specified player globally or specified player and world.
+Disables the use of custom items for all players or specified player globally or specified player and world.
 
 **Permission(s)**:
 * - [ ] `itemjoin.disable`
