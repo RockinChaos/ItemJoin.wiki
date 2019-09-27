@@ -29,19 +29,10 @@ If you are looking for help on how to create custom ItemJoin items, please view 
 
 > All the worlds that are defined will be the worlds that ItemJoin can overwrite items in.
 
-> Example of overwriting in specific worlds: 
-```
-items-Overwrite: world, world_the_end
-```
-
-> Example of disabling all item overwrites in all worlds: 
-```
-items-Overwrite: false
-```
-
-> Example of enabling all item overwrites in all worlds: 
+> Example(s): 
 ```
 items-Overwrite: true
+items-Overwrite: world, world_the_end
 ```
 
 
