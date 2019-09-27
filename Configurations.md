@@ -9,12 +9,12 @@ Notice; All data that ItemJoin accumulates will be stored in a database.db file 
 
 ---
 
-##Items.yml
+## Items.yml
 * [Overview](https://github.com/RockinChaos/ItemJoin/wiki/Items.yml) - General use of the items.yml file.
 * [Creating Items](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items) - How to create, use, and modify custom items in the items.yml file.
 
-##Config.yml
+## Config.yml
 * [Overview](https://github.com/RockinChaos/ItemJoin/wiki/Config.yml) - In-depth explanation of all options in the config.yml file.
 
-##Lang.yml
+## Lang.yml
 * [Overview](https://github.com/RockinChaos/ItemJoin/wiki/Lang.yml) - In-depth explanation of all lang messages and how to disable any message from being sent.
