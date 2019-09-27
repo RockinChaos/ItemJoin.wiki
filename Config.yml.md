@@ -3,9 +3,9 @@
 **Index:**
 * [General](https://github.com/RockinChaos/ItemJoin/wiki/Config.yml#general) - These are typically general maintenance settings that do not affect functionality.
 * [Settings](https://github.com/RockinChaos/ItemJoin/wiki/Config.yml#general) - These settings will take effect globally throughout the plugins system.
-* [Permissions](https://github.com/RockinChaos/ItemJoin/wiki/Config.yml#permissions) - These permissions if enabled, determine whether the permission(s) is/are applied to certain players.
-* [Clear-Items](https://github.com/RockinChaos/ItemJoin/wiki/Config.yml#clear-items) - This is the section to enable the clearing of items.
-* [Active-Commands](https://github.com/RockinChaos/ItemJoin/wiki/Config.yml#active-commands) - This is the command(s) executed upon the player performing the defined trigger(s), for the specified world(s).
+* [Permissions](https://github.com/RockinChaos/ItemJoin/wiki/Config.yml#permissions) - Permissions if enabled, determine whether the permission(s) is/are applied.
+* [Clear-Items](https://github.com/RockinChaos/ItemJoin/wiki/Config.yml#clear-items) - This is the section to enable the clearing of items upon a trigger.
+* [Active-Commands](https://github.com/RockinChaos/ItemJoin/wiki/Config.yml#active-commands) - Command(s) executed upon the player performing the defined trigger(s).
 * [Prevent](https://github.com/RockinChaos/ItemJoin/wiki/Config.yml#prevent) - This determines if the action is allowed for all items in the specified worlds.
 
 <p align="center">
