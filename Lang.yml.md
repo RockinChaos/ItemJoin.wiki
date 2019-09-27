@@ -4,20 +4,25 @@
 This is a quick overview of the <a href="https://github.com/RockinChaos/ItemJoin/blob/master/files/locale/en-lang.yml">default lang.yml configuration</a>.
 </p>
 
+<p align="center">
+This is the same for all different types of language version. The available languages are <a href="https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/en-lang.yml">English</a>, <a href="https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/es-lang.yml">Spanish</a>, <a href="https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/tw-lang.yml">Traditional Chinese</a>, and <a href="https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/cn-lang.yml">Simplified Chinese</a>.
+</p>
+
+<p align="center">
+Notes: If you don't want a message to be sent, fully remove it from below or make it blank. The information below will be listed without any message text so you can be shown exactly what each identifier means.
+</p>
+
 ---
 
-This is the same for all different types of language versions.
-
-Notes: If you don't want a message to be sent, fully remove it from below or make it blank. The information below will be listed without any message text so you can be shown exactly what each identifier means.
-
-en-Version: 7
-This should never be touched, modifying this will cause the en-lang.yml file to break and regenerate.
+#### en-Version: 7
+This should NEVER be touched, modifying this will cause the en-lang.yml file to break and regenerate.
 
 
-Prefix: '&7[&eItemJoin&7]'
+#### Prefix: '&7[&eItemJoin&7]'
 This is the prefix that will be sent at the beginning of every single message sent in the language file.
 
-General: # These are simply general messages sent from the plugin item usages.
+## General
+> These are simply general messages sent from the plugin item usages.
 
 failedOverwrite: ''
 This is the message that is sent when the player has an item in the slot designated for an ItemJoin item, causing the item to not be given because items-Overwrite is set to false in the items.yml, failing to give %failcount% items.
@@ -33,8 +38,11 @@ This is the message sent once an ItemJoin command is attempted to be executed by
 
 
 
-Commands: # These messages are specific to the plugin commands.
-Default: # These are general messages sent from various command actions.
+## Commands
+> These messages are specific to the plugin commands.
+### Default
+> These are general messages sent from various command actions.
+
 unknownCommand: ''
 This is the message sent when the executing user did not sent a proper plugin command, meaning the command does not exist.
 
@@ -54,14 +62,35 @@ creatorLaunched: ''
 This is the message sent when the /itemjoin creator is successfully launched.
 
 
-Item: # These are general messages sent from various command actions.
+## UI
+> These are general messages sent from various actions in the `itemjoin menu` command.
+
+creatorLaunched: ''
+
+itemSaved: ''
+
+notInteger: ''
+
+noMatch: ''
+
+inputType: ''
+
+inputSet: ''
+
+normalExample: ''
+
+## Item
+> These are general messages sent from various command actions.
+
 notInHand: ''
 This is the message sent when the executing player is not holding an item in their hand.
 
 invalidItem: ''
 This is the message sent when the ItemJoin item does not exist.
 
-Info: # These messages are sent in relation to the /itemjoin info command.
+## Info
+> These messages are sent in relation to the `/itemjoin info` command.
+
 material: ''
 This is the message sent for the %item% material.
 
@@ -105,7 +134,9 @@ This is the message sent to the console window to log the %player% that requeste
 forcing: ''
 This is the message sent to the console window to log the %player% that requested to force update the plugin.
 
-Get: # These messages are sent in relation to the /itemjoin get, /itemjoin getOnline command(s).
+## Get
+> These messages are sent in relation to the `/itemjoin get`, `/itemjoin getOnline` command(s).
+
 toYou: ''
 This is the message the recipient recieves when they are succesfully given the %amount% of an %item%.
 
@@ -142,7 +173,9 @@ This is the message sent if all the online players already have the %item%.
 invalidOnlineSyntax: ''
 This is the message sent when the executing player fails to use the /itemjoin getOnline command correctly.
 
-GetAll: # These messages are sent in relation to the /itemjoin getAll command(s).
+## GetAll
+> These messages are sent in relation to the `/itemjoin getAll` command(s).
+
 toYou: ''
 This is the message sent to the player when the items are successfully given.
 
@@ -195,7 +228,9 @@ This is the message sent if all the online players do not have the %item% in the
 invalidOnlineSyntax: ''
 This is the message sent when the executing player fails to use the /itemjoin removeOnline command correctly.'
 
-RemoveAll: # These messages are sent in relation to the /itemjoin removeAll command(s).
+## RemoveAll
+> These messages are sent in relation to the /itemjoin removeAll command(s).
+
 fromYou: ''
 This is the message sent to the player when the items are successfully removed from their inventory.
 
@@ -211,7 +246,9 @@ This is the message sent to the player when there are no items in the inventory.
 noItemsInTargetInventory: ''
 This is the message sent when the %targetplayer%'s inventory is empty. The target player is the player identified via /itemjoin removeAll <player>.
 
-Database: # These messages are sent in relation to the /itemjoin purge command(s).
+## Database
+> These messages are sent in relation to the /itemjoin purge command(s).
+
 purgeWarn: ''
 This is the warning message sent upon the first time typing the purge command for the %purgedata% for the %targetplayer%. This comes before the purgeConfirm message.
 
@@ -223,7 +260,9 @@ This is the message sent after the executor tries to execute the purge command %
 purgeTimeOut: ''
 This is the message sent when the executor fails to confirm the database information purge with in five seconds.
 
-Enabled: # These messages are sent in relation to the /itemjoin enable, /itemjoin enable command(s).
+## Enabled
+> These messages are sent in relation to the /itemjoin enable, /itemjoin enable command(s).
+
 forPlayer: ''
 This is the message sent when the %player% has been successfully enabled.
 
@@ -248,7 +287,9 @@ This is the message sent when all players are successfully enabled.
 globalPlayersFailed: ''
 This is the message sent when all players are already enabled.
 
-Disabled: # These messages are sent in relation to the /itemjoin disable command(s).
+## Disabled
+> These messages are sent in relation to the /itemjoin disable command(s).
+
 forPlayer: ''
 This is the message sent when the %player% has been successfully disabled.
 
