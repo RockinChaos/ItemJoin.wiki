@@ -36,11 +36,12 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 #### itemChargeFailed
 > This is the message sent once an ItemJoin command is attempted to be executed by an item but the player does not have the `%cost%` to be able to afford it from their `%balance%`.
 
+---
 
-
-## Commands
+### Commands
 > These messages are specific to the plugin commands.
-### Default
+
+## Default
 > These are general messages sent from various command actions.
 
 #### unknownCommand
