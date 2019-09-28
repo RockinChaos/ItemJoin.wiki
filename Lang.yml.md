@@ -9,7 +9,7 @@ This is the same for all different types of language version. The available lang
 </p>
 
 <p align="center">
-Notes: If you don't want a message to be sent, fully remove it from below or make it blank. The information below will be listed without any message text so you can be shown exactly what each identifier means.
+If you don't want a message to be sent, fully <b>remove</b> it from below or make it blank. The information below will be listed without any message text so you can be shown exactly what each identifier means.
 </p>
 
 ---
