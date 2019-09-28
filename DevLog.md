@@ -21,6 +21,9 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 
 **Fixed:**
 * Bug with skull-textures in animations/dynamic updating.
+* Trimmed skull-textures to fit the bounds of the item lore for the `/itemjoin menu`.
+* Bug with the item's lore for animated items saving any modified lore that was not saved in the `/itemjoin menu`.
+* Bug with the item's lore for animated items saving the custom lore from the modify menu displaying helpful information.
 
 **Changed:**
 * ...
