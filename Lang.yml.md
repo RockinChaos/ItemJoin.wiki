@@ -66,16 +66,23 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 > This is the message sent when the `/itemjoin creator` is successfully launched.
 
 #### itemSaved
+> This is the message sent when the `%item%` is successfully saved to the items.yml file.
 
 #### notInteger
+> This is the message sent when the specified `%input%` is not a valid integer value.
 
 #### noMatch
+> This is the message sent when the specified `%input%` is not a valid material type.
 
 #### inputType
+> This is the message sent to let the player know what part or `%type%` of the item they are defining, such as Material, Name, Lore, etc.
 
 #### inputSet
+> This is the message sent when the specified `%type%` is successfully recognized and set to the item.
 
 #### normalExample
+> This is the message sent to let the player know what input the plugin is expecting in the format shown by the `%example%`.
+
 
 ## Item
 > These are general messages sent from various command actions.
@@ -86,6 +93,7 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 #### invalidItem
 > This is the message sent when the ItemJoin item does not exist.
 
+
 ## Info
 > These messages are sent in relation to the `/itemjoin info` command.
 
@@ -94,6 +102,7 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 
 #### dataValue
 > This is the message sent (if a data-value exists) for `%item%`.
+
 
 ## Save
 > These messages are sent in relation to the `/itemjoin save` command.
@@ -107,6 +116,7 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 #### invalidSyntax
 > This is the message sent when the executing player fails to properly identify the `/itemjoin save` command.
 
+
 ## List
 > These messages are sent in relation to the `/itemjoin list` command.
 
@@ -118,6 +128,7 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 
 #### noItemsDefined
 > This is the message sent when there is no item specified for the specific world.
+
 
 ## World
 > These messages are sent in relation to the `/itemjoin world` command.
@@ -131,6 +142,7 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 #### worldsFoundHeader
 > This is the message sent to identify the found worlds.
 
+
 ## Updates
 > These messages are sent in relation to the `/itemjoin updates` command.
 
@@ -139,6 +151,7 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 
 #### forcing
 > This is the message sent to the console window to log the `%player%` that requested to force update the plugin.
+
 
 ## Get
 > These messages are sent in relation to the `/itemjoin get`, `/itemjoin getOnline` command(s).
@@ -162,7 +175,7 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 > This is the message sent if the Commands-Get in the config.yml is set to true and the player does not have the proper permissions to receive the item such as `itemjoin.ultra`, given a custom or default permission node.
 
 #### targetNoPermission
-> This is the message sent if the Commands-Get in the config.yml is set to true and the `%targetplayer%` does not have the proper permissions to receive the item such as itemjoin.ultra, given a custom or default permission node.
+> This is the message sent if the Commands-Get in the config.yml is set to true and the `%targetplayer%` does not have the proper permissions to receive the item such as `itemjoin.ultra`, given a custom or default permission node.
 
 #### invalidSyntax
 > This is the message sent when the executing player fails to use the `/itemjoin get` commands correctly.
@@ -179,6 +192,7 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 #### invalidOnlineSyntax
 > This is the message sent when the executing player fails to use the `/itemjoin getOnline` command correctly.
 
+
 ## GetAll
 > These messages are sent in relation to the `/itemjoin getAll` command(s).
 
@@ -189,10 +203,10 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 > This is the message sent to you when the items are successfully given to `%targetplayer%`.
 
 #### noPermission
-> This is the message sent if the Commands-Get in the config.yml is set to true and the player does not have the proper permissions to receive the item such as itemjoin.ultra, given a custom or default permission node.
+> This is the message sent if the Commands-Get in the config.yml is set to true and the player does not have the proper permissions to receive the item such as `itemjoin.ultra`, given a custom or default permission node.
 
 #### targetNoPermission
-> This is the message sent if the Commands-Get in the config.yml is set to true and the `%targetplayer%` does not have the proper permissions to receive the item such as itemjoin.ultra, given a custom or default permission node.
+> This is the message sent if the Commands-Get in the config.yml is set to true and the `%targetplayer%` does not have the proper permissions to receive the item such as `itemjoin.ultra`, given a custom or default permission node.
 
 #### triedGive
 > This is the message sent to the `%targetplayer%` when it returns that their inventory already has all the items and the `%player%` tried to give them.
@@ -202,6 +216,7 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 
 #### targetHasItems
 > This is the message sent to the `%targetplayer%` when it returns that their inventory already has all the items.
+
 
 ## Remove
 > These messages are sent in relation to the `/itemjoin remove`, `/itemjoin removeOnline` command(s).
@@ -236,6 +251,7 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 #### invalidOnlineSyntax
 > This is the message sent when the executing player fails to use the `/itemjoin removeOnline` command correctly.'
 
+
 ## RemoveAll
 > These messages are sent in relation to the `/itemjoin removeAll` command(s).
 
@@ -254,6 +270,7 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 #### noItemsInTargetInventory
 > This is the message sent when `%targetplayer%` inventory is empty. The target player is the player identified via `/itemjoin removeAll <player>`.
 
+
 ## Database
 > These messages are sent in relation to the `/itemjoin purge` command(s).
 
@@ -268,6 +285,7 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 
 #### purgeTimeOut
 > This is the message sent when the executor fails to confirm the database information purge within five seconds.
+
 
 ## Enabled
 > These messages are sent in relation to the `/itemjoin enable` command(s).
@@ -295,6 +313,7 @@ Notes: If you don't want a message to be sent, fully remove it from below or mak
 
 #### globalPlayersFailed
 > This is the message sent when all players are already enabled.
+
 
 ## Disabled
 > These messages are sent in relation to the `/itemjoin disable` command(s).
