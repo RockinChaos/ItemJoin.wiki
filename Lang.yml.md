@@ -38,7 +38,7 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 
 ---
 
-### Commands
+## Commands
 > These messages are specific to the plugin commands.
 
 ## Default
