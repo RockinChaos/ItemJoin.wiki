@@ -59,8 +59,7 @@ Then click Validate and it will tell you exactly where the issue exists.
 
 Example; I have a problem with placeholders, My PlaceholderAPI is up to date, as well as ItemJoin and this is what I see;
 
-
-
+![](http://i.imgur.com/J67cD2y.png)
 
 You are seeing this issue because you need to download vault-extension from the cloud, you can do this by typing `/papi ecloud download Vault`. PlaceholderAPI will then download this extension and you will need to restart your server for this to take effect, now any vault placeholders will work!
 
