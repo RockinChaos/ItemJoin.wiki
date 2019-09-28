@@ -61,7 +61,7 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 
 
 ## UI
-> These are general messages sent from various actions in the `itemjoin menu` command.
+> These messages are sent in relation to the `/itemjoin menu` command.
 
 #### creatorLaunched
 > This is the message sent when the `/itemjoin creator` is successfully launched.
