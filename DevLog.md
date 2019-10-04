@@ -17,13 +17,16 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 ## Changelog
 
 **Added:**
-* ...
+* `commands-sequence: RANDOM_SINGLE`
+  * This will execute ONE of the commands that have been listed for the item, randomly with all lines having equal values.
 
 **Fixed:**
 * Bug with skull-textures in animations/dynamic updating.
 * Trimmed skull-textures to fit the bounds of the item lore for the `/itemjoin menu`.
 * Bug with the item's lore for animated items saving any modified lore that was not saved in the `/itemjoin menu`.
 * Bug with the item's lore for animated items saving the custom lore from the modify menu displaying helpful information.
+* Bug with global commands.
 
 **Changed:**
-* ...
+* `commands-sequence: RANDOM`
+  * This no longer has the functionality of executing a single command line randomly, this now executes ALL command lines in a random order, with all lines having equal values.
