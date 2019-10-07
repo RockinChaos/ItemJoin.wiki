@@ -38,7 +38,7 @@ If you are having troubles setting up the items, such as spacing or not knowing 
 
 ---
 
-##Creating an Item
+## Creating an Item
 
 <p align="center">
 An Item is fairly simple to create, to create an item you must first list the world identifier. This is the name of the world that you want to receive these items in. The next identifier you must add is the item's identifier, to signify the creation of the items. Now you can simply list the name of the items you wish to create.
