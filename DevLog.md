@@ -26,6 +26,8 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 * Bug with the item's lore for animated items saving any modified lore that was not saved in the `/itemjoin menu`.
 * Bug with the item's lore for animated items saving the custom lore from the modify menu displaying helpful information.
 * Bug with global commands.
+* Bug with WorldGuard being enabled randomly even though it wasn't being utilized.
+* Bug with WorldGuard not being enabled when using the Region-Enter clearing option.
 
 **Changed:**
 * `commands-sequence: RANDOM`
