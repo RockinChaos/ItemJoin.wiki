@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 
-Still being transferred from the spigotmc wiki, see the page here; https://www.spigotmc.org/wiki/learning-the-items-yml/
+**# Still being transferred from the spigotmc wiki, see the page here; https://www.spigotmc.org/wiki/learning-the-items-yml/**
 
 <p align="center">
 If you feel like something is missing and needs to be added or clarified please send me a message on <a href="https://www.spigotmc.org/conversations/add?to=RockinChaos">spigot</a> or <a href="https://discord.gg/D5FnJ7C">join our discord server</a> and I will add it.​
