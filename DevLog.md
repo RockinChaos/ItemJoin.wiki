@@ -28,6 +28,9 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 * Bug with global commands.
 * Bug with WorldGuard being enabled randomly even though it wasn't being utilized.
 * Bug with WorldGuard not being enabled when using the Region-Enter clearing option.
+* Bug with drop-full itemflag not functioning properly.
+* Bug with give-next itemflag not functioning properly.
+* Bug with skulls not having the skull-owner skins properly drawn.
 
 **Changed:**
 * `commands-sequence: RANDOM`
