@@ -105,19 +105,6 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 > This is the message sent (if a data-value exists) for `%item%`.
 
 
-## Save
-> These messages are sent in relation to the `/itemjoin save` command.
-
-#### playerSavedItem
-> This is the message sent when the executing player successfully saves the item they are holding as `%item%`.
-
-#### playerFailedSavedItem
-> This is the message sent when the executing player tries to save the custom item as `%item%` while not holding an item.
-
-#### invalidSyntax
-> This is the message sent when the executing player fails to properly identify the `/itemjoin save` command.
-
-
 ## List
 > These messages are sent in relation to the `/itemjoin list` command.
 
