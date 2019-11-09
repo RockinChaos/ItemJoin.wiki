@@ -27,7 +27,7 @@ If you are having troubles setting up the items, such as spacing or not knowing 
 * [Creating a Custom Golden Apple (Effects)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-golden-apple-effects)
 * [Creating a Custom Banner (Patterns)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-banner-patterns)
 * [Creating Custom Dyed Armor](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-custom-dyed-armor)
-* [Dynamic Item Explanation](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Itemsdynamic-item-explanation)
+* [Dynamic Item Explanation](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#dynamic-item-explanation)
 * [Animated Item Explanation](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#animated-item-explanation)
 
 ---
