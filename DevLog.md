@@ -17,8 +17,12 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 ## Changelog
 
 **Added:**
+* Officially updated to Minecraft 1.15.
 * `commands-sequence: RANDOM_SINGLE`
   * This will execute ONE of the commands that have been listed for the item, randomly with all lines having equal values.
+* Custom model data support.
+  * Simply define `data: 12` for your item and replace 12 with the damage value you wish for the item to take. If the items max damage value is 150 and you set the custom texture to be applied for the damage value 140 you would put 10 as your `data` on the item.
+  * Automagically makes the item unbreakable and hides the unbreakable text once the texture is applied.
 
 **Fixed:**
 * Bug with skull-textures in animations/dynamic updating.
@@ -31,7 +35,9 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 * Bug with drop-full itemflag not functioning properly.
 * Bug with give-next itemflag not functioning properly.
 * Bug with skulls not having the skull-owner skins properly drawn.
+* Bug with hex colors on leather armor.
 
 **Changed:**
 * `commands-sequence: RANDOM`
   * This no longer has the functionality of executing a single command line randomly, this now executes ALL command lines in a random order, with all lines having equal values.
+* Massive optimizations to existing code...
