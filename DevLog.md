@@ -11,8 +11,8 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 </p>
 
 <p align="center">
-![](https://i.imgur.com/2RikW8q.png)
 </p>
+![](https://i.imgur.com/2RikW8q.png)
 
 ## Changelog
 
