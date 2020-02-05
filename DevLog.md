@@ -13,7 +13,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 <p align="center">
 </p>
 
-![](https://i.imgur.com/2RikW8q.png)
+![](https://i.imgur.com/zrmii6H.png)
 
 ## Changelog
 
