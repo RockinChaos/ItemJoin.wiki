@@ -11,7 +11,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 </p>
 
 <p align="center">
-<b>ItemJoin-v5.0.6-SNAPSHOT</b>
+![](https://i.imgur.com/2RikW8q.png)
 </p>
 
 ## Changelog
