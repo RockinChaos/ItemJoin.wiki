@@ -27,6 +27,9 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 * Massive additions to the API.
   * See; https://github.com/RockinChaos/ItemJoin/blob/master/src/me/RockinChaos/itemjoin/api/ItemJoinAPI.java
 * Delete option to the ItemJoin Menu.
+* New itemflag `move-next`
+  * Adding this to an item will tell it to move any item that it finds in its dedicated slot to the next available slot. Essentially making it so you can move an existing item out of the way so the custom item can be put in its slot.
+* Support for the `count-lock` itemflag on `TOTEM_OF_UNDYING`.
 
 **Fixed:**
 * Bug with skull-textures in animations/dynamic updating.
@@ -44,6 +47,11 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 * Bug with item-craftable itemflag.
 * Bug with count-lock itemflag.
 * Bug with crafting items.
+* Bugs with fireworks not working properly when missing certain options.
+* Bug with skull-textures not saving when adding/modifying them in the GUI menu.
+* Bug with crafting items being given back on death.
+* Bug with active commands throwing error codes when missing certain options.
+* Bug with checking for updates due to the website API being changed.
 * Updated optional dependencies.
 
 **Changed:**
