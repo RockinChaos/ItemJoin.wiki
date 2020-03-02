@@ -148,6 +148,8 @@ items:
     commands-type: interact, inventory
     commands-sequence: ALL, RANDOM
     commands-sound: BLOCK_NOTE_PLING
+    commands-particle: FIREWORK:BLACK:RED:BURST:3
+    commands-warmup: 5
     commands-cost: 25
     commands-cooldown: 5
     cooldown-message: '&7[&eItemJoin&7] &a[%item%&a] &cis on cooldown for &a%timeleft% &cseconds..'
@@ -276,6 +278,7 @@ These are custom itemflags, all itemflags with description are listed below, Ite
 ### Currently available itemflags:
 * **vanilla** - Allows the giving of default unmodified no-name items. Please note if you choose to use commands or itemflags, etc. They will not function since all this does is allow ItemJoin to give a vanilla type item that can have a modified name or lore if defined.
 * **vanilla-status** - Applying this itemflag to an item will allow any item with the vanilla itemflag retain its functionality to ItemJoin without applying any NBTTags to the item. This is useful for trying to implement items being used by other plugins so they can retain their functionality while also (not being given on every join).
+* **vanilla-control** - Allows the item to be given as a vanilla item although, commands, itemflags, and other ItemJoin features will still continue to function. There will be no DataTags or ItemJoin item identifiers on the item, so the item can be given by another plugin (created by another plugin and given) and ItemJoin will still see it as an ItemJoin item. The downside is that if players have access to color codes and lore modification plugins they can rename a regular item to an ItemJoin item and it will function as such. Use with caution.
 * **first-join** - This will only give the item when joining the server for the first time, to get the item every time you join just remove this itemflag. If you want to give the item once per-world entrance, use the first-world itemflag.
 * **first-world** - This will only give the specified item once per world for each player.
 * **ip-limit** - This will only give the item after checking the IP of a player, so if someone has already joined and then joins with an alt the alt will not get the item, preventing players from loading up on free items. This will limit the item to the player's IP address.
@@ -294,7 +297,10 @@ These are custom itemflags, all itemflags with description are listed below, Ite
 * **disposable** - If a command is run from the item it will remove x1 of the item from the player's inventory.
 * **item-repairable** - This will block the usage of the specified ItemJoin item in an anvil repair recipe. If this itemflag is also used on a consumable recipe item such as a diamond the itemflag will still prevent the repair of an item.
 * **item-craftable** - This will block the usage of the specified ItemJoin item in a crafting recipe via the crafting table or the player's own personal crafting menu. If an item using this itemflag is placed in either of those following locations the item will be automatically moved back to the first available slot of the player's inventory.
+* **item-modifiable** - This will prevent the specified item from being modified via an ANVIL or ENCHANTING.
 * **always-give** - This will always give the specified ItemJoin item when a player acts upon one of the defined triggers such as on join. This itemflag also has multiple functions, allowing the hasItem restriction bypass on the regular `/itemjoin get <item>` and `/itemjoin get <item> <player>` with no amount being specified.
+* **give-next** - This will function similar to the Arbitrary slot idea, any item with a dedicated number slot from 0 to 35 with this itemflag will function as normal if the dedicated slot is empty. However, if it is full, it will give the item in the next available slot AFTER the preceding dedicated slot. The Arbitrary would simply give the item to the first available slot rather than the slot after the dedicated slot.
+* **drop-full** - This simply gives the item the ability to drop itself onto the ground when attempting to give the item to the player. The item will drop if the player's inventory is full. This functionality works with any slot type including custom and arbitrary slots.
 * **allow-modifications** - Allows the item to still function as a normal ItemJoin item if the ENCHANTMENTS, BOOK PAGES, NAME, LORE, and item COUNT are modified by the player or a plugin.
 * **overwrite** - This will perform exactly the same as the items-Overwrite boolean in the items.yml except it is item-specific. Applying this itemflag to the item will prevent that specific item from overwriting any other items in the player's inventory whether they are ItemJoin related or not. This itemflag will take priority over the items-Overwrite boolean.
 * **AllowOpBypass** - This would allow the user IF THEIR OP to bypass most of these itemflags. It will work on ALL non-item modifying flags. This would NOT work on unbreakable, hide-attributes, stuff like that.
@@ -420,6 +426,10 @@ You can set it up as such to use all of the executors or you can remove the ones
 
 As for the commands cooldowns, it is as simple as it gets! It sets the time in seconds that the items command will be on cooldown for. If the commands are on cooldown then it will send a cooldown message, sends the player the cooldown message when the item is on cooldown.
 
+You can also set a warmup delay to execute the command by adding `commands-warmup` to the item, this is the delay in seconds it will take before the command is executed. Certain interactions or swapping items will cancel this action.
+
+You are able to setup `commands-particle` for the item as well. There are two formats for this, the main one is `commands-particle: PARTICLE:LIFETIME` where the particle is the name of the particle and the lifetime is the time in seconds which the effect is alive for. The second way is custom particles and you can request your own to be added, currently there is only one which is a firework; `commands-particle: PROJECTILETYPE:STARTCOLOR:ENDCOLOR:PATTERN:LIFETIME` Example; `commands-particle: FIREWORK:BLACK:RED:BURST:3`
+
 There are also commands-sequence identifiers, you can specify either RANDOM or ALL to either execute one of the commands RANDOMly given an even percentage between each command or execute ALL commands (normally). There is also the option to execute the commands as SEQUENTIAL, however, this technically doesn't do anything different it just executes the commands in order.
 Note; you do not have to add commands-sequence if you just simply want all the commands to execute as normal in a "sequential order".
 
@@ -456,6 +466,7 @@ If you still do not understand what each does;
 * **serverswitch**, sends the player to that directed server name. (Intended for use on switching server that is using BungeeCord).
 * **delay**, executes the commands after this identifier, delayed by the specified amount of ticks.
 * **message**, sends the player a custom message of your choosing.
+* **swap-item**, changes the item in the player's hand to another existing ItemJoin item. This will replace the existing item in their hand to another custom item, however, it will ignore the defined slot and place it in the exact slot the previous item existed in.
 
 Along with these command instances come a few optional command identifiers that can perform some interesting actions.
 **Closing a player's inventory** - You can specify `[close]` for all player, console, op, and default commands to close the player's inventory once the command is executed. This specifically closes the executing player's inventory, so despite it being executed by the console, it will close the player's inventory since obviously the console does not have an inventory. Example, `'player: [close]'`
@@ -475,6 +486,7 @@ items:
         - 'delay: 100'
         - 'server: survival'
         - 'say I am executed by player since I dont have a executor...'
+        - 'swap-item: ultra-item'
       right-click:
         - 'console: gamemode 1 %player%'
         - 'message: &eYou have been set to creative mode.'
@@ -487,6 +499,8 @@ items:
     commands-type: interact, inventory
     commands-sequence: ALL, RANDOM
     commands-sound: BLOCK_NOTE_PLING
+    commands-particle: HEART:3
+    commands-warmup: 5
     commands-cost: 25
     commands-cooldown: 5
     cooldown-message: '&7[&eItemJoin&7] &a[%item%&a] &cis on cooldown for &a%timeleft% &cseconds..'
@@ -507,6 +521,7 @@ These placeholders I have added I call internal placeholders as they are only ac
 * **%player_location%** - Displays the player's current location (x, y, z).
 * **%player_health%** - Displays the player's current health.
 * **%player_food%** - Displays the player's current food level.
+* **%player_interact%** - Currently limited to ItemCommands, replaces with the name of the player which you have left-clicked or right-clicked. Example; `/duel %player_interact%`
 
 
 ## Creating a Custom Book
