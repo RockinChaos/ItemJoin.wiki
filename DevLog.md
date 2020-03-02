@@ -19,6 +19,8 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 
 **Added:**
 * Officially updated to Minecraft 1.15.
+  * Nothing notable has changed, everything functions as intended when updating.
+  * Exception: Book pages API has been changed.
 * `commands-sequence: RANDOM_SINGLE`
   * This will execute ONE of the commands that have been listed for the item, randomly with all lines having equal values.
 * Custom model data support.
