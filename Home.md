@@ -1,4 +1,4 @@
-![](https://i.imgur.com/oQ5d9NF.png)
+![](https://i.imgur.com/zXs2ka8.png)
 
 <p align="center">
  Welcome to ItemJoin's Wiki!<br>
