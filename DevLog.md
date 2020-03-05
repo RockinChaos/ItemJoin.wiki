@@ -31,7 +31,18 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 * Delete option to the ItemJoin Menu.
 * New itemflag `move-next`
   * Adding this to an item will tell it to move any item that it finds in its dedicated slot to the next available slot. Essentially making it so you can move an existing item out of the way so the custom item can be put in its slot.
-* Support for the `count-lock` itemflag on `TOTEM_OF_UNDYING`.
+* Support for the `count-lock` itemflag on the `TOTEM_OF_UNDYING` item.
+* Support for MySQL (External Database) connections.
+  * You will need to add the following to your config.yml or generate a new config.yml to setup MySQL connections.
+```
+Database:
+  MySQL: false
+  host: 'localhost'
+  port: 3306
+  table: 'database_name'
+  user: 'root'
+  pass: 'password'
+```
 
 **Fixed:**
 * Bug with skull-textures in animations/dynamic updating.
