@@ -43,6 +43,11 @@ Database:
   user: 'root'
   pass: 'password'
 ```
+* New `commands-item` cost to custom items.
+  * Setting `commands-item` to an item will try to remove the defined `Material` from the player before running the command.
+  * To set the amount of item cost to be charged add the `commands-cost` integer to the item, this is now a dual purpose identifier.
+  * Example; `commands-item: EMERALD` `commands-cost: 3`
+  * This will remove three emeralds from the player's inventory before running the command. If you do not define the `commands-cost` it will remove one emerald by default.
 
 **Fixed:**
 * Bug with skull-textures in animations/dynamic updating.
