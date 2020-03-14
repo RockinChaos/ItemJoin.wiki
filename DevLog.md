@@ -48,6 +48,18 @@ Database:
   * To set the amount of item cost to be charged add the `commands-cost` integer to the item, this is now a dual purpose identifier.
   * Example; `commands-item: EMERALD` `commands-cost: 3`
   * This will remove three emeralds from the player's inventory before running the command. If you do not define the `commands-cost` it will remove one emerald by default.
+* New Global Death-Drops and Self-Drops prevention settings.
+  * Self-Drops: Prevents the dropping of ALL items globally when a player tries to drop it.
+  * Death-Drops: Prevents the dropping of ALL items globally when a player dies.
+  * Since the config.yml will not be regenerated, to use this you will need to add the Self-Drops and Death-Drops sections to your Prevent section.
+```
+Prevent:
+  Pickups: DISABLED
+  itemMovement: DISABLED
+  Self-Drops: DISABLED
+  Death-Drops: DISABLED
+  Bypass: CREATIVE, OP 
+```
 
 **Fixed:**
 * Bug with skull-textures in animations/dynamic updating.
