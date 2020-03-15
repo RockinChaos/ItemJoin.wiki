@@ -69,7 +69,7 @@ Prevent:
       un-equip:
       - 'message: &cYou have unequipped this item!'
 ```
-* On-Hold command types.
+* On-Hold command type.
   * This functions by executing the command when holding the item in your main or offhand every x seconds until the item is no longer being held.
   * The every x seconds are defined via the items commands-cooldown.
 ```
