@@ -71,7 +71,7 @@ Prevent:
 ```
 * On-Hold command type.
   * This functions by executing the command when holding the item in your main or offhand every x seconds until the item is no longer being held.
-  * The every x seconds are defined via the items commands-cooldown.
+  * The every x seconds is defined via the items commands-cooldown, if no cooldown is defined it will default to every 1 second(s) to prevent server crashing.
 ```
     commands:
       on-hold:
