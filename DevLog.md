@@ -60,6 +60,15 @@ Prevent:
   Death-Drops: DISABLED
   Bypass: CREATIVE, OP 
 ```
+* On-Equip and Un-Equip command types.
+  * This only works for items that can be placed into armor slots and runs the commands per on-equip and un-equip action.
+```
+    commands:
+      on-equip:
+      - 'message: &aYou have equipped this item!'
+      un-equip:
+      - 'message: &cYou have unequipped this item!'
+```
 
 **Fixed:**
 * Bug with skull-textures in animations/dynamic updating.
