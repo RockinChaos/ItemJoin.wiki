@@ -71,11 +71,23 @@ Prevent:
 ```
 * On-Hold command type.
   * This functions by executing the command when holding the item in your main or offhand every x seconds until the item is no longer being held.
-  * The every x seconds is defined via the items commands-cooldown, if no cooldown is defined it will default to every 1 second(s) to prevent server crashing.
+  * The every x seconds is defined via the items commands-cooldown, if no cooldown is defined it will default to every 1 second(s) to prevent server crashes.
 ```
     commands:
       on-hold:
       - 'message: &aYou are holding an item..'
+```
+* On-Receive command type.
+  * This functions by executing the command when the player receives the item. This allows you to execute a command every x seconds for every x number of times.
+  * The every x number of times is defined via the new commands-receive, if no receive count is defined it will default to only 1 execution cycle.
+  * The every x seconds is defined via the items commands-cooldown, if no cooldown is defined it will default to every 1 second(s) to prevent server crashes.
+  * In the example below, the command will be executed 3 times with a 2-second cooldown or (delay) in-between each command execution.
+```
+    commands:
+      on-receive:
+      - 'message: &aYou have been given an item.'
+    commands-receive: 3
+    commands-cooldown 2
 ```
 
 **Fixed:**
