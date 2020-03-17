@@ -89,6 +89,19 @@ Prevent:
     commands-receive: 3
     commands-cooldown 2
 ```
+* `RANDOM_LIST` commands-sequence.
+  * You can now define commands lists to be randomly selected from when performing the specified action. The listed commands will only execute if you specify `commands-sequence: RANDOM_LIST` as this will randomly select a list of commands to execute with equal values.
+  * In the example below, there are two commands lists defined for the right-click action. Since there are only two lists it has a 50% chance to be a winner or 50% chance to be a loser.
+```
+    commands:
+      right-click:
+          winner:
+          - 'message: &aYou have won the dice role!'
+          - 'console: give %player% diamond 64'
+          loser:
+          - 'message: &cYou have lost the dice role..'
+          - 'console: kill %player%'
+```
 
 **Fixed:**
 * Bug with skull-textures in animations/dynamic updating.
