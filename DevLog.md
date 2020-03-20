@@ -23,9 +23,21 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
   * Exception: Book pages API has been changed.
 * `commands-sequence: RANDOM_SINGLE`
   * This will execute ONE of the commands that have been listed for the item, randomly with all lines having equal values.
-* Custom model data support.
+* Custom durability data support.
   * Simply define `data: 12` for your item and replace 12 with the damage value you wish for the item to take. If the items max damage value is 150 and you set the custom texture to be applied for the damage value 140 you would put 10 as your `data` on the item.
   * Automagically makes the item unbreakable and hides the unbreakable text once the texture is applied.
+* Custom Model Data support (1.14+)
+   * You can add the model data so each item has its own individual texture through the `/itemjoin menu` under the data section or by adding `model-data: 10001` to your item for example.
+   * Note: This is the numerical value you assigned in the .json file.
+Example;
+```
+  carrot-item:
+    id: CARROT_ON_A_STICK
+    slot: 0
+    model-data: 10000001
+    triggers: join
+    enabled-worlds: world, world_nether
+```
 * Massive additions to the API.
   * See; https://github.com/RockinChaos/ItemJoin/blob/master/src/me/RockinChaos/itemjoin/api/ItemJoinAPI.java
 * Delete option to the ItemJoin Menu.
