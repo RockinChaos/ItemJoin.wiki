@@ -29,15 +29,6 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 * Custom Model Data support (1.14+)
    * You can add the model data so each item has its own individual texture through the `/itemjoin menu` under the data section or by adding `model-data: 10001` to your item for example.
    * Note: This is the numerical value you assigned in the .json file.
-Example;
-```
-  carrot-item:
-    id: CARROT_ON_A_STICK
-    slot: 0
-    model-data: 10000001
-    triggers: join
-    enabled-worlds: world, world_nether
-```
 * Massive additions to the API.
   * See; https://github.com/RockinChaos/ItemJoin/blob/master/src/me/RockinChaos/itemjoin/api/ItemJoinAPI.java
 * Delete option to the ItemJoin Menu.
