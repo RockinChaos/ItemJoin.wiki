@@ -30,7 +30,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
    * You can add the model data so each item has its own individual texture through the `/itemjoin menu` under the data section or by adding `model-data: 10001` to your item for example.
    * Note: This is the numerical value you assigned in the .json file.
 * Massive additions to the API.
-  * See the href="https://github.com/RockinChaos/ItemJoin/blob/master/src/me/RockinChaos/itemjoin/api/ItemJoinAPI.java">API Class</a>
+  * See the <a>href="https://github.com/RockinChaos/ItemJoin/blob/master/src/me/RockinChaos/itemjoin/api/ItemJoinAPI.java">API Class</a>
 * Delete option to the ItemJoin Menu.
 * New itemflag `move-next`
   * Adding this to an item will tell it to move any item that it finds in its dedicated slot to the next available slot. Essentially making it so you can move an existing item out of the way so the custom item can be put in its slot.
