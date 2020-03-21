@@ -463,6 +463,7 @@ If you still do not understand what each does;
 * **op**, executes the command as if the player executed it themselves, but ignoring all the permissions (as if they were Oped.
 * **player**, executes the command as if the player executed it as themselves.
 * **server**, sends the player to that directed server name. (Intended for use on switching server that is using BungeeCord).
+* **bungee**, executes a bungeecord command, certain commands may not work.
 * **delay**, executes the commands after this identifier, delayed by the specified amount of ticks.
 * **message**, sends the player a custom message of your choosing.
 * **swap-item**, changes the item in the player's hand to another existing ItemJoin item. This will replace the existing item in their hand to another custom item, however, it will ignore the defined slot and place it in the exact slot the previous item existed in.
