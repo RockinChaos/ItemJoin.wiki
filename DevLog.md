@@ -132,5 +132,10 @@ Prevent:
 **Changed:**
 * `commands-sequence: RANDOM`
   * This no longer has the functionality of executing a single command line randomly, this now executes ALL command lines in a random order, with all lines having equal values.
+* JSON Books have been recoded and reformatted.
+  * New JSON formatting is `<TYPE:VALUE>`
+  * Current types are `open_url`, `run_command`, `show_text`, and `text`.
+  * Replace value with the value of your intention such as a text to be shown or a command to be executed.
+  * Example(s); `<text:I am a clickable hover text component><show_text:Visit the website! \nAnyone is welcome.><open_url:https://www.craftationgaming.com>`
 * Massive optimizations to existing code...
 * Clear-items delay is now properly set to ticks instead of seconds.
