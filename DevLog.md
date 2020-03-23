@@ -15,6 +15,10 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 
 ![](https://i.imgur.com/zrmii6H.png)
 
+<p align="center">
+<b>Notice:</b> All previously given <b>JSON Books</b> will BREAK when updating. To resolve this add the <b>dynamic</b> itemflag to the book item. If you do not use JSON Books or you are continuously giving players new JSON Books or you are just now creating a new JSON Books do not worry about these changes. See the changes section below for the new <b>proper</b> JSON formatting.
+</p>
+
 ## Changelog
 
 **Added:**
