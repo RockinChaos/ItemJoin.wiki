@@ -68,7 +68,7 @@ Prevent:
   Bypass: CREATIVE, OP 
 ```
 * On-Equip and Un-Equip command types.
-  * This only works for items that can be placed into armor slots and runs the commands per on-equip and un-equip action.
+  * This only works for items that can be placed into armor slots and run the commands per on-equip and un-equip action.
 ```
     commands:
       on-equip:
@@ -137,7 +137,7 @@ Prevent:
 **Changed:**
 * `commands-sequence: RANDOM`
   * This no longer has the functionality of executing a single command line randomly, this now executes ALL command lines in a random order, with all lines having equal values.
-* JSON Books have been recoded and reformatted.
+* JSON Books have been re-coded and reformatted.
   * Old JSON Books prior to this update will BREAK unless you add the dynamic itemflag to the item.
   * New JSON formatting is `<TYPE:VALUE>`
   * Current types are `open_url`, `run_command`, `show_text`, and `text`.
