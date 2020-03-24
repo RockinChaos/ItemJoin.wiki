@@ -125,7 +125,8 @@ Prevent:
 * Bug with cancel-events itemflag not always working properly.
 * Bug with item-craftable itemflag.
 * Bug with count-lock itemflag.
-* Bug with crafting items.
+* Bugs with crafting items.
+* Bug with items-Overwrite boolean and Overwrite itemflag not functioning.
 * Bugs with fireworks not working properly when missing certain options.
 * Bug with skull-textures not saving when adding/modifying them in the GUI menu.
 * Bug with crafting items being given back on death.
