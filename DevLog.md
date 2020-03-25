@@ -11,7 +11,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 </p>
 
 <p align="center">
-v5.0.7-SNAPSHOT
+<b>v5.0.7-SNAPSHOT</b>
 </p>
 
 ## Changelog
