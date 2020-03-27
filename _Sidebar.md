@@ -15,6 +15,4 @@
   * [Config.yml](https://github.com/RockinChaos/ItemJoin/wiki/Config.yml)
   * [Lang.yml](https://github.com/RockinChaos/ItemJoin/wiki/Lang.yml)
 
-
-
 [<img src="https://i.imgur.com/MzxigGA.png">](https://www.spigotmc.org/resources/signutils.66019/)
