@@ -1,4 +1,5 @@
 ![](https://i.imgur.com/7rOdaq5.png)
+---
 
 <p align="center">
 These are the changes in the latest versions of the snapshots and are pending official release.
