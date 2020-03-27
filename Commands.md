@@ -1,4 +1,5 @@
 ![](https://i.imgur.com/7rOdaq5.png)
+---
 
 **Index:**
 * [/itemjoin get](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-get)
