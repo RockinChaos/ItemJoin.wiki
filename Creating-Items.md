@@ -1,4 +1,5 @@
 ![](https://i.imgur.com/7rOdaq5.png)
+---
 
 <p align="center">
 If you feel like something is missing and needs to be added or clarified please send me a message on <a href="https://www.spigotmc.org/conversations/add?to=RockinChaos">spigot</a> or <a href="https://discord.gg/D5FnJ7C">join our discord server</a> and I will add it.​
