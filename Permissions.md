@@ -1,4 +1,5 @@
 ![](https://i.imgur.com/7rOdaq5.png)
+---
 
 **Index:**
 * [itemjoin.use](https://github.com/RockinChaos/ItemJoin/wiki/Permissions#itemjoinuse)
