@@ -1,4 +1,5 @@
 ![](https://i.imgur.com/7rOdaq5.png)
+---
 
 <p align="center">
 Bugs or issues left in a review will not be answered.<br>
