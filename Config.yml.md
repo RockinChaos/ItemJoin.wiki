@@ -1,4 +1,5 @@
 ![](https://i.imgur.com/7rOdaq5.png)
+---
 
 **Index:**
 * [General](https://github.com/RockinChaos/ItemJoin/wiki/Config.yml#general) - These are typically general maintenance settings that do not affect functionality.
