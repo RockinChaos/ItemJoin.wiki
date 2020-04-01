@@ -35,6 +35,8 @@ Clear-Items:
   Options: PROTECT
   Blacklist: '{id:BEDROCK}, {slot:0}, {name:Blazefury}'
 ```
+* ClickEvent `change_page` for JSON Books.
+  * Example; `<change_page:2>`
 
 **Fixed:**
 * Bug with dynamic book items breaking.
@@ -45,3 +47,5 @@ Clear-Items:
 * The Options for clear items now support `PROTECT_OP` and `PROTECT_CREATIVE`.
   * This prevents op and/or creative mode players from having their items cleared.
   * Removed the Bypass section for clear items, this is no longer needed.
+* Removed `Log-Coloration` from the config.yml.
+  * This is no longer needed as ItemJoin now uses the server logger to send messages which are no longer sent with color codes.
