@@ -40,6 +40,15 @@ Clear-Items:
 
 **Fixed:**
 * Bug with dynamic book items breaking.
+* Bug with JSON book items breaking if no pages were defined.
+* Bug with crafting items clearing chests when stopping the server.
+  * Occurred when players had a chest open at the time of server stop.
+* Bug with crafting items being put into chests if opened quickly enough.
+* Bug with MySQL not supporting UTF-8 symbols.
+* Bug with the protocol manager.
+* Bug with self-drops itemflag.
+* Bug with regions, items not being given and removed properly.
+* Bug with limit-modes, items not being given and removed properly.
 * Issues with Map Items.
 * Other random bugs.
 
@@ -49,3 +58,11 @@ Clear-Items:
   * Removed the Bypass section for clear items, this is no longer needed.
 * Removed `Log-Coloration` from the config.yml.
   * This is no longer needed as ItemJoin now uses the server logger to send messages which are no longer sent with color codes.
+* Rewrote a lot of core code.
+  * Massive optimizations, performance increase.
+  * Added commenting to every single plugin method.
+  * Added commenting to every class file with the new license format.
+* Database tables now start with the prefix `ij_`.
+  * Helps make them unique and easy to identify.
+* The Licensing is now properly being attached to the jar file and now has a new license [GNU Lesser General Public License v3.0] instead of the previous restrictive custom license.
+* Updated issues templates, readme, and other git files.
