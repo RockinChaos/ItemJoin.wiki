@@ -37,6 +37,10 @@ Clear-Items:
 ```
 * ClickEvent `change_page` for JSON Books.
   * Example; `<change_page:2>`
+* First-Life trigger.
+  * Gives the player the item ONLY ONCE upon joining the server, however upon respawning the item will always be given.
+* Glowing itemflag.
+  * Gives the item the "enchanted" glowing effect.
 
 **Fixed:**
 * Bug with dynamic book items breaking.
@@ -49,6 +53,9 @@ Clear-Items:
 * Bug with self-drops itemflag.
 * Bug with regions, items not being given and removed properly.
 * Bug with limit-modes, items not being given and removed properly.
+* Bug with switching worlds duplicating crafting items.
+* Bug with closing inventory with a prepared crafting item duplicating.
+* Bug with Obtain-Items-OP permissions.
 * Issues with Map Items.
 * Other random bugs.
 
@@ -58,6 +65,7 @@ Clear-Items:
   * Removed the Bypass section for clear items, this is no longer needed.
 * Removed `Log-Coloration` from the config.yml.
   * This is no longer needed as ItemJoin now uses the server logger to send messages which are no longer sent with color codes.
+* Defining an item with 100 percent probability now sends a console error.
 * Rewrote a lot of core code.
   * Massive optimizations, performance increase.
   * Added commenting to every single plugin method.
