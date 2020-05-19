@@ -426,9 +426,25 @@ items:
 ## Establishing ItemCommands
 
 First off, we have to start by setting up the command actions. These will be the actions the player has to do to activate the commands.
-There are 7 types of executors: multi-click, multi-click-air, right-click, right-click-air, left-click, left-click-air, inventory, and physical.
-It is not recommended to use physical and it is disabled by default because this executes the command if a player steps on a pressure plate, hits a mob, opens a chest, or any other physical actions with that item in your hand it will run any commands it has.
-You can set it up as such to use all of the executors or you can remove the ones you don't want to use. See the example below for how the executors should be set up.
+These are the different types of commands triggers: 
+multi-click - Executes the commands when the player is left or right-clicking a block or the air with the item in their hand.
+multi-click-air - Executes the commands when the player is left or right-clicking the air with the item in their hand.
+multi-click-block -Executes the commands when the player is left or right-clicking a block with the item in their hand.
+right-click - Executes the commands when the player is right-clicking a block or the air with the item in their hand.
+right-click-air - Executes the commands when the player is right-clicking the air with the item in their hand.
+right-click-block - Executes the commands when the player is right-clicking a block with the item in their hand.
+left-click - Executes the commands when the player is left-clicking a block or the air with the item in their hand.
+left-click-air - Executes the commands when the player is left-clicking the air with the item in their hand.
+left-click-block - Executes the commands when the player is left-clicking a block with the item in their hand.
+inventory - Executes the commands upon interacting with the item with the inventory open.
+on-equip - Executes the commands when equipping the item into an armor slot.
+un-equip - Executes the commands when unequipping the item from an armor slot.
+on-hold - Executes the commands every x second(s) while the player is holding the item. Every x second(s) is defined by setting the wait value as the `commands-cooldown`.
+on-receive - Executes the commands when the player receives the item for every x second(s) for every x number of times. Every x second(s) is defined by setting the wait value as the `commands-cooldown`. The every x number of times is defined by adding `commands-receive` to the item and setting a numerical value.
+physical - It is not recommended to use physical and it is disabled by default because this executes the command if a player steps on a pressure plate, hits a mob, opens a chest, or any other physical actions with that item in your hand it will run any commands it has.
+
+
+You can set it up as such to use all of the commands triggers or you can remove the ones you don't want to use. See the example below for how the triggers should be set up.
 
 As for the commands cooldowns, it is as simple as it gets! It sets the time in seconds that the items command will be on cooldown. If the commands are on cooldown then it will send a cooldown message, sends the player the cooldown message when the item is on cooldown.
 
@@ -440,11 +456,23 @@ You are able to setup `commands-particle` for the item as well. There are two fo
 
 There are also commands-sequence identifiers
 SEQUENTIAL - Executes the commands in order.
-RANDOM - Executes ALL of the commands in a random order.
+RANDOM - Executes ALL of the commands in random order.
 RANDOM_SINGLE - Executes a single command that is randomly chosen.
-RANDOM_LIST - Executes a random list of commands.
+RANDOM_LIST - Executes a random list of commands, remember multi-list commands will only be executed if this is defined as your command-sequence.
 
-Note; you do not have to add commands-sequence, if no sequence is defined they will simply just execute sequentially.
+In this example of `RANDOM_LIST`, there are two commands lists defined for the right-click action. Since there are only two lists it has a 50% chance to be a winner or 50% chance to be a loser.
+```
+    commands:
+      right-click:
+          winner:
+          - 'message: &aYou have won the dice role!'
+          - 'console: give %player% diamond 64'
+          loser:
+          - 'message: &cYou have lost the dice role..'
+          - 'console: kill %player%'
+```
+
+Note; you do not have to add commands-sequence if no sequence is defined they will simply just execute sequentially.
 
 ![](https://i.imgur.com/2q4WvRU.png)
 
@@ -548,26 +576,38 @@ The way books are created has been completely rewritten, so now it is a lot easi
 Custom books also support JSON events, along with support for all PlaceholderAPI placeholders, as well as default ItemJoin internal placeholders.
 NOTE; JSON events such as hover/open_url/run_command/etc will not work on MC 1.7 and below as Minecraft does not support it for books. (Text Components)
 
-Remember for each JSON type "action" the hover type must be set to that action. Such as open_url, run_command, or text.
+Creating a JSON event is easy, they are simply defined via `<TYPE:VALUE>` The type is the JSON event which currently are open_url, run_command, show_text, text, and change_page. The value is the desired value aka, text, command, or page number for example. What is also great about this system is you can link multiple JSON events as shown in the example below. 
 
-Simply to create a hover event, take the example event below and fill in the value to be what is shown when the player hovers above the text, then after that replace the text "What is your name?" with the custom text you wish to appear on the page. This line of text will be the one you have to hover on to show the value text.
-
-Example of a hover JSON event;
+Example of a JSON event;
 ```
-<hover type="text" value="%player% of course!">"What is your name?"</hover>
+<text:I am a clickable hover text component><show_text:Visit the website! \nAnyone is welcome.><open_url:https://www.craftationgaming.com>
 ```
 ![](https://i.imgur.com/e8bo3NU.png)
 
 Creating open_url and run_command events are very similar to the hover event, take the example event below and fill in the value to be executed when the player clicks on the text, then after that replace the text "Click to view ItemJoin." or "Click to run a Command." with the custom text you wish to appear on the page. This line of text will be the one you have to hover on to show the value text.
 
-Example of a open_url JSON event;
+Example of an open_url JSON event;
 ```
-<hover type="open_url" value="https://www.spigotmc.org/resources/itemjoin.12661/">"Click to view ItemJoin."</hover>
+<open_url:https://www.spigotmc.org/resources/itemjoin.12661/>
 ```
+This still needs a text so that it is clickable which is where linking multiple JSON events comes into play;
+```
+<text:&aView the resource><open_url:https://www.spigotmc.org/resources/itemjoin.12661/>
+```
+You can also link in regular text (non-JSON event text) with JSON events.
+```
+&aView the resource<open_url:https://www.spigotmc.org/resources/itemjoin.12661/>
+```
+
 Example of a run_command JSON event;
 ```
-<hover type="run_command" value="/say ItemJoin is so AMAZING!">"Click to run a Command."</hover>
+<run_command:/say ItemJoin is so AMAZING!>
 ```
+This as well still needs a text so that we can have a clickable command action;
+```
+<text:&aWhat is ItemJoin?><run_command:/say ItemJoin is so AMAZING!>
+```
+
 If there is something that is currently not set up for ItemJoin JSON books, you can actually input your own RAW JSON data for each book-line.
 If you have raw JSON data you can now put that as a page line to appear, for example, this would be useful for clickable hover text as shown in the example below. Simply add the "raw: " identifier and paste the raw JSON data, this can include the ["" or exclude it. Please note that this only works for each separate line on each book page.
 ```
@@ -588,43 +628,60 @@ If you have raw JSON data you can now put that as a page line to appear, for exa
 
 Here is an example of a custom book item;
 ```
-items:
   book-item:
     id: WRITTEN_BOOK
-    slot: 0
+    author: '&bRockinChaos'
+    slot: 6
     name: '&c&nCreating a Book'
-    author: '&bItemJoin'
     lore:
-      - '&7'
-      - '&7This magical book is given on join!'
+    - '&7'
+    - '&7Useful for server rules'
+    - '&7and other server information.'
     pages:
-      1:
-      - '&bYou can get this book &bon join!'
-      - '&aThis book also &asupports &ccolor codes!'
+      '1':
+      - '&aThanks for checking'
+      - '&aout &bItemJoin &aby'
+      - '<text:&b@RockinChaos#6746><open_url:https://discord.gg/D5FnJ7C><show_text:Click to visit the discord.>'
       - ''
-      - '&cHow do custom books &cwork?'
+      - '&0This is an example of'
+      - '    a &9custom book&0.'
+      - '&0-=-=-=-=-=-=-=-=-=-'
       - ''
-      - '&0You can set an &cauthor&0'
-      - '&0as shown in the items.yml'
-      - '&0I set it to &bItemJoin.'
+      - '&0You can set an &cauthor&r'
+      - '&0and you can add text'
+      - '&0components using the'
+      - '&0format <<text:TYPE><show_text:Replace TYPE with the component type. \nExample: run_command, show_text, open_url.>:<text:VALUE><show_text:Replace VALUE with the text, url or command.>>.'
+      '2':
+      - '&cHow do you specify a'
+      - '&cnew page number?'
       - ''
-      - '<hover type="text" value="%player% of course!">"Hover Mouse Here!"</hover>'
-      2:
-      - '&cHow do you identify a &cpage number?'
+      - '&0As displayed to the'
+      - '&0left in the items.yml.'
+      - '&0Create a number to'
+      - '&0specify the new page.'
+      - '&cMakesure you put'
+      - '&ceach number in order.'
       - ''
-      - '&0As displayed to the left in the items.yml'
-      - '&0Create a number to specify the new page number.'
-      - '&cMakesure you put &ceach number in order &cas shown.'
-      3:
-      - '&cHow do you create a &cnew page?'
+      - '&aNote:&0 that you can'
+      - '&0only have &b14&0 lines '
+      - '&0per page.'
+      '3':
+      - '&0I still &nneed&r help&r!'
       - ''
-      - '&cCreating new pages &cshould be pretty'
-      - '&cstraight forward for &ccopying and pasting.'
-      - '&bItemJoin &0by RockinChaos!'
+      - '&0RockinChaos is always'
+      - '&0happy to help so feel'
+      - '&0free to reach out'
+      - '&0on <text:&adiscord.><open_url:https://discord.gg/D5FnJ7C><show_text:Click to visit the discord.>'
       - ''
-      - '<hover type="open_url" value="https://www.spigotmc.org/resources/itemjoin.12661/">"Click to view ItemJoin."</hover>'
-      - '<hover type="run_command" value="/say ItemJoin is so AMAZING!">"Click to run a Command."</hover>'
+      - '&0You can also visit'
+      - '&0the <text:&9wiki page><open_url:https://github.com/RockinChaos/ItemJoin/wiki><show_text:Click to view the wiki.> &rfor'
+      - '&0additional help on'
+      - '&0the plugin including'
+      - '<text:&9custom books.><open_url:https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-book><show_text:Click for additional \nhelp with creating books.>'
+      - ''
+      - 'raw: ["",{"text":"Visit Plugin Page!","color":"gold","clickEvent":{"action":"open_url","value":"https://www.spigotmc.org/resources/itemjoin.12661/"},"hoverEvent":{"action":"show_text","value":{"text":"","extra":[{"text":"Click to visit the spigot page.","color":"green"}]}}}]'
 ```
+
 ## Creating a Custom Firework
 
 Your custom firework item's ID must be FIREWORK, if you are using Minecraft v1.13 or above it must be set to FIREWORK_ROCKET. If it is not set to either of those it will not work.
