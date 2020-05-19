@@ -208,5 +208,11 @@ There is also the option to execute these commands only once per player, via; fi
 #### itemMovement: DISABLED
 > Setting this to true will prevent players from moving around any items in their inventory on the server.
 
+#### Death-Drops: DISABLED
+> Setting this to true will prevent players from dropping any items when dying on the server.
+
+#### Self-Drops: DISABLED
+> Setting this to true will prevent players from dropping any items from their inventory on the server.
+
 #### Bypass: CREATIVE, OP
 > Currently, there is only OP and CREATIVE for this, adding CREATIVE will allow players that are in creative-mode to not be affected by the pickups or item movement restrictions, meaning players in creative or oped players will be able to move and pick up items despite the defined setting.
