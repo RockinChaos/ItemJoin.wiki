@@ -68,6 +68,10 @@ If you are wanting to include the data-value to the item which is specific to ce
 
 We also have durability, you set this to the amount of durability you want the item to have taken, such as if the item has 32 durability and you set the durability to 5 it will have 27 durability when you receive the item.
 
+Along with durability, one can define the durability data for custom textures. This can be done simply by defining `data: 12` for example where 12 is the damage you wish the item to take. If the max damage value is 150, and you set the custom texture to be applied for the damage value at 140 you would put 10 as your `data` for the item.
+
+In (1.14+) there is now official Custom Model Data support so each item has its own individual texture regardless of durability taken. This can be done by adding `model-data: 10001` to the item for example. Do note, this is the numerical value you assigned in the .json file.
+
 If the item is a consumable item or a type of interactable such as an eye of ender, you can put an item use-cooldown on it. In the example, the player has to wait 10 seconds each time they want to use an eye of ender. This prevents any and all special uses of the specified item while the item is on cooldown, this option is not limited to any certain items.
 
 Example:
@@ -147,7 +151,7 @@ items:
         - 'message: &eYou have been set to adventure mode.'
     enchantment: FIRE_ASPECT:3, DAMAGE_ALL:5, DAMAGE_UNDEAD:5, KNOCKBACK:8
     commands-type: interact, inventory
-    commands-sequence: ALL, RANDOM
+    commands-sequence: SEQUENTIAL
     commands-sound: BLOCK_NOTE_PLING
     commands-particle: FIREWORK:BLACK:RED:BURST:3
     commands-warmup: 5
@@ -301,7 +305,7 @@ These are custom itemflags, all itemflags with description are listed below, Ite
 * **item-modifiable** - This will prevent the specified item from being modified via an ANVIL or ENCHANTING.
 * **always-give** - This will always give the specified ItemJoin item when a player acts upon one of the defined triggers such as on join. This itemflag also has multiple functions, allowing the hasItem restriction bypass on the regular `/itemjoin get <item>` and `/itemjoin get <item> <player>` with no amount being specified.
 * **give-next** - This will function similar to the Arbitrary slot idea, any item with a dedicated number slot from 0 to 35 with this itemflag will function as normal if the dedicated slot is empty. However, if it is full, it will give the item in the next available slot AFTER the preceding dedicated slot. The Arbitrary would simply give the item to the first available slot rather than the slot after the dedicated slot.
-* **move-next** - If an item with this flag is given, and the slot where the item should be in is already full, it will move the old item to another slot to make room for the item with this flag.
+* **move-next** - If an item with this flag is set to be given, and the slot where the item should be set in is already full, it will move the old item to another slot to make room for the custom item.
 * **drop-full** - This simply gives the item the ability to drop itself onto the ground when attempting to give the item to the player. The item will drop if the player's inventory is full. This functionality works with any slot type including custom and arbitrary slots.
 * **allow-modifications** - Allows the item to still function as a normal ItemJoin item if the ENCHANTMENTS, BOOK PAGES, NAME, LORE, and item COUNT are modified by the player or a plugin.
 * **overwrite** - This will perform exactly the same as the items-Overwrite boolean in the items.yml except it is item-specific. Applying this itemflag to the item will prevent that specific item from overwriting any other items in the player's inventory whether they are ItemJoin related or not. This itemflag will take priority over the items-Overwrite boolean.
@@ -422,18 +426,25 @@ items:
 ## Establishing ItemCommands
 
 First off, we have to start by setting up the command actions. These will be the actions the player has to do to activate the commands.
-There are 7 types of executors: multi-click, multi-click-air, right-click, right-click-air, left-click, left-click-air, inventory and physical.
+There are 7 types of executors: multi-click, multi-click-air, right-click, right-click-air, left-click, left-click-air, inventory, and physical.
 It is not recommended to use physical and it is disabled by default because this executes the command if a player steps on a pressure plate, hits a mob, opens a chest, or any other physical actions with that item in your hand it will run any commands it has.
 You can set it up as such to use all of the executors or you can remove the ones you don't want to use. See the example below for how the executors should be set up.
 
-As for the commands cooldowns, it is as simple as it gets! It sets the time in seconds that the items command will be on cooldown for. If the commands are on cooldown then it will send a cooldown message, sends the player the cooldown message when the item is on cooldown.
+As for the commands cooldowns, it is as simple as it gets! It sets the time in seconds that the items command will be on cooldown. If the commands are on cooldown then it will send a cooldown message, sends the player the cooldown message when the item is on cooldown.
 
 You can also set a warmup delay to execute the command by adding `commands-warmup` to the item, this is the delay in seconds it will take before the command is executed. Certain interactions or swapping items will cancel this action.
 
+Commands can be defined with a `commands-cost` that will be charged from your Vault statistics. The other option is to define a `commands-item` which is the name of the material that will be removed when trying to execute the command. The number of them to be removed can be defined by the `commands-cost` and the commands will not execute if the player does not have the required number of items. Not defining a `commands-cost` will only remove one of the `commands-item` from the players inventory. An example is to have the player charged 3 emeralds to use a command by setting the following; `commands-cost: 3` `commands-item: EMERALD`
+
 You are able to setup `commands-particle` for the item as well. There are two formats for this, the main one is `commands-particle: PARTICLE:LIFETIME` where the particle is the name of the particle and the lifetime is the time in seconds which the effect is alive for. The second way is custom particles and you can request your own to be added, currently there is only one which is a firework; `commands-particle: PROJECTILETYPE:STARTCOLOR:ENDCOLOR:PATTERN:LIFETIME` Example; `commands-particle: FIREWORK:BLACK:RED:BURST:3`
 
-There are also commands-sequence identifiers, you can specify either RANDOM or ALL to either execute one of the commands RANDOMly given an even percentage between each command or execute ALL commands (normally). There is also the option to execute the commands as SEQUENTIAL, however, this technically doesn't do anything different it just executes the commands in order.
-Note; you do not have to add commands-sequence if you just simply want all the commands to execute as normal in a "sequential order".
+There are also commands-sequence identifiers
+SEQUENTIAL - Executes the commands in order.
+RANDOM - Executes ALL of the commands in a random order.
+RANDOM_SINGLE - Executes a single command that is randomly chosen.
+RANDOM_LIST - Executes a random list of commands.
+
+Note; you do not have to add commands-sequence, if no sequence is defined they will simply just execute sequentially.
 
 ![](https://i.imgur.com/2q4WvRU.png)
 
@@ -452,7 +463,7 @@ random-item:
         - 'message: &eCOMMAND 5'
     commands-type: interact, inventory
     commands-sound: BLOCK_NOTE_PLING
-    commands-sequence: RANDOM
+    commands-sequence: RANDOM_SINGLE
     commands-cooldown: 5
     cooldown-message: '&7[&eItemJoin&7] &a[%item%&a] &cis on cooldown for &a%timeleft% &cseconds..'
     triggers: join, respawn, world-change, region-enter
@@ -499,7 +510,7 @@ items:
         - 'console: gamemode 2 %player%'
         - 'message: &eYou have been set to adventure mode.'
     commands-type: interact, inventory
-    commands-sequence: ALL, RANDOM
+    commands-sequence: SEQUENTIAL
     commands-sound: BLOCK_NOTE_PLING
     commands-particle: HEART:3
     commands-warmup: 5
