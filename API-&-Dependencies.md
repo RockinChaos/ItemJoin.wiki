@@ -13,6 +13,7 @@ All plugins listed below are optional and are NOT required, ItemJoin has absolut
 ItemJoin does in-fact allow other plugins to hook into it if needed. All API options are located under `me.RockinChaos.itemjoin.api.ItemJoinAPI`.
 
 Example of the API usage; 
+
 `me.RockinChaos.itemjoin.api.ItemJoinAPI.getItems(player)` - You can as a plugin developer, give all custom items to a player by hooking into ItemJoin's new API.
 
 There are A LOT of available API methods and more are constantly being added. You can see all available methods here; [Available Methods](https://github.com/RockinChaos/ItemJoin/blob/master/src/me/RockinChaos/itemjoin/api/ItemJoinAPI.java).
