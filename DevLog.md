@@ -35,12 +35,92 @@ Clear-Items:
   Options: PROTECT
   Blacklist: '{id:BEDROCK}, {slot:0}, {name:Blazefury}'
 ```
+* Mobs Drop
+  * You can now specify a list of mobs and their probability of dropping the custom item.
+  * A probability of 1.0 is the max probability and is considered to be 100%.
+  * Formatting is ENTITY:PROBABILITY.
+  * The Entity expects an entity type input, obviously all entities will not work such as an ender pearl. The entity input should be a physical mob. List of entities here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
+  * Recommendations (not required): Set triggers to DISABLED to prevent players from getting the items on join. Set the slot of ARBITRARY--there is no real reason for this but it can help with compatibility in the future.
+```
+  mobs-item:
+    id: IRON_SWORD
+    slot: ARBITRARY
+    name: '&cStolen Sword'
+    lore:
+    - '&7Pulled from the ashes of chaos.'
+    mobs-drop:
+    - 'ZOMBIE:0.001'
+    - 'PIG:0.3'
+    triggers: DISABLED
+    enabled-worlds: world, world_the_end
+```
+* Blocks Drop
+  * You can now specify a list of mobs and their probability of dropping the custom item.
+  * A probability of 1.0 is the max probability and is considered to be 100%.
+  * Formatting is MATERIAL:PROBABILITY.
+  * The Material expects a block type input, obviously all materials will not work such as a COOKED_STEAK. The block input should be a physical block. List of materials here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+  * Recommendations (not required): Set triggers to DISABLED to prevent players from getting the items on join. Set the slot of ARBITRARY--there is no real reason for this but it can help with compatibility in the future.
+```
+  blocks-item:
+    id: DIAMOND_BLOCK
+    slot: ARBITRARY
+    name: '&aSurprise!'
+    mobs-drop:
+    - 'ZOMBIE:0.001'
+    - 'PIG:0.3'
+    triggers: DISABLED
+    enabled-worlds: All
+```
+* Custom Recipe.
+  * You can now specify a recipe for a custom item.
+  * To define a recipe, you must specify the shape with the ingredient characters, as well as the ingredients with their characters. The ingredients expect a single character followed by the material input. See the example item below.
+  * Recipe shapes are quite diverse and can be defined in unique shapes as shown.
+  * X Stands for Air, do NOT include X in the 'ingredients' below.
+  * Examples of Recipe usages:
+```
+    recipe:
+    - 'XGX'
+    - 'IDI'
+    - 'XGX'
+    recipe:
+    - 'XG'
+    - 'XD'
+    recipe:
+    - 'XGX'
+    - 'IDI'
+    recipe:
+    - 'G'
+    - 'D'
+    - 'G'
+```
+
+```
+  recipe-item:
+    id: BEDROCK
+    slot: ARBITRARY
+    name: '&6Essence'
+    lore:
+    - '&7Shhhh don''t tell anyone...'
+    recipe:
+    # X Stands for Air, do NOT include X in the 'ingredients' below.
+    - 'XGX' # First row in the crafting table
+    - 'IDI' # Second row in the crafting table
+    - 'XGX' # Third row in the crafting table
+    ingredients:
+    # Format: LETTER:ITEMID
+    - 'G:GOLD_INGOT' # G Stands for Gold Ingot.
+    - 'I:IRON_INGOT' # I Stands for Iron Ingot.
+    - 'D:DIAMOND' # D Stands for Diamond, you can use any letter here and the ITEMID can be numerical.
+    triggers: DISABLED
+```
 * ClickEvent `change_page` for JSON Books.
   * Example; `<change_page:2>`
 * First-Life trigger.
   * Gives the player the item ONLY ONCE upon joining the server, however upon respawning the item will always be given.
 * Glowing itemflag.
   * Gives the item the "enchanted" glowing effect.
+* <a href="https://www.spigotmc.org/resources/hyperverse-w-i-p.77550/">Hyperverse</a> Support.
+  * Automagically enabled if Hyperverse is found on the server.
 
 **Fixed:**
 * Bug with dynamic book items breaking.
@@ -51,11 +131,15 @@ Clear-Items:
 * Bug with MySQL not supporting UTF-8 symbols.
 * Bug with the protocol manager.
 * Bug with self-drops itemflag.
+* Bug with the self-drops itemflag when crafting item existed.
 * Bug with regions, items not being given and removed properly.
 * Bug with limit-modes, items not being given and removed properly.
 * Bug with switching worlds duplicating crafting items.
 * Bug with closing inventory with a prepared crafting item duplicating.
 * Bug with Obtain-Items-OP permissions.
+* Bug with not being able to save items into the `/ij menu` if they were not in the Hotbar slot.
+* Bug with Language Prefix.
+  * If the prefix was removed, a space would still remain in front of the message text.
 * Issues with Map Items.
 * Other random bugs.
 
@@ -66,6 +150,7 @@ Clear-Items:
 * Removed `Log-Coloration` from the config.yml.
   * This is no longer needed as ItemJoin now uses the server logger to send messages which are no longer sent with color codes.
 * Defining an item with 100 percent probability now sends a console error.
+* Book and Quill will now be auto-closed if it has the `cancel-events` itemflag defined.
 * Rewrote a lot of core code.
   * Massive optimizations, performance increase.
   * Added commenting to every single plugin method.
