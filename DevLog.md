@@ -18,6 +18,9 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 ## Changelog
 
 **Added:**
+* Updated to Minecraft 1.16 for the Nether Update!
+* New Russian Localization.
+  * Simply change the Language in your config.yml to `Russian` and the `ru-lang.yml` file will be generated.
 * Blacklist feature to the clear items in the config.yml.
   * How it works; `{TYPE:VALUE}`.
   * There are three types; `id`, `slot`, and `name`.
@@ -137,6 +140,7 @@ Clear-Items:
 * Bug with switching worlds duplicating crafting items.
 * Bug with closing inventory with a prepared crafting item duplicating.
 * Bug with Obtain-Items-OP permissions.
+* Bug with item-store itemflag allowing placement into grindstones.
 * Bug with not being able to save items into the `/ij menu` if they were not in the Hotbar slot.
 * Bug with Language Prefix.
   * If the prefix was removed, a space would still remain in front of the message text.
@@ -144,6 +148,8 @@ Clear-Items:
 * Other random bugs.
 
 **Changed:**
+* Commands-Cooldown is now stored in the database.db.
+  * If players exit the server or the server restarts the cooldown duration will still remain the same.
 * The Options for clear items now support `PROTECT_OP` and `PROTECT_CREATIVE`.
   * This prevents op and/or creative mode players from having their items cleared.
   * Removed the Bypass section for clear items, this is no longer needed.
