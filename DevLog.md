@@ -21,6 +21,17 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 * Updated to Minecraft 1.16 for the Nether Update!
 * New Russian Localization.
   * Simply change the Language in your config.yml to `Russian` and the `ru-lang.yml` file will be generated.
+* New French Localization.
+  * Simply change the Language in your config.yml to `French` and the `fr-lang.yml` file will be generated.
+* Triggers for the `HeldItem-Slot` in the config.yml.
+  * Simply define the trigger(s) separated by a comma, these are the trigger names used for items such as `JOIN, RESPAWN, WORLD-SWITCH`
+  * You will need to add this to the config.yml to properly use the triggers, by default it will be automatically set to ALL triggers enabled if undefined.
+```
+Settings:
+  HeldItem-Slot: DISABLED
+  HeldItem-Triggers: JOIN
+  DataTags: true
+```
 * Blacklist feature to the clear items in the config.yml.
   * How it works; `{TYPE:VALUE}`.
   * There are three types; `id`, `slot`, and `name`.
@@ -122,8 +133,14 @@ Clear-Items:
   * Gives the player the item ONLY ONCE upon joining the server, however upon respawning the item will always be given.
 * Glowing itemflag.
   * Gives the item the "enchanted" glowing effect.
+* Command to purge map-ids for images.
+  * `/itemjoin purge map-ids <image>
+  * `<image>` is the exact name of the image to purge including the extension such as `image0.gif`
+  * This is useful for resetting custom map items in the event they stop properly rendering due to another plugin.
 * <a href="https://www.spigotmc.org/resources/hyperverse-w-i-p.77550/">Hyperverse</a> Support.
   * Automagically enabled if Hyperverse is found on the server.
+* <a href="https://www.spigotmc.org/resources/skinsrestorer.2124/">SkinsRestorer</a> Support.
+  * Automagically enabled if SkinsRestorer is found on the server.
 
 **Fixed:**
 * Bug with dynamic book items breaking.
@@ -142,8 +159,14 @@ Clear-Items:
 * Bug with Obtain-Items-OP permissions.
 * Bug with item-store itemflag allowing placement into grindstones.
 * Bug with not being able to save items into the `/ij menu` if they were not in the Hotbar slot.
+* Bug with Chat Plugins putting color codes in front of text caught by the `/itemjoin menu`.
+* Bug with other players being able to chat for text input in the `/itemjoin menu`.
+  * This would cause their input to save and the menu to appear on their screen instead of the original executing player.
 * Bug with Language Prefix.
   * If the prefix was removed, a space would still remain in front of the message text.
+* Bug with commands-cost.
+  * The item would fail to execute claiming lack of funds despite the player having enough money.
+  * Issue occurred because Vault wasn't being properly initialized.
 * Issues with Map Items.
 * Other random bugs.
 
@@ -157,6 +180,7 @@ Clear-Items:
   * This is no longer needed as ItemJoin now uses the server logger to send messages which are no longer sent with color codes.
 * Defining an item with 100 percent probability now sends a console error.
 * Book and Quill will now be auto-closed if it has the `cancel-events` itemflag defined.
+* Completely rewrote the class which handles GIF images on map items, they now properly render with the correct speed/delay.
 * Rewrote a lot of core code.
   * Massive optimizations, performance increase.
   * Added commenting to every single plugin method.
