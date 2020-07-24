@@ -67,6 +67,9 @@ Opens a GUI Menu to allow the view, modification, and creation of all custom ite
 ```
 /itemjoin menu
 ```
+
+**Notes**:  
+* - Do note, servers using a Bungee Chat plugin experiencing issues using chat to text input will need to enable `passToBackendServer` setting within their chat plugins config.yml and install the plugin [NoChat](https://www.spigotmc.org/resources/nochat.45718/) in order for the chat to text inputs to function properly. Additional context regarding this issue can be found in issue [#316](https://github.com/RockinChaos/ItemJoin/issues/316), keep in mind this has nothing to do with ItemJoin.
 ---
 #### `/itemjoin reload`
 **Description**:  
