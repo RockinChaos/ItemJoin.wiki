@@ -23,6 +23,12 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
   * Simply change the Language in your config.yml to `Russian` and the `ru-lang.yml` file will be generated.
 * New French Localization.
   * Simply change the Language in your config.yml to `French` and the `fr-lang.yml` file will be generated.
+* Hex Color support for Strings.
+  * This can be done using `&#` followed by the hex color numerical values.
+  * Example; `name: '&#184d47I am a hex color!'`
+* New Lang.yml version 8.
+  * NOTE: Your lang.yml will regenerate when installing this version of ItemJoin, the old lang.yml will be saved.
+  * Major changes including the addition of redefining certain placeholders.
 * Triggers for the `HeldItem-Slot` in the config.yml.
   * Simply define the trigger(s) separated by a comma, these are the trigger names used for items such as `JOIN, RESPAWN, WORLD-SWITCH`
   * You will need to add this to the config.yml to properly use the triggers, by default it will be automatically set to ALL triggers enabled if undefined.
@@ -133,6 +139,31 @@ Clear-Items:
   * Gives the player the item ONLY ONCE upon joining the server, however upon respawning the item will always be given.
 * Glowing itemflag.
   * Gives the item the "enchanted" glowing effect.
+* Stackable itemflag.
+  * Allows items that are not stackable to be stacked up to x64.
+  * This is done automatically on pickup, click-drag, and shift+click.
+* Selectable itemflag.
+  * Any item with this itemflag will not be allowed to be selected.
+  * If the item is selected the player has about a half-second to move past the item or it will automatically jump to the next available item in the direction the player was originally scrolling.
+* ItemCommand on-death.
+  * This will allow any item with `on-death` commands defined found in the player's inventory to execute a set of commands.
+  * Example;
+```
+  example-item:
+    id: DIAMOND
+    slot: 0
+    commands:
+      on-death:
+      - 'message: &eYou have died!'
+      - 'console: say %player% has met their fate'
+```
+* Item Attributes.
+  * You can now define any available attributes on an item that accepts attributes such as a Diamond Sword.
+  * This is set up by defining `attributes` followed by `{ATTRIBUTE:VALUE}`, you can define multiple attributes separated by a comma.
+  * Example usage; `attributes: '{GENERIC_ATTACK_DAMAGE:15.2}, {GENERIC_ATTACK_SPEED:19.0}'`
+  * These attributes work on Minecraft versions as early as 1.8 to the latest 1.16.2. They do change names so its best to use the `/itemjoin menu` for this.
+  * For current 1.16.2 attributes see; <a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html">Spigot Link</a>.
+  * Legacy JavaDocs can be found here; <a href="https://craftationgaming.com/javadocs/">CG Link</a>.
 * Command to purge map-ids for images.
   * `/itemjoin purge map-ids <image>
   * `<image>` is the exact name of the image to purge including the extension such as `image0.gif`
@@ -167,6 +198,8 @@ Clear-Items:
 * Bug with commands-cost.
   * The item would fail to execute claiming lack of funds despite the player having enough money.
   * Issue occurred because Vault wasn't being properly initialized.
+* Bug with items-Spamming not properly functioning is no commands cooldown was defined.
+* The item-store itemflag now properly functions with barrels and foxes.
 * Issues with Map Items.
 * Other random bugs.
 
