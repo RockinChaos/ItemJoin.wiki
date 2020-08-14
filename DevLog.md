@@ -11,7 +11,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 <b>Notice:</b> This changelog is constantly changing so each new snapshot released will reflect additional information appearing in the changelog. If you don't see something you wanted to be added it likely means I have not completed it yet and does <b>not</b> mean it will not be added when the official release is ready.
 </p>
 
-![](https://i.imgur.com/qvJeKUN.png)
+![](https://i.imgur.com/0RwqEpP.png)
 
 ## Changelog
 
