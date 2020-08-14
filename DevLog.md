@@ -198,7 +198,7 @@ Clear-Items:
 * Bug with commands-cost.
   * The item would fail to execute claiming lack of funds despite the player having enough money.
   * Issue occurred because Vault wasn't being properly initialized.
-* Bug with items-Spamming not properly functioning is no commands cooldown was defined.
+* Bug with items-Spamming not properly functioning if no commands cooldown was defined.
 * The item-store itemflag now properly functions with barrels and foxes.
 * Issues with Map Items.
 * Other random bugs.
