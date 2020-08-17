@@ -16,7 +16,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 ## Changelog
 
 <p align="center">
-<b>WARNINGS:</b> If Upgrading: Lang.yml's will regenerate as a new version 8 has been released, and ALL PREVIOUS ITEM COMMANDS will BREAK, you will need to redefine them using the new syntax's provided below under the changes section.
+<b>WARNING:</b> If Upgrading: Lang.yml's will regenerate as a new version 8 has been released, and ALL PREVIOUS ITEM COMMANDS will BREAK, you will need to redefine them using the new syntax's provided below under the changes section.
 </p>
 
 **Added:**
