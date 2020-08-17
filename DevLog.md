@@ -15,6 +15,10 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 
 ## Changelog
 
+<p align="center">
+<b>WARNINGS:</b> If Upgrading: Lang.yml's will regenerate as a new version 8 has been released, and ALL PREVIOUS ITEM COMMANDS will BREAK, you will need to redefine them using the new syntax's provided below under the changes section.
+</p>
+
 **Added:**
 * Updated to Minecraft 1.16 for the Nether Update!
 * New Russian Localization.
@@ -202,6 +206,34 @@ Clear-Items:
 * Other random bugs.
 
 **Changed:**
+* ItemCommands (Command Actions) has been rewritten.
+  * This means any prior command actions such as `multi-click` will no longer function.
+  * Please see the list below for proper command actions;
+  * `Interact` means (with the player's inventory closed).
+  * `Inventory` means (with the player's inventory open).
+  * interact - (left/right air and block)
+  * interact-air - (left/right air)
+  * interact-block - (left/right block)
+  * interact-left - (left air and block)
+  * interact-air-left -n(left air)
+  * interact-block-left -n(left air and block)
+  * interact-right - (right air and block)
+  * interact-air-right - (right air)
+  * interact-block-right - (right block)
+  * inventory - (left/right/middle/shift)
+  * inventory-middle - (middle mouse clicking)
+  * inventory-creative - (any creative action)
+  * inventory-left - (left clicking)
+  * inventory-right - (right clicking)
+  * inventory-shift-left - (shift left clicking)
+  * inventory-shift-right - (shift right clicking)
+  * inventory-swap-cursor - (swapping an item with the custom item)
+  * on-receive - when receiving the item.
+  * on-hold - on holding the item.
+  * on-equip - on equipping to armor slot.
+  * un-equip - on unequipping from armor slot.
+  * on-death - when you die.
+  * physical - when you interact with an object like a pressure plate.
 * Commands-Cooldown is now stored in the database.db.
   * If players exit the server or the server restarts the cooldown duration will still remain the same.
 * The Options for clear items now support `PROTECT_OP` and `PROTECT_CREATIVE`.
@@ -220,3 +252,7 @@ Clear-Items:
   * Helps make them unique and easy to identify.
 * The Licensing is now properly being attached to the jar file and now has a new license [GNU Lesser General Public License v3.0] instead of the previous restrictive custom license.
 * Updated issues templates, readme, and other git files.
+
+**Removed:**
+* Commands-Type as it is no longer needed.
+  * Please see the **Changes** section.
