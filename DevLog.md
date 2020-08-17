@@ -211,6 +211,7 @@ Clear-Items:
   * Please see the list below for proper command actions;
   * `Interact` means (with the player's inventory closed).
   * `Inventory` means (with the player's inventory open).
+  * ---------------------------------------------------------------------------------------
   * interact - (left/right air and block)
   * interact-air - (left/right air)
   * interact-block - (left/right block)
