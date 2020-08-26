@@ -200,8 +200,9 @@ Clear-Items:
 * Bug with crafting items being put into chests if opened quickly enough.
 * Bug with MySQL not supporting UTF-8 symbols.
 * Bug with the protocol manager.
+* Bug with hex colors being reversed when defined for leather armor.
 * Bug with self-drops itemflag.
-* Bug with the self-drops itemflag when crafting item existed.
+* Bug with the self-drops itemflag when crafting items existed.
 * Bug with regions, items not being given and removed properly.
 * Bug with limit-modes, items not being given and removed properly.
 * Bug with switching worlds duplicating crafting items.
@@ -213,7 +214,7 @@ Clear-Items:
 * Bug with other players being able to chat for text input in the `/itemjoin menu`.
   * This would cause their input to save and the menu to appear on their screen instead of the original executing player.
 * Bug with Language Prefix.
-  * If the prefix was removed, a space would still remain in front of the message text.
+  * If the prefix was removed, space would still remain in front of the message text.
 * Bug with commands-cost.
   * The item would fail to execute claiming lack of funds despite the player having enough money.
   * Issue occurred because Vault wasn't being properly initialized.
@@ -256,7 +257,7 @@ Clear-Items:
   * If players exit the server or the server restarts the cooldown duration will still remain the same.
 * The Options for clear items now support `PROTECT_OP` and `PROTECT_CREATIVE`.
   * This prevents op and/or creative mode players from having their items cleared.
-  * Removed the Bypass section for clear items, this is no longer needed.
+  * Removed the Bypass section for clear-items, this is no longer needed.
 * Removed `Log-Coloration` from the config.yml.
   * This is no longer needed as ItemJoin now uses the server logger to send messages which are no longer sent with color codes.
 * Defining an item with 100 percent probability now sends a console error.
@@ -269,6 +270,9 @@ Clear-Items:
 * Database tables now start with the prefix `ij_`.
   * Helps make them unique and easy to identify.
 * The Licensing is now properly being attached to the jar file and now has a new license [GNU Lesser General Public License v3.0] instead of the previous restrictive custom license.
+* Updated TokenEnchant dependency to support the latest version.
+* Updated BetterNick dependency to support both old and new API revisions.
+* Updated WorldGuard and WorldEdit dependency to support Legacy and Current API revisions.
 * Updated issues templates, readme, and other git files.
 
 **Removed:**
