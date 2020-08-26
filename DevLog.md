@@ -174,6 +174,23 @@ Clear-Items:
   * Automagically enabled if Hyperverse is found on the server.
 * <a href="https://www.spigotmc.org/resources/skinsrestorer.2124/">SkinsRestorer</a> Support.
   * Automagically enabled if SkinsRestorer is found on the server.
+* Maven/Gradle Repository.
+  * Add this to your pom.xml if you are compiling with Maven.
+```
+    <!--CraftationGaming Repository-->
+        <repository>
+            <id>CraftationGaming</id>
+            <url>https://raw.githubusercontent.com/RockinChaos/repository/maven-public/</url>
+        </repository>
+
+    <!--ItemJoin API-->
+        <dependency>
+            <groupId>me.RockinChaos.itemjoin</groupId>
+            <artifactId>ItemJoin</artifactId>
+            <version>5.0.7-RELEASE</version>
+            <scope>provided</scope>
+        </dependency>
+```
 
 **Fixed:**
 * Bug with dynamic book items breaking.
