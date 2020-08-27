@@ -201,6 +201,7 @@ Clear-Items:
 * Bug with MySQL not supporting UTF-8 symbols.
 * Bug with the protocol manager.
 * Bug with hex colors being reversed when defined for leather armor.
+* Bug with inventory-modify itemflag not blocking the pick-block action in survival/creative.
 * Bug with self-drops itemflag.
 * Bug with the self-drops itemflag when crafting items existed.
 * Bug with regions, items not being given and removed properly.
