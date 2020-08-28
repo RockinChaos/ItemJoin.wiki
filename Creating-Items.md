@@ -428,22 +428,21 @@ items:
 
 First off, we have to start by setting up the command actions. These will be the actions the player has to do to activate the commands.
 These are the different types of commands triggers:
-
-multi-click - Executes the commands when the player is left or right-clicking a block or the air with the item in their hand.
-multi-click-air - Executes the commands when the player is left or right-clicking the air with the item in their hand.
-multi-click-block -Executes the commands when the player is left or right-clicking a block with the item in their hand.
-right-click - Executes the commands when the player is right-clicking a block or the air with the item in their hand.
-right-click-air - Executes the commands when the player is right-clicking the air with the item in their hand.
-right-click-block - Executes the commands when the player is right-clicking a block with the item in their hand.
-left-click - Executes the commands when the player is left-clicking a block or the air with the item in their hand.
-left-click-air - Executes the commands when the player is left-clicking the air with the item in their hand.
-left-click-block - Executes the commands when the player is left-clicking a block with the item in their hand.
-inventory - Executes the commands upon interacting with the item with the inventory open.
-on-equip - Executes the commands when equipping the item into an armor slot.
-un-equip - Executes the commands when unequipping the item from an armor slot.
-on-hold - Executes the commands every x second(s) while the player is holding the item. Every x second(s) is defined by setting the wait value as the `commands-cooldown`.
-on-receive - Executes the commands when the player receives the item for every x second(s) for every x number of times. Every x second(s) is defined by setting the wait value as the `commands-cooldown`. The every x number of times is defined by adding `commands-receive` to the item and setting a numerical value.
-physical - It is not recommended to use physical and it is disabled by default because this executes the command if a player steps on a pressure plate, hits a mob, opens a chest, or any other physical actions with that item in your hand it will run any commands it has.
+* **multi-click** - Executes the commands when the player is left or right-clicking a block or the air with the item in their hand.
+* **multi-click-air** - Executes the commands when the player is left or right-clicking the air with the item in their hand.
+* **multi-click-block** -Executes the commands when the player is left or right-clicking a block with the item in their hand.
+* **right-click** - Executes the commands when the player is right-clicking a block or the air with the item in their hand.
+* **right-click-air** - Executes the commands when the player is right-clicking the air with the item in their hand.
+* **right-click-block** - Executes the commands when the player is right-clicking a block with the item in their hand.
+* **left-click** - Executes the commands when the player is left-clicking a block or the air with the item in their hand.
+* **left-click-air** - Executes the commands when the player is left-clicking the air with the item in their hand.
+* **left-click-block** - Executes the commands when the player is left-clicking a block with the item in their hand.
+* **inventory** - Executes the commands upon interacting with the item with the inventory open.
+* **on-equip** - Executes the commands when equipping the item into an armor slot.
+* **un-equip** - Executes the commands when unequipping the item from an armor slot.
+* **on-hold** - Executes the commands every x second(s) while the player is holding the item. Every x second(s) is defined by setting the wait value as the `commands-cooldown`.
+* **on-receive** - Executes the commands when the player receives the item for every x second(s) for every x number of times. Every x second(s) is defined by setting the wait value as the `commands-cooldown`. The every x number of times is defined by adding `commands-receive` to the item and setting a numerical value.
+* **physical** - It is not recommended to use physical and it is disabled by default because this executes the command if a player steps on a pressure plate, hits a mob, opens a chest, or any other physical actions with that item in your hand it will run any commands it has.
 
 
 You can set it up as such to use all of the commands triggers or you can remove the ones you don't want to use. See the example below for how the triggers should be set up.
