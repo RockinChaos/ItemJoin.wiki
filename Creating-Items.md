@@ -427,7 +427,8 @@ items:
 ## Establishing ItemCommands
 
 First off, we have to start by setting up the command actions. These will be the actions the player has to do to activate the commands.
-These are the different types of commands triggers: 
+These are the different types of commands triggers:
+
 multi-click - Executes the commands when the player is left or right-clicking a block or the air with the item in their hand.
 multi-click-air - Executes the commands when the player is left or right-clicking the air with the item in their hand.
 multi-click-block -Executes the commands when the player is left or right-clicking a block with the item in their hand.
