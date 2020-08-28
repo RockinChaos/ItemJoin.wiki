@@ -228,32 +228,35 @@ Clear-Items:
 * ItemCommands (Command Actions) has been rewritten.
   * This means any prior command actions such as `multi-click` will no longer function.
   * Please see the list below for proper command actions;
-  * `Interact` means (with the player's inventory closed).
-  * `Inventory` means (with the player's inventory open).
-  * ---------------------------------------------------------------------------------------
-  * interact - (left/right air and block)
-  * interact-air - (left/right air)
-  * interact-block - (left/right block)
-  * interact-left - (left air and block)
-  * interact-air-left -n(left air)
-  * interact-block-left -n(left air and block)
-  * interact-right - (right air and block)
-  * interact-air-right - (right air)
-  * interact-block-right - (right block)
-  * inventory - (left/right/middle/shift)
-  * inventory-middle - (middle mouse clicking)
-  * inventory-creative - (any creative action)
-  * inventory-left - (left clicking)
-  * inventory-right - (right clicking)
-  * inventory-shift-left - (shift left clicking)
-  * inventory-shift-right - (shift right clicking)
-  * inventory-swap-cursor - (swapping an item with the custom item)
-  * on-receive - when receiving the item.
-  * on-hold - on holding the item.
-  * on-equip - on equipping to armor slot.
-  * un-equip - on unequipping from armor slot.
-  * on-death - when you die.
-  * physical - when you interact with an object like a pressure plate.
+  * `Interact` - Actions performed with the player's inventory closed, usually with the item in their hand.
+  * `Inventory` - Actions performed with the player's inventory open, usually clicking the item with their cursor.
+  * **The Commands:**
+  * interact - Executes the commands when the player is `left` or `right` clicking a `block` or the `air` with the item in their hand.
+  * interact-air - Executes the commands when the player is `left` or `right` clicking the `air` with the item in their hand.
+  * interact-block - Executes the commands when the player is `left` or `right` clicking a `block` with the item in their hand.
+  * interact-left - Executes the commands when the player is `left` clicking a `block` or the `air` with the item in their hand.
+  * interact-air-left - Executes the commands when the player is `left` clicking the `air` with the item in their hand.
+  * interact-block-left - Executes the commands when the player is `left` clicking a `block` with the item in their hand.
+  * interact-right - Executes the commands when the player is `right` clicking a `block` or the `air` with the item in their hand.
+  * interact-air-right - Executes the commands when the player is `right` clicking the `air` with the item in their hand.
+  * interact-block-right - Executes the commands when the player is `right` clicking a `block` with the item in their hand.
+  * inventory - Executes the command when the player is `middle-mouse`, `left`, `right`, `shift-left`, `shift-right` clicking the item in their inventory.
+  * inventory-middle - Executes the command when the player is `middle-mouse` clicking the item in their inventory.
+  * inventory-creative - Executes the command when the player is in `creative mode` and `clicks` the item in their inventory, `any click action` will trigger this event.
+  * inventory-left - Executes the command when the player is `left` clicking the item in their inventory.
+  * inventory-right - Executes the command when the player is `right` clicking the item in their inventory.
+  * inventory-shift-left - Executes the command when the player is `shift-left` clicking the item in their inventory.
+  * inventory-shift-right - Executes the command when the player is `shift-right` clicking the item in their inventory.
+  * inventory-swap-cursor - Executes the command when the player is `swapping` the item on their `cursor` with the item in their inventory.
+  * on-receive - Executes the commands when the player `receives` the item for every x second(s) for every x number of times. 
+    * Every x second(s) is defined by setting the wait value as the commands-cooldown. 
+    * The every x number of times is defined by adding commands-receive to the item and setting a numerical value.
+  * on-hold - Executes the commands every x second(s) while the player is `holding` the item. 
+    * Every x second(s) is defined by setting the wait value as the commands-cooldown.
+  * on-equip - Executes the commands when `equipping` the item into an `armor slot`.
+  * un-equip - Executes the commands when `unequipping` the item from an `armor slot`.
+  * on-death - Executes the command when the `player holding` the item in their inventory `dies`.
+  * physical - Executes the command if a player `steps on a pressure plate`, `hits a mob`, `opens a chest`, or any other physical actions with that item in the player's hand.
 * Commands-Cooldown is now stored in the database.db.
   * If players exit the server or the server restarts the cooldown duration will still remain the same.
 * The Options for clear items now support `PROTECT_OP` and `PROTECT_CREATIVE`.
