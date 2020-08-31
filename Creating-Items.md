@@ -129,28 +129,27 @@ items:
       - '&7A god sword..'
       - '&7This is generations old!'
     commands:
-      multi-click:
+      interact:
         - 'message: &eYou can send yourself custom messages!'
         - 'console: say You can even execute more than one command!'
         - 'player: say This is item slot 1'
         - 'say Hello world!'
-      right-click:
+      interact-right:
         - 'console: gamemode 1 %player%'
         - 'message: &eYou have been set to creative mode.'
-      left-click:
+      interact-left:
         - 'console: gamemode 3 %player%'
         - 'message: &eYou have been set to spectator mode.'
-      multi-click-air:
+      interact-air:
         - 'message: &eThis will prevent commands from being executed when you click on blocks such as a sign.'
-      right-click-air:
+      interact-air-right:
         - 'message: &eThis will prevent commands from being executed when you click on blocks such as a sign.'
-      left-click-air:
+      interact-air-left:
         - 'message: &eThis will prevent commands from being executed when you click on blocks such as a sign.'
       inventory:
         - 'console: gamemode 2 %player%'
         - 'message: &eYou have been set to adventure mode.'
     enchantment: FIRE_ASPECT:3, DAMAGE_ALL:5, DAMAGE_UNDEAD:5, KNOCKBACK:8
-    commands-type: interact, inventory
     commands-sequence: SEQUENTIAL
     commands-sound: BLOCK_NOTE_PLING
     commands-particle: FIREWORK:BLACK:RED:BURST:3
@@ -427,22 +426,36 @@ items:
 ## Establishing ItemCommands
 
 First off, we have to start by setting up the command actions. These will be the actions the player has to do to activate the commands.
-These are the different types of commands triggers:
-* **multi-click** - Executes the commands when the player is left or right-clicking a block or the air with the item in their hand.
-* **multi-click-air** - Executes the commands when the player is left or right-clicking the air with the item in their hand.
-* **multi-click-block** -Executes the commands when the player is left or right-clicking a block with the item in their hand.
-* **right-click** - Executes the commands when the player is right-clicking a block or the air with the item in their hand.
-* **right-click-air** - Executes the commands when the player is right-clicking the air with the item in their hand.
-* **right-click-block** - Executes the commands when the player is right-clicking a block with the item in their hand.
-* **left-click** - Executes the commands when the player is left-clicking a block or the air with the item in their hand.
-* **left-click-air** - Executes the commands when the player is left-clicking the air with the item in their hand.
-* **left-click-block** - Executes the commands when the player is left-clicking a block with the item in their hand.
-* **inventory** - Executes the commands upon interacting with the item with the inventory open.
-* **on-equip** - Executes the commands when equipping the item into an armor slot.
-* **un-equip** - Executes the commands when unequipping the item from an armor slot.
-* **on-hold** - Executes the commands every x second(s) while the player is holding the item. Every x second(s) is defined by setting the wait value as the `commands-cooldown`.
-* **on-receive** - Executes the commands when the player receives the item for every x second(s) for every x number of times. Every x second(s) is defined by setting the wait value as the `commands-cooldown`. The every x number of times is defined by adding `commands-receive` to the item and setting a numerical value.
-* **physical** - It is not recommended to use physical and it is disabled by default because this executes the command if a player steps on a pressure plate, hits a mob, opens a chest, or any other physical actions with that item in your hand it will run any commands it has.
+* `Interact` - Actions performed with the player's inventory closed, usually with the item in their hand.
+* `Inventory` - Actions performed with the player's inventory open, usually clicking the item with their cursor.
+
+These are the different types of commands actions:
+* **interact** - Executes the commands when the player is `left` or `right` clicking a `block` or the `air` with the item in their hand.
+* **interact-air** - Executes the commands when the player is `left` or `right` clicking the `air` with the item in their hand.
+* **interact-block** - Executes the commands when the player is `left` or `right` clicking a `block` with the item in their hand.
+* **interact-left** - Executes the commands when the player is `left` clicking a `block` or the `air` with the item in their hand.
+* **interact-air-left** - Executes the commands when the player is `left` clicking the `air` with the item in their hand.
+* **interact-block-left** - Executes the commands when the player is `left` clicking a `block` with the item in their hand.
+* **interact-right** - Executes the commands when the player is `right` clicking a `block` or the `air` with the item in their hand.
+* **interact-air-right** - Executes the commands when the player is `right` clicking the `air` with the item in their hand.
+* **interact-block-right** - Executes the commands when the player is `right` clicking a `block` with the item in their hand.
+* **inventory** - Executes the command when the player is `middle-mouse`, `left`, `right`, `shift-left`, `shift-right` clicking the item in their inventory.
+* **inventory-middle** - Executes the command when the player is `middle-mouse` clicking the item in their inventory.
+* **inventory-creative** - Executes the command when the player is in `creative mode` and `clicks` the item in their inventory, `any click action` will trigger this event.
+* **inventory-left** - Executes the command when the player is `left` clicking the item in their inventory.
+* **inventory-right** - Executes the command when the player is `right` clicking the item in their inventory.
+* **inventory-shift-left** - Executes the command when the player is `shift-left` clicking the item in their inventory.
+* **inventory-shift-right** - Executes the command when the player is `shift-right` clicking the item in their inventory.
+* **inventory-swap-cursor** - Executes the command when the player is `swapping` the item on their `cursor` with the item in their inventory.
+* **on-receive** - Executes the commands when the player `receives` the item for every x second(s) for every x number of times. 
+  * Every x second(s) is defined by setting the wait value as the commands-cooldown. 
+  * The every x number of times is defined by adding commands-receive to the item and setting a numerical value.
+* **on-hold** - Executes the commands every x second(s) while the player is `holding` the item. 
+  * Every x second(s) is defined by setting the wait value as the commands-cooldown.
+* **on-equip** - Executes the commands when `equipping` the item into an `armor slot`.
+* **un-equip** - Executes the commands when `unequipping` the item from an `armor slot`.
+* **on-death** - Executes the command when the `player holding` the item in their inventory `dies`.
+* **physical** - Executes the command if a player `steps on a pressure plate`, `hits a mob`, `opens a chest`, or any other physical actions with that item in the player's hand.
 
 
 You can set it up as such to use all of the commands triggers or you can remove the ones you don't want to use. See the example below for how the triggers should be set up.
@@ -461,10 +474,10 @@ RANDOM - Executes ALL of the commands in random order.
 RANDOM_SINGLE - Executes a single command that is randomly chosen.
 RANDOM_LIST - Executes a random list of commands, remember multi-list commands will only be executed if this is defined as your command-sequence.
 
-In this example of `RANDOM_LIST`, there are two commands lists defined for the right-click action. Since there are only two lists it has a 50% chance to be a winner or 50% chance to be a loser.
+In this example of `RANDOM_LIST`, there are two commands lists defined for the interact-right action. Since there are only two lists it has a 50% chance to be a winner or 50% chance to be a loser.
 ```
     commands:
-      right-click:
+      interact-right:
           winner:
           - 'message: &aYou have won the dice role!'
           - 'console: give %player% diamond 64'
@@ -484,13 +497,12 @@ random-item:
     slot: 0
     name: '&aRandomizer'
     commands:
-      multi-click:
+      interact:
         - 'message: &eCOMMAND 1'
         - 'message: &eCOMMAND 2'
         - 'message: &eCOMMAND 3'
         - 'message: &eCOMMAND 4'
         - 'message: &eCOMMAND 5'
-    commands-type: interact, inventory
     commands-sound: BLOCK_NOTE_PLING
     commands-sequence: RANDOM_SINGLE
     commands-cooldown: 5
@@ -520,7 +532,7 @@ items:
     id: DIAMOND_SWORD
     slot: 0
     commands:
-      multi-click:
+      interact:
         - 'message: &eYou can send yourself custom messages!'
         - 'console: say You can even execute more than one command!'
         - 'player: say I am executed by player'
@@ -529,16 +541,15 @@ items:
         - 'server: survival'
         - 'say I am executed by player since I dont have a executor...'
         - 'swap-item: ultra-item'
-      right-click:
+      interact-right:
         - 'console: gamemode 1 %player%'
         - 'message: &eYou have been set to creative mode.'
-      left-click:
+      interact-left:
         - 'console: gamemode 3 %player%'
         - 'message: &eYou have been set to spectator mode.'
       inventory:
         - 'console: gamemode 2 %player%'
         - 'message: &eYou have been set to adventure mode.'
-    commands-type: interact, inventory
     commands-sequence: SEQUENTIAL
     commands-sound: BLOCK_NOTE_PLING
     commands-particle: HEART:3
