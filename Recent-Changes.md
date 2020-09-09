@@ -1,6 +1,33 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 ---
 
+<p align="center">
+ItemJoin v5.1.0-RELEASE
+</p>
+
+## Changelog
+
+<p align="center">
+<b>WARNING:</b> If Upgrading: Please read the changes below for `v5.0.7` as it contains major changes that affect this version.
+</p>
+
+**Added:**
+* Water/Lava/Bukkit Support for the `count-lock` itemflag.
+
+**Fixed:**
+* Conflicts with other plugins using BungeeCord.
+* Bug with cooldown message trying to send a null message if left blank.
+* Bug with Chances "Probability Items".
+* Menu bug if an item was defined as material AIR.
+* Crafting items result slot fix.
+* Bug with the Database/MySQL.
+* Bug with [close] argument on an item command dropping any crafting items.
+* Bug with `/itemjoin get` and `/itemjoin remove` commands not locating players that are specifically named numerical numbers.
+* Bug with CheckforUpdates not refreshing the cache.
+* Bug with duplicating crafting items.
+
+---
+
 ![](https://i.imgur.com/0RwqEpP.png)
 
 ## Changelog
