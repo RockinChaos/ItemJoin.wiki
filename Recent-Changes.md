@@ -8,7 +8,7 @@ ItemJoin v5.1.0-RELEASE
 ## Changelog
 
 <p align="center">
-<b>WARNING:</b> If Upgrading: Please read the changes below for `v5.0.7` as it contains major changes that affect this version.
+<b>WARNING:</b> If Upgrading: Please read the changes below for v5.0.7 as it contains major changes that affect this version.
 </p>
 
 **Added:**
