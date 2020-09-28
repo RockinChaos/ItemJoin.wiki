@@ -299,7 +299,7 @@ These are custom itemflags, all itemflags with description are listed below, Ite
 * **death-drops** - Clears this item if it is dropped on the ground when the player dies.
 * **self-drops** - Prevents the player from dropping this item, either clicking it out of inventory or using the drop key, usually (q).
 * **disposable** - If a command is run from the item it will remove x1 of the item from the player's inventory.
-* **inventory-close** - If a inventory is opened while the player interacts with the item, it will close this inventory.
+* **inventory-close** - If a inventory is open while the player interacts with the item, it will close this inventory.
 * **item-repairable** - This will block the usage of the specified ItemJoin item in an anvil repair recipe. If this itemflag is also used on a consumable recipe item such as a diamond the itemflag will still prevent the repair of an item.
 * **item-craftable** - This will block the usage of the specified ItemJoin item in a crafting recipe via the crafting table or the player's own personal crafting menu. If an item using this itemflag is placed in either of those following locations the item will be automatically moved back to the first available slot of the player's inventory.
 * **item-modifiable** - This will prevent the specified item from being modified via an ANVIL or ENCHANTING.
