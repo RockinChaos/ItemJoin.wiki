@@ -36,10 +36,6 @@ Current, the available languages are [English](https://github.com/RockinChaos/It
 You can see the ItemJoin stats page here; https://bstats.org/plugin/bukkit/ItemJoin
 
 
-#### Log-Coloration: true
-> Setting this to false will simply make all text output from ItemJoin into console be in simple black and white, rather than the magical colors I have chosen.
-
-
 #### Log-Commands: true
 > Setting this to false will stop the console from logging any of the commands that are executed from ItemJoin items.
 
@@ -81,12 +77,14 @@ You can see the ItemJoin stats page here; https://bstats.org/plugin/bukkit/ItemJ
 ## Settings
 > These settings will take effect globally throughout the plugins system.
 
-#### HeldItem-Slot: DISABLED
+#### HeldItem-Slot: -1
 > This works in a fairly simple way, this option is meant for you to be able to define what slot you want the player that logs in and changes worlds to be selected on.
 So say you define slot 3 to be what you want the players to be selected on when joining and switching worlds this will be the slot selected, usually great to use if you have a special item in that slot.
 So simply put, this option forces the players to have this specific slot as their selected slot.
 You may only define slots 0-8, as you only have 9 slots in your hot-bar. If you wish for it to be disabled, set it to None.
 
+#### HeldItem-Triggers: JOIN, WORLD-SWITCH
+> These are the list of `triggers` you want to trigger the held-item slot change. For example, if a player `JOIN` or `WORLD-SWITCH` the held-item slot will change to the predefined `HeldItem-Slot` listed above. Simply define the trigger(s) separated by a comma, these are the trigger names used for items such as `JOIN, RESPAWN, WORLD-SWITCH`.
 
 #### DataTags: true
 > Setting this from true to false or vice versa will require you to fully clear the player's inventory, old items will break. When this is set to true ItemJoin will give items NBTTags to help identify them as ItemJoin items, if this is set to false it will simply define it within the items name in a way that you won't see it. Keeping this set to true will allow some ItemJoin features to work better so it is best to keep this set to true by default.
@@ -144,36 +142,41 @@ This was implemented because some server owners were using the * permission node
 > If this is set equal to or higher than the items-Delay value in the items.yml it will automatically increase the items-Delay by one half-second to prevent the items from being removed after they are given.
 
 
-#### Join: DISABLED
+#### Join: false
 > Setting this to true will either clear All Items or Only ItemJoin items upon joining the server, depending on what the Clear-Items option is set to do. Also, instead of setting this to true you can define specific worlds that you wish to clear in if a player joins within that world.
 
 > Example of specific worlds defined: `Join: world, world_nether, world_the_end`
 
 
-#### World-Switch: DISABLED
+#### World-Switch: false
 > Setting this to true will either clear All Items or Only ItemJoin items upon switching to a different world, depending on what the Clear-Items option is set to do. Also, instead of setting this to true you can define specific worlds that you wish to clear in if a player switches to that specific world(s).
 
 > Example of specific worlds defined: `World-Switch: world, world_nether, world_the_end`
 
 
-#### Region-Enter: DISABLED
+#### Region-Enter: false
 > Setting this to true will either clear All Items or Only ItemJoin items upon entering a region, depending on what the Clear-Items option is set to do. Also, instead of setting this to true you can define specific regions that you wish to clear in if a player enters that specific region(s).
 
 > Example of specific regions defined: `Region-Enter: region1, region2`
 
 
-#### Options: PROTECT, RETURN
-> Currently, there is only two option(s), that being PROTECT and RETURN. To these options, simply set this to DISABLED.
+#### Options: PROTECT, PROTECT_OP, PROTECT_CREATIVE, RETURN
+> Currently, there is only four option(s), that being PROTECT, PROTECT_OP, PROTECT_CREATIVE, and RETURN. To these options, simply set this to DISABLED.
 
-> PROTECT - will protect ALL ItemJoin items that are First-World or First-Join items so they will not be cleared upon world-switch or join.
+> PROTECT - will protect ALL ItemJoin items that are First-World or First-Join items so they will not be cleared upon `world-switch` or `join` from the player's inventory.
+
+> PROTECT_OP - will protect ALL ItemJoin items for `OP/ADMIN` players so they will not be cleared upon `world-switch` or `join` from their inventory.
+
+> PROTECT_CREATIVE - will protect ALL ItemJoin items for `CREATIVE MODE` players so they will not be cleared upon `world-switch` or `join` from their inventory.
 
 > RETURN - will return any cleared items when exiting the region that was entered. This option only works with the Region-Enter clearing event.
 
 
-#### Bypass: OP, CREATIVE
-> Currently, there is only OP and CREATIVE for this, adding CREATIVE will allow players that are in creative-mode to not be affected by Clear-Items, meaning their inventory will not be cleared.
-Adding OP will allow players that are oped to not be affected by Clear-Items, meaning their inventory will not be cleared.
-
+#### Blacklist: '{id:BEDROCK}, {slot:9}, {name:Blazefury}'
+> Blacklisting an items ID, items name, or player slot from being cleared may seem complicated at first but it is easy to figure out. There are currently three option(s) to blacklist clearing. That being, an item `name`, `id` and player `slot`.
+> You can blacklist an item by defining `{TYPE:VALUE}` replacing the type with either name, id, or slot and the value with the corresponding value. Do not put any color codes for the value input for the name type, color codes are stripped and are not needed. The Blacklist identifier requires an apostrophe at the beginning and end of the list of blacklisted items as shown in the example below. This is a limitation of the YML file, forgetting to do so will result in error codes.
+> In this example, any item with the BEDROCK material will not be cleared, any item with the name Blazefury will not be cleared, and any item in the player slot 9 will not be cleared. These all work separately and are not "conditions". You can setup as many blacklist options as you want such as blacklisting these three items; `{id:BEDROCK}, {id:DIAMOND}, {id:IRON_INGOT}` from being removed from the players inventory.
+> If you wish to disable blacklisting simply make it blank; `Blacklist: ''`
 
 
 ## Active-Commands
@@ -189,7 +192,7 @@ Adding OP will allow players that are oped to not be affected by Clear-Items, me
 There is also the option to execute these commands only once per player, via; first-join.
 
 #### trigger: JOIN
-> Currently, there is only one trigger, that being JOIN.
+> Currently, there is only two trigger(s), that being JOIN, and `FIRST-JOIN`.
 
 > This will execute the command(s) upon the player performing the trigger.
 
@@ -201,17 +204,17 @@ There is also the option to execute these commands only once per player, via; fi
 ## Prevent
 > This determines if the action is allowed for all items in the specified worlds. To disable an action, simply set the action to true for all worlds or list each world separated by a comma.
 
-#### Pickups: DISABLED
+#### Pickups: false
 > Setting this to true will prevent players from picking up any items on the server.
 
 
-#### itemMovement: DISABLED
+#### itemMovement: false
 > Setting this to true will prevent players from moving around any items in their inventory on the server.
 
-#### Death-Drops: DISABLED
+#### Death-Drops: false
 > Setting this to true will prevent players from dropping any items when dying on the server.
 
-#### Self-Drops: DISABLED
+#### Self-Drops: false
 > Setting this to true will prevent players from dropping any items from their inventory on the server.
 
 #### Bypass: CREATIVE, OP
