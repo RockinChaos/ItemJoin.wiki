@@ -15,6 +15,7 @@ If you are having troubles setting up the items, such as spacing or not knowing 
 * [Defining an Items Enabled Worlds](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-an-items-enabled-worlds)
 * [Defining an Items ItemFlags](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-an-items-itemflags)
 * [Defining an Items Triggers](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-an-items-triggers)
+* [Defining an Items Attributes](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-an-items-attributes)
 * [Defining Gamemode Limitations](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-gamemode-limitations)
 * [Establishing ItemPermissions (Required!)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#establishing-itempermissions-required)
 * [Establishing ItemCommands](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#establishing-itemcommands)
@@ -288,12 +289,13 @@ These are custom itemflags, all itemflags with description are listed below, Ite
 * **vanilla** - Allows the giving of default unmodified no-name items. Please note if you choose to use commands or itemflags, etc. They will not function since all this does is allow ItemJoin to give a vanilla type item that can have a modified name or lore if defined.
 * **vanilla-status** - Applying this itemflag to an item will allow any item with the vanilla itemflag retain its functionality to ItemJoin without applying any NBTTags to the item. This is useful for trying to implement items being used by other plugins so they can retain their functionality while also (not being given on every join).
 * **vanilla-control** - Allows the item to be given as a vanilla item although, commands, itemflags, and other ItemJoin features will still continue to function. There will be no DataTags or ItemJoin item identifiers on the item, so the item can be given by another plugin (created by another plugin and given) and ItemJoin will still see it as an ItemJoin item. The downside is that if players have access to color codes and lore modification plugins they can rename a regular item to an ItemJoin item and it will function as such. Use with caution.
-* **first-join** - This will only give the item when joining the server for the first time, to get the item every time you join just remove this itemflag. If you want to give the item once per-world entrance, use the first-world itemflag.
-* **first-world** - This will only give the specified item once per world for each player.
 * **ip-limit** - This will only give the item after checking the IP of a player, so if someone has already joined and then joins with an alt the alt will not get the item, preventing players from loading up on free items. This will limit the item to the player's IP address.
 * **unbreakable** - Set the item as INDESTRUCTIBLE!
 * **hide-attributes** - Hides ALL attributes, such as firework color, damage the item does, enchantments. (Hides everything from lore except the custom lore).
 * **hide-durability** - Hides the durability bar from the item.
+* **glowing** - Gives the item the "enchanted" glowing effect.
+* **stackable** - Allows items that are not stackable to be stacked up to x64. This is done automatically on pickup, click-drag, and shift+click.
+* **selectable** - Any item with this itemflag will not be allowed to be selected. If the item is selected the player has about a half-second to move past the item or it will automatically jump to the next available item in the direction the player was originally scrolling.
 * **placement** - Prevents this item from being placed if it is a BLOCK, or if the item is being placed in an item-frame.
 * **inventory-modify** - Prevents this item from being moved, placed in an item frame, or switched to offhand in the player's inventory.
 * **dynamic** - This will allow the item to dynamically update every 100 ticks by default, changing any previous placeholder values to the now up-to-date values. See how to set up dynamic items below.
@@ -337,7 +339,8 @@ These are custom triggers, all triggers with description are listed below.
 ### Currently available triggers:
 * **join** - This will give the item when the player logs into the server.
 * **first-join** - This will only give the item when joining the server for the first time, to get the item every time you join just remove this itemflag. If you want to give the item once per-world entrance, use the first-world trigger. Note: This is the exact same as the first-join itemflag, however, this will automatically apply the join trigger. If you want any other triggers you will need to manually add them.
-* **first-world** - This will only give the specified item once per world for each player. Note: This is the exact same as the first-world itemflag, however, this will automatically apply the join and world-switch trigger. If you want any other triggers you will need to manually add them.
+* **first-world** - This will only give the specified item once per world for each player. Note: This is the exact same as the first-join itemflag, however, this will automatically apply the join and world-switch trigger. If you want any other triggers you will need to manually add them.
+* **first-life** - This will only give the specified item once upon joining the server, however upon respawning the item will always be given--for each player.
 * **respawn** - This item will be given on respawn if a player dies.
 * **world-change** - This item will be given when the player changes worlds. When you enter the world this item is allowed in it will be given.
 * **gamemode-switch** - This works well with the limit-modes identifier, however, it will work without it. If the player switches to a gamemode that is not defined in the limit-mode this trigger will remove the item from the player's inventory. If the player is missing an item that is defined by the limit-modes it will be given if they are switching to the correct gamemode.
@@ -372,6 +375,17 @@ Gamemode-Switch example;
     triggers: JOIN, GAMEMODE-SWITCH
     enabled-worlds: world, world_nether, world_the_end
 ```
+
+
+## Defining an Items Attributes
+
+* You can now define any available attributes on an item that accepts attributes such as a Diamond Sword.
+* This is set up by defining `attributes` followed by `{ATTRIBUTE:VALUE}`, you can define multiple attributes separated by a comma.
+* Example usage; `attributes: '{GENERIC_ATTACK_DAMAGE:15.2}, {GENERIC_ATTACK_SPEED:19.0}'`
+* These attributes work on Minecraft versions as early as 1.8 to the latest 1.16.2. They do change names so it's best to use the `/itemjoin menu` for this.
+* For current 1.16.2 attributes see; [Spigot Link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html).
+* Legacy JavaDocs can be found here; [CG Link](https://craftationgaming.com/javadocs/).
+
 
 ## Defining Gamemode Limitations
 
