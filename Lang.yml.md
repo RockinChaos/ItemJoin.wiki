@@ -15,12 +15,12 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 
 ---
 
-#### en-Version: 7
+#### en-Version: 8
 > This should NEVER be touched, modifying this will cause the en-lang.yml file to break and regenerate.
 
 
 #### Prefix: '&7[&eItemJoin&7]'
-> This is the prefix that will be sent at the beginning of every single message sent in the language file.
+> This is the prefix that will be sent at the beginning of every single message sent in the language file, as long as the message has `%prefix%` defined at the beginning.
 
 ## General
 > These are simply general messages sent from the plugin item usages.
@@ -31,11 +31,26 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 #### failedInventory
 > This is the message that is sent when there are no available slots in the player's inventory, failing to give `%failcount%` items.
 
-#### itemChargeSuccess
-> This is the message sent once an ItemJoin command is successfully executed by an ItemJoin item and charged for by being hooked into the Vault economy, being charged `%cost%`.
+#### econSuccess
+> This is the message sent once a custom item command is successfully executed by an ItemJoin item and charged for by being hooked into the Vault economy, being charged `%cost%`.
 
-#### itemChargeFailed
-> This is the message sent once an ItemJoin command is attempted to be executed by an item but the player does not have the `%cost%` to be able to afford it from their `%balance%`.
+#### econFailed
+> This is the message sent once a custom item command is attempted to be executed by an item but the player does not have the `%cost%` to be able to afford it from their `%balance%`.
+
+#### itemSuccess
+> This is the message sent once a custom item command is successfully executed by an ItemJoin item and charged the player for the specified `item-cost` from the player's inventory, being charged `%cost%`.
+
+#### itemFailed
+> This is the message sent once a custom item command is attempted to be executed by an item but the player does not have the `%cost%` to be able to remove the `item-cost` from the player's inventory.
+
+#### warmingUp
+> This is the message sent once when a custom items command warmup is started.
+
+#### warmingTime
+> This is the message sent every second during the custom items command warmup duration.
+
+#### warmingHalted
+> This is the message sent once a custom item command was interrupted in the warm-up stage by the player moving from their original location.
 
 ---
 
@@ -54,26 +69,29 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 #### configReload
 > This is the message sent when the plugin configuration files are successfully reloaded.
 
-#### notPlayer
+#### noPlayer
 > This is the message that is sent when the executor is not a player, which means this command is not available for the console window.
 
-#### targetNotFound
-> This is the message sent when the `%targetplayer%` does not exist or was misspelled.
+#### noTarget
+> This is the message sent when the `%target_player%` does not exist or was misspelled.
 
 
-## UI
+## Menu
 > These messages are sent in relation to the `/itemjoin menu` command.
 
-#### creatorLaunched
-> This is the message sent when the `/itemjoin creator` is successfully launched.
+#### openMenu
+> This is the message sent when the `/itemjoin creator` is successfully opened.
 
 #### itemSaved
 > This is the message sent when the `%item%` is successfully saved to the items.yml file.
 
-#### notInteger
+#### itemRemoved
+> This is the message sent when the `%item%` is successfully removed from the items.yml file.
+
+#### noInteger
 > This is the message sent when the specified `%input%` is not a valid integer value.
 
-#### noMatch
+#### noMaterial
 > This is the message sent when the specified `%input%` is not a valid material type.
 
 #### inputType
@@ -82,17 +100,17 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 #### inputSet
 > This is the message sent when the specified `%type%` is successfully recognized and set to the item.
 
-#### normalExample
+#### inputExample
 > This is the message sent to let the player know what input the plugin is expecting in the format shown by the `%example%`.
 
 
 ## Item
 > These are general messages sent from various command actions.
 
-#### notInHand
+#### noItemHeld
 > This is the message sent when the executing player is not holding an item in their hand.
 
-#### invalidItem
+#### noItem
 > This is the message sent when the ItemJoin item does not exist.
 
 
@@ -102,7 +120,7 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 #### material
 > This is the message sent for the `%item%` material.
 
-#### dataValue
+#### data
 > This is the message sent (if a data-value exists) for `%item%`.
 
 
@@ -115,156 +133,148 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 #### itemRow
 > This is the message sent for the worldHeader if the `%item%` exists in the world.
 
-#### noItemsDefined
+#### noItems
 > This is the message sent when there is no item specified for the specific world.
 
 
 ## World
 > These messages are sent in relation to the `/itemjoin world` command.
 
+#### worldFound
+> This is the message sent to identify the found worlds.
+
 #### worldHeader
-> This is the message sent before worldRow and worldsFoundHeader to identify that you are in the world, (worldRow).
+> This is the message sent before worldRow and worldFound to identify that you are in the world, (worldRow).
 
 #### worldRow
 > This is the message sent after the worldHeader to show that the executing player is in `%world%`.
-
-#### worldsFoundHeader
-> This is the message sent to identify the found worlds.
 
 
 ## Updates
 > These messages are sent in relation to the `/itemjoin updates` command.
 
-#### checking
+#### checkRequest
 > This is the message sent to the console window to log the `%player%` that requested to check for plugin updates.
 
-#### forcing
+#### updateRequest
 > This is the message sent to the console window to log the `%player%` that requested to force update the plugin.
 
 
 ## Get
-> These messages are sent in relation to the `/itemjoin get`, `/itemjoin getOnline` command(s).
+> These messages are sent in relation to the `/itemjoin get`, `/itemjoin getOnline`, `/itemjoin getAll` command(s).
 
-#### toYou
+#### givenYou
 > This is the message the recipient receives when they are successfully given the `%amount%` of `%item%`.
 
-#### toTarget
-> This is the message sent to `%targetplayer%` when they are successfully given the `%amount%` of `%item%`.
+#### givenYou_All
+> This is the message sent to the player when the items are successfully given.
 
-#### youHaveItem
+#### givenTarget
+> This is the message sent to `%target_player%` when they are successfully given the `%amount%` of `%item%`.
+
+#### givenTarget_All
+> This is the message sent to you when the items are successfully given to `%target_player%`.
+
+#### givenOnline
+> This is the message sent when the executing player has successfully given the `%amount%` of the `%item%` to `%players%`.
+
+#### targetTriedGive
+> This is the message sent when the `%player%` tried to give the `%item%` to the `%target_player%` but it already exists in their inventory.
+
+#### targetTriedGive_All
+> This is the message sent to the `%target_player%` when it returns that their inventory already has all the items and the `%player%` tried to give them.
+
+#### failedInventory
 > This is the message sent when the player already has the `%item%`.
 
-#### triedGive
-> This is the message sent when the `%player%` tried to give the `%item%` to the `%targetplayer%` but it already exists in their inventory.
+#### failedInventory_All
+> This is the message sent to the player when it returns that their inventory already has all the items.
 
-#### targetHasItem
-> This is the message sent when `%targetplayer%` already has `%item%`.
+#### targetFailedInventory
+> This is the message sent when `%target_player%` already has `%item%`
+
+#### targetFailedInventory_All
+> This is the message sent to the `%target_player%` when it returns that their inventory already has all the items.
+
+#### onlineFailedInventory
+> This is the message sent if all the online players already have the `%item%`.
+
+#### targetNoPermission
+> This is the message sent if the Commands-Get in the config.yml is set to true and the `%target_player%` does not have the proper permissions to receive the item such as `itemjoin.ultra`, given a custom or default permission node.
+
+#### targetNoPermission_All
+> This is the message sent if the Commands-Get in the config.yml is set to true and the `%target_player%` does not have the proper permissions to receive the item such as `itemjoin.ultra`, given a custom or default permission node.
 
 #### noPermission
 > This is the message sent if the Commands-Get in the config.yml is set to true and the player does not have the proper permissions to receive the item such as `itemjoin.ultra`, given a custom or default permission node.
 
-#### targetNoPermission
-> This is the message sent if the Commands-Get in the config.yml is set to true and the `%targetplayer%` does not have the proper permissions to receive the item such as `itemjoin.ultra`, given a custom or default permission node.
-
-#### invalidSyntax
-> This is the message sent when the executing player fails to use the `/itemjoin get` commands correctly.
+#### noPermission_All
+> This is the message sent if the Commands-Get in the config.yml is set to true and the player does not have the proper permissions to receive the item such as `itemjoin.ultra`, given a custom or default permission node.
 
 #### usageSyntax
 > This is the message sent after the invalidSyntax to show the executing player the proper usage.
 
-#### toOnlinePlayers
-> This is the message sent when the executing player has successfully given the `%amount%` of the `%item%` to `%players%`.
+#### badSyntax
+> This is the message sent when the executing player fails to use the `/itemjoin get`, `/itemjoin getAll` commands correctly.
 
-#### onlinePlayersHaveItem
-> This is the message sent if all the online players already have the `%item%`.
-
-#### invalidOnlineSyntax
+#### badOnlineSyntax
 > This is the message sent when the executing player fails to use the `/itemjoin getOnline` command correctly.
 
 
-## GetAll
-> These messages are sent in relation to the `/itemjoin getAll` command(s).
-
-#### toYou
-> This is the message sent to the player when the items are successfully given.
-
-#### toTarget
-> This is the message sent to you when the items are successfully given to `%targetplayer%`.
-
-#### noPermission
-> This is the message sent if the Commands-Get in the config.yml is set to true and the player does not have the proper permissions to receive the item such as `itemjoin.ultra`, given a custom or default permission node.
-
-#### targetNoPermission
-> This is the message sent if the Commands-Get in the config.yml is set to true and the `%targetplayer%` does not have the proper permissions to receive the item such as `itemjoin.ultra`, given a custom or default permission node.
-
-#### triedGive
-> This is the message sent to the `%targetplayer%` when it returns that their inventory already has all the items and the `%player%` tried to give them.
-
-#### youHaveItems
-> This is the message sent to the player when it returns that their inventory already has all the items.
-
-#### targetHasItems
-> This is the message sent to the `%targetplayer%` when it returns that their inventory already has all the items.
-
-
 ## Remove
-> These messages are sent in relation to the `/itemjoin remove`, `/itemjoin removeOnline` command(s).
+> These messages are sent in relation to the `/itemjoin remove`, `/itemjoin removeOnline`, `/itemjoin removeAll` command(s).
 
-#### fromYou
+#### removedYou
 > This is the message the recipient receives when they successfully have had the `%item%` removed.
 
-#### fromTarget
-> This is the message the `%targetplayer%` receives when they successfully have had the `%item%` removed.
+#### removedYou_All
+> This is the message sent to the player when the items are successfully removed from their inventory.
 
-#### triedRemove
-> This is the message sent when the `%targetplayer%` tried to remove the `%item%` but it doesn't exist in their inventory.
+#### removedTarget
+> This is the message the `%target_player%` receives when they successfully have had the `%item%` removed.
 
-#### invalidSyntax
-> This is the message sent when the executing player fails to use the `/itemjoin remove` commands correctly.
+#### removedTarget_All
+> This is the message sent to you when the items are successfully removed from `%target_player%`.
+
+#### removedOnline
+> This is the message sent when the executing player has successfully removed the `%amount%` of the `%item%` from `%players%`.
+
+#### targetTriedRemoval
+> This is the message sent when the `%target_player%` tried to remove the `%item%` but it doesn't exist in their inventory.
+
+#### targetTriedRemoval_All
+> This is the message sent to the `%target_player%` when it returns that their inventory is empty.
+
+#### failedInventory
+> This is the message sent when the `%item%` does not exist in the inventory.
+
+#### failedInventory_All
+> This is the message sent to the player when there are no items in the inventory.
+
+#### targetFailedInventory
+> This is the message sent when the `%target_player%` does not have the `%item%` in their inventory.
+
+#### targetFailedInventory_All
+> This is the message sent when `%target_player%` inventory is empty. The target player is the player identified via `/itemjoin removeAll <player>`.
+
+#### onlineFailedInventory
+> This is the message sent if all the online players do not have the `%item%` in their inventory.
 
 #### usageSyntax
 > This is the message sent after the invalidSyntax to show the executing player the proper usage.
 
-#### notInInventory
-> This is the message sent when the `%item%` does not exist in the inventory.
+#### badSyntax
+> This is the message sent when the executing player fails to use the `/itemjoin remove`, `/itemjoin removeAll` commands correctly.
 
-#### notInTargetInventory
-> This is the message sent when the `%targetplayer%` does not have the `%item%` in their inventory.
-
-#### fromOnlinePlayers
-> This is the message sent when the executing player has successfully removed the `%amount%` of the `%item%` from `%players%`.
-
-#### notInOnlinePlayersInventory
-> This is the message sent if all the online players do not have the `%item%` in their inventory.
-
-#### invalidOnlineSyntax
+#### badOnlineSyntax
 > This is the message sent when the executing player fails to use the `/itemjoin removeOnline` command correctly.'
-
-
-## RemoveAll
-> These messages are sent in relation to the `/itemjoin removeAll` command(s).
-
-#### fromYou
-> This is the message sent to the player when the items are successfully removed from their inventory.
-
-#### fromTarget
-> This is the message sent to you when the items are successfully removed from `%targetplayer%`.
-
-#### triedRemove
-> This is the message sent to the `%targetplayer%` when it returns that their inventory is empty.
-
-#### noItemsInInventory
-> This is the message sent to the player when there are no items in the inventory.
-
-#### noItemsInTargetInventory
-> This is the message sent when `%targetplayer%` inventory is empty. The target player is the player identified via `/itemjoin removeAll <player>`.
 
 
 ## Database
 > These messages are sent in relation to the `/itemjoin purge` command(s).
 
 #### purgeWarn
-> This is the warning message sent upon the first time typing the purge command for the `%purgedata%` for the `%targetplayer%`. This will be sent before the purgeConfirm message.
+> This is the warning message sent upon the first time typing the purge command for the `%purgedata%` for the `%target_player%`. This will be sent before the purgeConfirm message.
 
 #### purgeSuccess
 > This is the message sent once the executor successfully purges the information from the database file.
@@ -283,7 +293,7 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 > This is the message sent when the `%player%` has been successfully enabled.
 
 #### forTarget
-> This is the message sent when the `%player%` has successfully enabled items for targetPlayer.
+> This is the message sent when the `%player%` has successfully enabled items for target_player.
 
 #### forPlayerFailed
 > This is the message sent when the `%player%` already has been enabled.
@@ -292,7 +302,7 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 > This is the message sent when `%player%` has been successfully enabled in `%world%`.
 
 #### forTargetWorld
-> This is the message sent when the `%player%` has been successfully enabled in `%world%` for the targetPlayer.
+> This is the message sent when the `%player%` has been successfully enabled in `%world%` for the target_player.
 
 #### forPlayerWorldFailed
 > This is the message sent when the `%player%` already has been enabled in `%world%`.
@@ -311,7 +321,7 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 > This is the message sent when `%player%` has been successfully disabled.
 
 #### forTarget
-> This is the message sent when the `%player%` has successfully disabled items for targetPlayer.
+> This is the message sent when the `%player%` has successfully disabled items for target_player.
 
 #### forPlayerFailed
 > This is the message sent when the `%player%` already has been disabled.
@@ -320,7 +330,7 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 > This is the message sent when `%player%` has been successfully disabled in `%world%`.
 
 #### forTargetWorld
-> This is the message sent when the `%player%` has been successfully disabled in `%world%` for the targetPlayer.
+> This is the message sent when the `%player%` has been successfully disabled in `%world%` for the target_player.
 
 #### forPlayerWorldFailed
 > This is the message sent when the `%player%` already has been disabled in `%world%`.
@@ -330,3 +340,10 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 
 #### globalPlayersFailed
 > This is the message sent when all players are already disabled.
+
+
+## Placeholders
+> These placeholders are specific to the plugin messages.
+
+#### PLAYER_INTERACT
+> This placeholder is sent if there is no player found when using the `%player_interact%` placeholder in the lang or custom item command messages.
