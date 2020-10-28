@@ -1089,7 +1089,7 @@ Example Mob Drops item that could potentially be dropped from a Zombie or more l
 
 ## Setting up Block Drops
 
-* You can now specify a list of mobs and their probability of dropping the custom item.
+* You can specify a list of mobs and their probability of dropping the custom item.
 * A probability of 1.0 is the max probability and is considered to be 100%.
 * Formatting is MATERIAL:PROBABILITY.
 * The Material expects a block type input, obviously all materials will not work such as a COOKED_STEAK. The block input should be a physical block. List of materials here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
@@ -1110,7 +1110,7 @@ Example Block Drops item that could potentially be dropped from a GOLD_ORE or mo
 
 ## Setting up Custom Recipes
 
-* You can now specify a recipe for a custom item.
+* You can specify a recipe for a custom item.
 * To define a recipe, you must specify the shape with the ingredient characters, as well as the ingredients with their characters. The ingredients expect a single character followed by the material input. See the example item below.
 * Recipe shapes are quite diverse and can be defined in unique shapes as shown.
 * X Stands for Air, do NOT include X in the 'ingredients' below.
