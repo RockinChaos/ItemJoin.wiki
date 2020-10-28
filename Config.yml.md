@@ -174,8 +174,11 @@ This was implemented because some server owners were using the * permission node
 
 #### Blacklist: '{id:BEDROCK}, {slot:9}, {name:Blazefury}'
 > Blacklisting an items ID, items name, or player slot from being cleared may seem complicated at first but it is easy to figure out. There are currently three option(s) to blacklist clearing. That being, an item `name`, `id` and player `slot`.
+
 > You can blacklist an item by defining `{TYPE:VALUE}` replacing the type with either name, id, or slot and the value with the corresponding value. Do not put any color codes for the value input for the name type, color codes are stripped and are not needed. The Blacklist identifier requires an apostrophe at the beginning and end of the list of blacklisted items as shown in the example below. This is a limitation of the YML file, forgetting to do so will result in error codes.
+
 > In this example, any item with the BEDROCK material will not be cleared, any item with the name Blazefury will not be cleared, and any item in the player slot 9 will not be cleared. These all work separately and are not "conditions". You can setup as many blacklist options as you want such as blacklisting these three items; `{id:BEDROCK}, {id:DIAMOND}, {id:IRON_INGOT}` from being removed from the players inventory.
+
 > If you wish to disable blacklisting simply make it blank; `Blacklist: ''`
 
 
