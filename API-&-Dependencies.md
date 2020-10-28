@@ -179,6 +179,14 @@ There is nothing here that the user needs to configure.
 Items will be given after the player types the login command and fully registers to AuthMe.
 
 
+## How does [SkinRestorer](https://www.spigotmc.org/resources/skinsrestorer.2124/) work?
+There is nothing here that the user needs to configure, this should automatically fix and player heads given by ItemJoin.
+
+
+## How does [Hyperverse](https://www.spigotmc.org/resources/hyperverse-w-i-p.77550/) work?
+There is nothing here that the user needs to configure.
+
+
 ## How does [Multiverse-Core](http://dev.bukkit.org/bukkit-plugins/multiverse-core/) work?
 There is nothing here that the user needs to configure.
 This is only used for Multiverse-Inventories. ItemJoin already has multi-world support without this.
