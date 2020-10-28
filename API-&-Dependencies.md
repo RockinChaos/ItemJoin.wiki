@@ -19,6 +19,29 @@ Example of the API usage;
 There are A LOT of available API methods and more are constantly being added. You can see all available methods here; [Available Methods](https://github.com/RockinChaos/ItemJoin/blob/master/src/me/RockinChaos/itemjoin/api/ItemJoinAPI.java).
 If you wish to see a method added feel free to submit a request on [GitHub](https://github.com/RockinChaos/ItemJoin/issues)!
 
+If you are using ItemJoin's API, you first have to import it into your project.
+
+To import ItemJoin, simply add the following code to your pom.xml Replace {VERSION} with the version with the current release or snapshot version. This should look like `5.0.6-RELEASE` or `5.0.7-SNAPSHOT` as an example.
+```
+    <repositories>
+    <!--CraftationGaming Repository-->
+        <repository>
+            <id>CraftationGaming</id>
+            <url>https://raw.githubusercontent.com/RockinChaos/repository/maven-public/</url>
+        </repository>
+    </repositories>
+    <dependencies>
+    <!--ItemJoin API-->
+        <dependency>
+            <groupId>me.RockinChaos.itemjoin</groupId>
+            <artifactId>ItemJoin</artifactId>
+            <version>{VERSION}</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+```
+
+
 
 ## How does [TokenEnchant](https://www.spigotmc.org/resources/tokenenchant.2287/) work?
 Currently, using TokenEnchant on your server gives you access to the following;
