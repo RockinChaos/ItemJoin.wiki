@@ -299,8 +299,9 @@ Purges ALL data or the specified data from the database file for ALL players or 
 * - [ ] `itemjoin.purge`
 
 **Argument(s)**:
-* `<data>` - This is the data that will be erased from the database file, currently there is ip-limits, first-join, and first-world, by default not specifying any data will erase ALL data from the database file.
+* `<data>` - This is the data that will be erased from the database file, currently there are ip-limits, first-join, first-world, and map-ids, by default not specifying any data will erase ALL data from the database file.
 * `<player>` - The player that will have their specified data erased from the database file, by default not specifying a player will erase all players specified data from the database file.
+* `<image>` - The image is the exact name of the image to purge including the extension such as `image0.gif` or `default.png`. This is useful for resetting custom map items in the event they stop properly rendering due to another plugin.
 
 **Example(s)**:  
 ```
@@ -311,4 +312,6 @@ Purges ALL data or the specified data from the database file for ALL players or 
 /itemjoin purge first-world RockinChaos
 /itemjoin purge ip-limits
 /itemjoin purge ip-limits RockinChaos
+/itemjoin purge map-ids
+/itemjoin purge map-ids image0.gif
 ```
