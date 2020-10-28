@@ -640,6 +640,15 @@ This as well still needs a text so that we can have a clickable command action;
 <text:&aWhat is ItemJoin?><run_command:/say ItemJoin is so AMAZING!>
 ```
 
+Example of a change_page JSON event;
+```
+Switch Pages<change_page:2>
+```
+This as well still needs a text so that we can have a clickable change page button;
+```
+<text:&aPage Two!><change_page:2>
+```
+
 If there is something that is currently not set up for ItemJoin JSON books, you can actually input your own RAW JSON data for each book-line.
 If you have raw JSON data you can now put that as a page line to appear, for example, this would be useful for clickable hover text as shown in the example below. Simply add the "raw: " identifier and paste the raw JSON data, this can include the ["" or exclude it. Please note that this only works for each separate line on each book page.
 ```
