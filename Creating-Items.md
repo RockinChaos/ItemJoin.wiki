@@ -31,6 +31,9 @@ If you are having troubles setting up the items, such as spacing or not knowing 
 * [Creating Custom Dyed Armor](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-custom-dyed-armor)
 * [Dynamic Item Explanation](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#dynamic-item-explanation)
 * [Animated Item Explanation](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#animated-item-explanation)
+* [Setting up Mob Drops](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#setting-up-mob-drops)
+* [Setting up Block Drops](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#setting-up-block-drops)
+* [Setting up Custom Recipes](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#setting-up-block-drops)
 
 ---
 
@@ -62,9 +65,11 @@ items:
     enabled-worlds: world, world_nether, world_the_end
 ```
 Now I as I said you can add more options to your items to make them so much more custom.
-You can set a custom name, add lines of lore, enchantments, define custom permission nodes to receive the items, as well as the count/amount of each item you get. There is also an option to use the data-value of an item, this is useful to get items such as wool.
+You can set a custom name, add lines of lore, enchantments, define custom permission nodes to receive the items, as well as the count/amount of each item you get. 
 
-If you are wanting to include the data-value to the item which is specific to certain items such as coloring wool, you will want to include this in the id of the item. The id and data-value should be included in either quotations or apostrophes because this is a limitation of YAML files. It should look like such `'160:15'` or `"160:15"`. The id of the item supports numerical as well as a string version along with the data-value so it can also look like this; `'STAINED_GLASS_PANE:15'`.
+Pretty much every definable option that can be displayed to the player about the item will take a color-code input such as `&6` for a `GOLD` colored text. However something to note, as of Minecraft 1.16+ there is now support for hex-colors in any visible text. This can be done by adding `&#` before the hex-color string. An example string; `&#184d47I am a hex color!`.
+
+There is also an option to use the data-value of an item, this is useful to get items such as wool. If you are wanting to include the data-value to the item which is specific to certain items such as coloring wool, you will want to include this in the id of the item. The id and data-value should be included in either quotations or apostrophes because this is a limitation of YAML files. It should look like such `'160:15'` or `"160:15"`. The id of the item supports numerical as well as a string version along with the data-value so it can also look like this; `'STAINED_GLASS_PANE:15'`.
 
 We also have durability, you set this to the amount of durability you want the item to have taken, such as if the item has 32 durability and you set the durability to 5 it will have 27 durability when you receive the item.
 
@@ -1056,3 +1061,95 @@ Better example item;
 ```
 ![](https://i.imgur.com/VdwK6yK.gif)
 ![](https://i.imgur.com/zSb970Y.gif)
+
+
+## Setting up Mob Drops
+
+* You can specify a list of mobs and their probability of dropping the custom item. 
+* A probability of 1.0 is the max probability and is considered to be 100%. 
+* Formatting is ENTITY:PROBABILITY.
+* The Entity expects an entity type input, obviously all entities will not work such as an ender pearl. The entity input should be a physical mob. List of entities here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
+* Recommendations (not required): Set triggers to DISABLED to prevent players from getting the items on join. Set the slot to ARBITRARY--there is no real reason for this but it can help with compatibility in the future.
+
+Example Mob Drops item that could potentially be dropped from a Zombie or more likely a Pig;
+```
+  mobs-item:
+    id: IRON_SWORD
+    slot: ARBITRARY
+    name: '&cStolen Sword'
+    lore:
+    - '&7Pulled from the ashes of chaos.'
+    mobs-drop:
+    - 'ZOMBIE:0.001'
+    - 'PIG:0.3'
+    triggers: DISABLED
+    enabled-worlds: world, world_the_end
+```
+
+
+## Setting up Block Drops
+
+* You can now specify a list of mobs and their probability of dropping the custom item.
+* A probability of 1.0 is the max probability and is considered to be 100%.
+* Formatting is MATERIAL:PROBABILITY.
+* The Material expects a block type input, obviously all materials will not work such as a COOKED_STEAK. The block input should be a physical block. List of materials here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+* Recommendations (not required): Set triggers to DISABLED to prevent players from getting the items on join. Set the slot of ARBITRARY--there is no real reason for this but it can help with compatibility in the future.
+
+Example Block Drops item that could potentially be dropped from a GOLD_ORE or more likely a DIAMOND_ORE;
+```
+  blocks-item:
+    id: DIAMOND_BLOCK
+    slot: ARBITRARY
+    name: '&aSurprise!'
+    blocks-drop:
+    - 'DIAMOND_ORE:0.5'
+    - 'GOLD_ORE:0.19'
+    triggers: DISABLED
+    enabled-worlds: All
+```
+
+## Setting up Custom Recipes
+
+* You can now specify a recipe for a custom item.
+* To define a recipe, you must specify the shape with the ingredient characters, as well as the ingredients with their characters. The ingredients expect a single character followed by the material input. See the example item below.
+* Recipe shapes are quite diverse and can be defined in unique shapes as shown.
+* X Stands for Air, do NOT include X in the 'ingredients' below.
+
+Examples of Recipe usages, these are ways to allow the user to craft the item, you can only choose one, you can restrict an item to a 3x3 bench or keep it a 2x2 size for crafting in a player inventory:
+```
+    recipe:
+    - 'XGX'
+    - 'IDI'
+    - 'XGX'
+    recipe:
+    - 'XG'
+    - 'XD'
+    recipe:
+    - 'XGX'
+    - 'IDI'
+    recipe:
+    - 'G'
+    - 'D'
+    - 'G'
+```
+
+Example Recipe item that is crafted using a 3x3 crafting bench, and GOLD_INGOT, IRON_INGOT, and DIAMOND as materials;
+```
+  recipe-item:
+    id: BEDROCK
+    slot: ARBITRARY
+    name: '&6Essence'
+    lore:
+    - '&7Shhhh don''t tell anyone...'
+    recipe:
+    # X Stands for Air, do NOT include X in the 'ingredients' below.
+    - 'XGX' # First row in the crafting table
+    - 'IDI' # Second row in the crafting table
+    - 'XGX' # Third row in the crafting table
+    ingredients:
+    # Format: LETTER:ITEMID
+    - 'G:GOLD_INGOT' # G Stands for Gold Ingot.
+    - 'I:IRON_INGOT' # I Stands for Iron Ingot.
+    - 'D:DIAMOND' # D Stands for Diamond, you can use any letter here and the ITEMID can be numerical.
+    triggers: DISABLED
+```
