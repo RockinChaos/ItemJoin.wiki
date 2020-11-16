@@ -37,7 +37,15 @@ just add `permission-node: 'itemjoin.ultra'` to your item. You can change the pe
 Remember permissions are also case sensitive, even the world name!
 This is because of java restrictions and hopefully will change in the future. Sometimes certain permissions plugins fix this but in reality, it depends on the permissions plugin you use.
 
+---
 
+## > Item Permissions
+<b>Scenario:</b> I installed the plugin but all players are getting items regardless of permissions.
+
+Example; De-oped players or players with the default permissions plugin group rank, keep getting the items.
+
+This is happening because you have permissions disabled in your config.yml.
+Simply set `Permissions.Obtain-Item` to true for non-OP players to require permissions for the items and set `Permissions.Obtain-Item-OP` for OP players to require permissions for the items.
 
 ## > Config File(s) Resetting, Not Saving
 <b>Scenario:</b> I modified one of my config files, but it keeps resetting itself.
