@@ -39,7 +39,6 @@ This is because of java restrictions and hopefully will change in the future. So
 
 ---
 
-## > Item Permissions
 <b>Scenario 2:</b> I installed the plugin but all players are getting items regardless of permissions.
 
 Example; De-oped players or players with the default permissions plugin group rank, keep getting the items.
