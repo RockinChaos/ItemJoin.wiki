@@ -13,7 +13,7 @@ If you <a href="https://github.com/RockinChaos/ItemJoin/issues">open a bug repor
 
 
 ## > Item Permissions
-<b>Scenario:</b> I installed the plugin but I am not receiving any of the items.
+<b>Scenario 1:</b> I installed the plugin but I am not receiving any of the items.
 
 Example; De-oped players or players with the default permissions plugin group rank, do not get the items when they join but oped players do.
 
@@ -40,7 +40,7 @@ This is because of java restrictions and hopefully will change in the future. So
 ---
 
 ## > Item Permissions
-<b>Scenario:</b> I installed the plugin but all players are getting items regardless of permissions.
+<b>Scenario 2:</b> I installed the plugin but all players are getting items regardless of permissions.
 
 Example; De-oped players or players with the default permissions plugin group rank, keep getting the items.
 
