@@ -35,6 +35,7 @@ ItemJoin-v5.1.1-SNAPSHOT
   * The purge command now supports the `first-commands` table.
 * `first-join` trigger to the active commands in the config.yml.
 * [Citizens](https://www.spigotmc.org/resources/citizens.13811/) Support
+  * Items are now only given to real players instead of being given to Citizens.
 
 **Fixed:**
 * Major skull item changes, resolved Mojang API Authentication.
