@@ -34,6 +34,11 @@ ItemJoin-v5.1.1-SNAPSHOT
 * Purge `first-commands`
   * The purge command now supports the `first-commands` table.
 * `first-join` trigger to the active commands in the config.yml.
+* `Region-Access` trigger.
+  * Gives the item when entering a specified region and removes it when exiting.
+  * Note: Defining Both `Region-Enter, Region-Leave` will do nothing as you should use this new trigger instead.
+* `Region-Egress` trigger.
+  * Gives the item when leaving a specified region and removes it when entering.
 * [Citizens](https://www.spigotmc.org/resources/citizens.13811/) Support
   * Items are now only given to real players instead of being given to Citizens.
 
