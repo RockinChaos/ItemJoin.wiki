@@ -86,7 +86,7 @@ Here is an example of several items you can get when entering/joining into/respa
 ```
 items:
  first-item:
-   id: SKULL_ITEM
+   id: PLAYER_HEAD
    slot: 0
    triggers: region-enter
    enabled-regions: region1, region2
@@ -127,7 +127,7 @@ Example of removing items;
 ```
 items:
  first-item:
-   id: SKULL_ITEM
+   id: PLAYER_HEAD
    slot: 0
    triggers: region-remove
    enabled-regions: region1, region2
@@ -142,13 +142,13 @@ items:
 ## How does [HeadDatabase](https://www.spigotmc.org/resources/head-database-11-000-heads.14280/) work?
 HeadDatabase is pretty simple to set up, this allows access to a whole lot of head textures, just add the plugin to your server.
 
-The only thing you have to do to get a custom HeadDatabase skull is to set the id of the item to `SKULL_ITEM` and add the line `skull-texture: 'hdb-<head id>'`.
+The only thing you have to do to get a custom HeadDatabase skull is to set the id of the item to `PLAYER_HEAD` for Minecraft versions above 1.13 or `SKULL_ITEM` for Minecraft versions BELOW 1.13 and add the line `skull-texture: 'hdb-<head id>'`.
 
 Example;
 ```
 items:
   skull-item:
-    id: SKULL_ITEM
+    id: PLAYER_HEAD
     slot: 0
     skull-texture: 'hdb-4320'
     enabled-worlds: world, world_nether, world_the_end
