@@ -52,6 +52,7 @@ ItemJoin-v5.1.1-SNAPSHOT
 * Async bug fixes.
 * Bugfix with ItemJoin Commands.
 * Fixed Protocol Handlers.
+* `inventory-modify` itemflag now properly blocks Creative mode shift+click to DESTROY items.
 * Disposable fixes.
 * Overwrite fixes.
 * Synchronized Item Commands.
