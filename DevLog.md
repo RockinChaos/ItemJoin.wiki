@@ -24,6 +24,8 @@ ItemJoin-v5.1.1-SNAPSHOT
 * `map-id` is back.
   * You can now specify a map id for a custom map but leaving this undefined will allow ItemJoin to select a map id to use by itself.
   * Only define this if you know what you are doing or experience conflicts with another plugin.
+* Vanilla Map ID's
+  * If you do not define a custom-map-image the `map-id` defined will now select the defined VANILLA map (or canvas rendered by another plugin).
 * Definable NBT Properties.
   * You can now define `properties` for each of your custom items.
   * You can define a single property or a list of properties separated by a comma.
