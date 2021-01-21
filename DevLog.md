@@ -18,7 +18,7 @@ ItemJoin-v5.1.1-SNAPSHOT
 ## Changelog
 
 **Added:**
-* Support for Minecraft 1.16.4.
+* Support for Minecraft 1.16.5.
 * `RETURN_SWITCH` to the Clear Items Options.
   * If you define a set of worlds to clear items from when switching worlds if you have this option enabled and players return to a world where items are not cleared their inventory will be restored.
 * `map-id` is back.
