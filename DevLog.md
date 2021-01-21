@@ -70,6 +70,7 @@ ItemJoin-v5.1.1-SNAPSHOT
   * You can specify a fail message if the condition was not met, this is optional.
   * You can specify a single condition or a list of conditions, however in the list only ONE of the conditions needs to be MET.
   * Current conditional operands are `EQUAL`, `NOTEQUAL`, `OVER`, and `UNDER`--Over and Under is specifically INTEGER ONLY conditions.
+  * Remember to add the `disposable` itemflag for this to function.
   * Example;
 ```
 disposable-condition:
