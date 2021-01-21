@@ -35,14 +35,84 @@ ItemJoin-v5.1.1-SNAPSHOT
   * This is mainly useful for implementing features from other plugins.
 * Purge `first-commands`
   * The purge command now supports the `first-commands` table.
+* Shulkerbox item nesting.
+  * You can now define EXISTING custom items inside a Shulkerbox.
+  * Start by creating items as normal to be set as an ItemJoin item, except set the triggers to DISABLED. The only limits for these items are they need to be slots from 0 to 26, any smaller or larger will not work as shulker boxes are smaller than a player inventory. You can also use slot `ARBITRARY` any other custom slots will not work since there is no crafting inventory or armor slots.
+  * These contents are the CONFIG NAME of the ItemJoin item you want to be set. The config names are what define the items, in the example, the shulker box is called `shulker-item` which is the config name, (not the item name).
+  * Example;
+```
+  shulker-item:
+    id: BLACK_SHULKER_BOX
+    slot: 0
+    contents:
+    - ultra-item
+    - map-item
+    - animated-panes
+    triggers: join, respawn, world-switch
+    enabled-worlds: ALL
+```
+* You can now Mass Save your inventory into ItemJoin using the `/itemjoin menu` with the exact current slots of the player.
+* Error statements are now sent to admins on login or `/reload` if ItemJoin has a critical error occur.
 * `first-join` trigger to the active commands in the config.yml.
 * `Region-Access` trigger.
   * Gives the item when entering a specified region and removes it when exiting.
   * Note: Defining Both `Region-Enter, Region-Leave` will do nothing as you should use this new trigger instead.
 * `Region-Egress` trigger.
   * Gives the item when leaving a specified region and removes it when entering.
+* Permission Blocking of Lang.yml Messages.
+  * You can now define `itemjoin.lang.LANGMESSAGE` and set it to FALSE in your permissions plugin to prevent the lang message from being sent to specific players.
+  * You must define both the "general", "category" and the node name of the lang messages.
+  * Example; `itemjoin.lang.commands.default.unknownCommand` and set it to FALSE typically via `:false`
+  * This will block players with this permission from receiving the unknown command message.
+  * commands is the general, default is the category, and unknownCommand is the node name of the lang message.
+* Disposable Conditions
+  * The item will only be removed from the player if the condition is MET, commands will execute regardless.
+  * You can specify a fail message if the condition was not met, this is optional.
+  * You can specify a single condition or a list of conditions, however in the list only ONE of the conditions needs to be MET.
+  * Current conditional operands are `EQUAL`, `NOTEQUAL`, `OVER`, and `UNDER`--Over and Under is specifically INTEGER ONLY conditions.
+  * Example;
+```
+disposable-condition:
+- '%mypet_has_pet_treat%:equal:true'
+- '%other_placeholder%:notequal:VALUE'
+- '%other_placeholder%:over:300'
+- '%other_placeholder%:under:700'
+disposable-fail-message: '&cYou get to keep your item, lucky!'
+```
+* Command Conditions
+  * The item command will only be executed if the condition is MET.
+  * You can specify a fail message if the condition was not met, this is optional.
+  * You can specify a single condition or a list of conditions, however in the list only ONE of the conditions needs to be MET.
+  * Current conditional operands are `EQUAL`, `NOTEQUAL`, `OVER`, and `UNDER`--Over and Under is specifically INTEGER ONLY conditions.
+  * Command conditions are defined as their `action-condition` as an example, the action being `inventory-left` would be `inventory-left-condition`.
+  * Example;
+```
+inventory-left-condition:
+- '%mypet_ishungry%:equal:true'
+- '%other_placeholder%:notequal:VALUE'
+- '%other_placeholder%:over:600'
+- '%other_placeholder%:under:500'
+inventory-left-fail-message: '&cYou cannot execute that command until you feed your pet more.'
+```
+* Trigger Conditions
+  * The item will only be given to the player upon performing the trigger and the condition is MET.
+  * The `/itemjoin get` command(s) respect this condition and will not be given is they are not met.
+  * You can specify a fail message if the condition was not met, this is optional.
+  * You can specify a single condition or a list of conditions, however in the list only ONE of the conditions needs to be MET.
+  * Current conditional operands are `EQUAL`, `NOTEQUAL`, `OVER`, and `UNDER`--Over and Under is specifically INTEGER ONLY conditions.
+  * Example;
+```
+trigger-condition:
+- '%mypet_has_pet%:equal:true'
+- '%other_placeholder%:notequal:VALUE'
+- '%other_placeholder%:over:100'
+- '%other_placeholder%:under:200'
+trigger-fail-message: '&cYou need to summon your pet.'
+```
 * [Citizens](https://www.spigotmc.org/resources/citizens.13811/) Support
   * Items are now only given to real players instead of being given to Citizens.
+* [ChestSort](https://www.spigotmc.org/resources/1-8-1-16-chestsort-api.59773/) Support
+  * Items that have the `inventory-modify` itemflag will now properly maintain their position even when sorted by ChestSort.
 
 **Fixed:**
 * Major skull item changes, resolved Mojang API Authentication.
@@ -53,8 +123,17 @@ ItemJoin-v5.1.1-SNAPSHOT
 * Consumable item bugs.
 * Async bug fixes.
 * Bugfix with ItemJoin Commands.
-* Fixed Protocol Handlers.
+* Protocol Handlers.
+* Having an outdated AuthMe version no longer breaks ItemJoin.
+  * AuthMe will simply be ignored.
+* Placement duplication bug fixes.
+* Count-lock duplication bug fixes.
+* Major bug fix for Dependencies.
+  * If they loaded but were classified as disabled, ItemJoin would break.
+* Potion duration is now correctly set using the `/itemjoin menu`
 * `inventory-modify` itemflag now properly blocks Creative mode shift+click to DESTROY items.
+* Crafting items are now loaded properly from the Database.
+* Item Commands cooldowns are now properly restored from the Database when reloading the config(s).
 * Disposable fixes.
 * Overwrite fixes.
 * Synchronized Item Commands.
@@ -64,6 +143,10 @@ ItemJoin-v5.1.1-SNAPSHOT
 * `Count-lock` now supports Arrows when using a Bow or Crossbow.
 * `Count-lock` now supports consumable items.
 * `item-store` now supports brewing stands.
+* Major database changes.
+  * Database is now handled using DataObjects.
+  * Tables have been refactored to remove the Player_Name category.
+* `slot` now supports Placeholders.
 * `table` is now redefined as `database` in the config.yml.
 * `/itemjoin autoupgrade` is now defined as `/itemjoin upgrade`
 
