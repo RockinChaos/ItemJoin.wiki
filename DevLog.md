@@ -73,7 +73,7 @@ ItemJoin-v5.1.1-SNAPSHOT
   * Remember to add the `disposable` itemflag for this to function.
   * Example;
 ```
-disposable-condition:
+disposable-conditions:
 - '%mypet_has_pet_treat%:equal:true'
 - '%other_placeholder%:notequal:VALUE'
 - '%other_placeholder%:over:300'
@@ -88,7 +88,7 @@ disposable-fail-message: '&cYou get to keep your item, lucky!'
   * Command conditions are defined as their `action-condition` as an example, the action being `inventory-left` would be `inventory-left-condition`.
   * Example;
 ```
-inventory-left-condition:
+inventory-left-conditions:
 - '%mypet_ishungry%:equal:true'
 - '%other_placeholder%:notequal:VALUE'
 - '%other_placeholder%:over:600'
@@ -103,7 +103,7 @@ inventory-left-fail-message: '&cYou cannot execute that command until you feed y
   * Current conditional operands are `EQUAL`, `NOTEQUAL`, `OVER`, and `UNDER`--Over and Under is specifically INTEGER ONLY conditions.
   * Example;
 ```
-trigger-condition:
+trigger-conditions:
 - '%mypet_has_pet%:equal:true'
 - '%other_placeholder%:notequal:VALUE'
 - '%other_placeholder%:over:100'
