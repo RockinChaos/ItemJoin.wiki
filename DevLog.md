@@ -12,7 +12,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 </p>
 
 <p align="center">
-ItemJoin-v5.1.1-SNAPSHOT
+ItemJoin-v5.2.0-SNAPSHOT
 </p>
 
 ## Changelog
@@ -110,15 +110,21 @@ trigger-conditions:
 - '%other_placeholder%:under:200'
 trigger-fail-message: '&cYou need to summon your pet.'
 ```
-* [Citizens](https://www.spigotmc.org/resources/citizens.13811/) Support
+* All config.yml settings have been added to the `/itemjoin menu`.
+* All items.yml settings have been added to the `/itemjoin menu`.
+* `/ij` `get` `getAll` and `getOnline` now have the alias' `give` giveAll` and `giveOnline`.
+* Major errors or warnings that affect the plugin function are now sent to OP (admin) players upon joining the server.
+* [Citizens](https://www.spigotmc.org/resources/citizens.13811/) Support.
   * Items are now only given to real players instead of being given to Citizens.
-* [ChestSort](https://www.spigotmc.org/resources/1-8-1-16-chestsort-api.59773/) Support
+* [ChestSort](https://www.spigotmc.org/resources/1-8-1-16-chestsort-api.59773/) Support.
   * Items that have the `inventory-modify` itemflag will now properly maintain their position even when sorted by ChestSort.
 
 **Fixed:**
 * Major skull item changes, resolved Mojang API Authentication.
 * Bug with legacy skull items.
 * Bug with crafting items incorrectly dropping when `death-drops` were defined.
+* Major database fixes.
+  * MySQL Database connections now use Hikari with Leak prevention.
 * WorldGuard bug fix.
 * Vault bug fix.
 * Consumable item bugs.
@@ -135,6 +141,7 @@ trigger-fail-message: '&cYou need to summon your pet.'
 * `inventory-modify` itemflag now properly blocks Creative mode shift+click to DESTROY items.
 * Crafting items are now loaded properly from the Database.
 * Item Commands cooldowns are now properly restored from the Database when reloading the config(s).
+* Limit-modes now properly function.
 * Disposable fixes.
 * Overwrite fixes.
 * Synchronized Item Commands.
@@ -144,12 +151,28 @@ trigger-fail-message: '&cYou need to summon your pet.'
 * `Count-lock` now supports Arrows when using a Bow or Crossbow.
 * `Count-lock` now supports consumable items.
 * `item-store` now supports brewing stands.
+* Recipes can now have custom items defined in them by specifying the item node instead of a material name.
+* `/ij permissions` pages are now dynamically generated to have a max of 15 permission nodes per-page.
 * Major database changes.
   * Database is now handled using DataObjects.
   * Tables have been refactored to remove the Player_Name category.
 * `slot` now supports Placeholders.
 * `table` is now redefined as `database` in the config.yml.
 * `/itemjoin autoupgrade` is now defined as `/itemjoin upgrade`
+* Item Commands no longer use the `commands` identifier to be defined.
+  * If your item has the `commands` identifier it will need to be removed for items to function again.
+  * Do make sure you implement proper YAML formatting as when you remove the `commands` node there are two spaces in-front of the interact-right node you need to remove.
+So commands which resembled;
+```
+    commands:
+      interact-right:
+      - 'player: deluxemenus open navigation4'
+```
+Should now look like;
+```
+    interact-right:
+    - 'player: deluxemenus open navigation4'
+```
 
 
 
