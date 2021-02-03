@@ -13,6 +13,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 
 <p align="center">
 ItemJoin-v5.2.0-SNAPSHOT
+<b>Warning:</b> any existing items.yml files will be saved and regenerated to the updated version 8, please read the changes below in order to update your old items.yml file.
 </p>
 
 ## Changelog
