@@ -15,7 +15,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 ItemJoin-v5.2.0-SNAPSHOT
 </p>
 <p align="center">
-<b>Warning:</b> Any existing items.yml files will be saved and regenerated to the updated version 8, please read the changes below in order to update your old items.yml file.
+<b>Warning:</b> Any existing items.yml AND config.yml files will be saved and regenerated to the updated version 8, please read the changes below in order to update your old items.yml and config.yml files.
 </p>
 
 ## Changelog
