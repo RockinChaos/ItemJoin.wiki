@@ -57,16 +57,20 @@ ItemJoin-v5.2.0-SNAPSHOT
     enabled-worlds: ALL
 ```
 * You can now Mass Save your inventory into ItemJoin using the `/itemjoin menu` with the exact current slots of the player.
-* Error statements are now sent to admins on login or `/reload` if ItemJoin has a critical error occur.
+* Error statements are now sent to admins on login or `/reload` if ItemJoin has a critical error occurred.
 * `first-join` trigger to the active commands in the config.yml.
+* Quit for clear-items in the config.yml.
+  * Specifying true for all worlds or world names separated by commas will allow the player's inventory to be cleared when disconnecting from the server.
 * `Region-Access` trigger.
   * Gives the item when entering a specified region and removes it when exiting.
   * Note: Defining Both `Region-Enter, Region-Leave` will do nothing as you should use this new trigger instead.
 * `Region-Egress` trigger.
   * Gives the item when leaving a specified region and removes it when entering.
+* `on-damage` item command.
+  * When holding the custom item, if the player damages an entity or the entity damages the player the command will be executed.
 * Permission Blocking of Lang.yml Messages.
   * You can now define `itemjoin.lang.LANGMESSAGE` and set it to FALSE in your permissions plugin to prevent the lang message from being sent to specific players.
-  * You must define both the "general", "category" and the node name of the lang messages.
+  * You must define both the "general", "category", and the node name of the lang messages.
   * Example; `itemjoin.lang.commands.default.unknownCommand` and set it to FALSE typically via `:false`
   * This will block players with this permission from receiving the unknown command message.
   * commands is the general, default is the category, and unknownCommand is the node name of the lang message.
@@ -102,7 +106,7 @@ inventory-left-fail-message: '&cYou cannot execute that command until you feed y
 ```
 * Trigger Conditions
   * The item will only be given to the player upon performing the trigger and the condition is MET.
-  * The `/itemjoin get` command(s) respect this condition and will not be given is they are not met.
+  * The `/itemjoin get` command(s) respect this condition and will not be given if they are not met.
   * You can specify a fail message if the condition was not met, this is optional.
   * You can specify a single condition or a list of conditions, however in the list only ONE of the conditions needs to be MET.
   * Current conditional operands are `EQUAL`, `NOTEQUAL`, `OVER`, and `UNDER`--Over and Under is specifically INTEGER ONLY conditions.
@@ -130,8 +134,11 @@ trigger-fail-message: '&cYou need to summon your pet.'
 * Bug with crafting items incorrectly dropping when `death-drops` were defined.
 * Major database fixes.
   * MySQL Database connections now use Hikari with Leak prevention.
+  * SQLite is now also handled by Hikari to prevent the need to download a separate driver.
 * WorldGuard bug fix.
 * Vault bug fix.
+* Vanilla itemflag bug fix.
+  * Itemflag wasn't being enabled despite being defined.
 * Consumable item bugs.
 * Async bug fixes.
 * Bugfix with ItemJoin Commands.
@@ -140,6 +147,8 @@ trigger-fail-message: '&cYou need to summon your pet.'
   * AuthMe will simply be ignored.
 * Placement duplication bug fixes.
 * Count-lock duplication bug fixes.
+* `on-receive` bug fix when multiple slots are defined.
+  * Will now properly execute the `on-receive` commands once per item node instead of once per slot set.
 * Major bug fix for Dependencies.
   * If they loaded but were classified as disabled, ItemJoin would break.
 * Potion duration is now correctly set using the `/itemjoin menu`
@@ -147,6 +156,8 @@ trigger-fail-message: '&cYou need to summon your pet.'
 * Crafting items are now loaded properly from the Database.
 * Item Commands cooldowns are now properly restored from the Database when reloading the config(s).
 * Limit-modes now properly function.
+* `death-drops` compatibility with DeathChest plugins.
+  * Both the #getInventory and #getDrops instances now have the item removed.
 * Disposable fixes.
 * Overwrite fixes.
 * Synchronized Item Commands.
@@ -166,7 +177,7 @@ trigger-fail-message: '&cYou need to summon your pet.'
 * `/itemjoin autoupgrade` is now defined as `/itemjoin upgrade`
 * Item Commands no longer use the `commands` identifier to be defined.
   * If your item has the `commands` identifier it will need to be removed for items to function again.
-  * Do make sure you implement proper YAML formatting as when you remove the `commands` node there are two spaces in-front of the interact-right node you need to remove.
+  * Do make sure you implement proper YAML formatting as when you remove the `commands` node there are two spaces in front of the interact-right node you need to remove.
 So commands which resembled;
 ```
     commands:
