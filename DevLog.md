@@ -66,8 +66,15 @@ ItemJoin-v5.2.0-SNAPSHOT
   * Note: Defining Both `Region-Enter, Region-Leave` will do nothing as you should use this new trigger instead.
 * `Region-Egress` trigger.
   * Gives the item when leaving a specified region and removes it when entering.
+* `REMAIN` command sequence for item commands.
+  * If this is specified as a command sequence, the item will be required to exist in the player inventory for DELAYED commands to be executed.
+  * If the item is removed from the player inventory before the commands finish executing the remaining commands will fail to execute.
 * `on-damage` item command.
-  * When holding the custom item, if the player damages an entity or the entity damages the player the command will be executed.
+  * When a player has the custom item in their inventory, if the player damages an entity or the entity damages the player the command will be executed.
+* `on-hit` item command.
+  * Executed when the player is holding the custom item and hits an entity or another player.
+* `commands-sequence` to the config.yml for Active Commands.
+  * Currently you can specify `SEQUENTIAL` or `RANDOM_SINGLE` to execute the commands sequentially OR execute a single command line randomly.
 * Permission Blocking of Lang.yml Messages.
   * You can now define `itemjoin.lang.LANGMESSAGE` and set it to FALSE in your permissions plugin to prevent the lang message from being sent to specific players.
   * You must define both the "general", "category", and the node name of the lang messages.
@@ -147,11 +154,13 @@ trigger-fail-message: '&cYou need to summon your pet.'
   * AuthMe will simply be ignored.
 * Placement duplication bug fixes.
 * Count-lock duplication bug fixes.
+* Various `swap-item` bugs.
 * `on-receive` bug fix when multiple slots are defined.
   * Will now properly execute the `on-receive` commands once per item node instead of once per slot set.
 * Major bug fix for Dependencies.
   * If they loaded but were classified as disabled, ItemJoin would break.
 * Potion duration is now correctly set using the `/itemjoin menu`
+* Duplication bug in creative mode.
 * `inventory-modify` itemflag now properly blocks Creative mode shift+click to DESTROY items.
 * Crafting items are now loaded properly from the Database.
 * Item Commands cooldowns are now properly restored from the Database when reloading the config(s).
@@ -160,6 +169,8 @@ trigger-fail-message: '&cYou need to summon your pet.'
   * Both the #getInventory and #getDrops instances now have the item removed.
 * Disposable fixes.
 * Overwrite fixes.
+* Dependencies overload when registering the plugin at startup.
+* UUID bug fix for unsupported MC 1.7.
 * Synchronized Item Commands.
 
 
