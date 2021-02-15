@@ -178,6 +178,7 @@ trigger-fail-message: '&cYou need to summon your pet.'
 * `Count-lock` now supports Arrows when using a Bow or Crossbow.
 * `Count-lock` now supports consumable items.
 * `item-store` now supports brewing stands.
+* `death-drops` itemflag and global prevent will now be disabled if `gamerule keepInventory` is enabled.
 * Recipes can now have custom items defined in them by specifying the item node instead of a material name.
 * `/ij permissions` pages are now dynamically generated to have a max of 15 permission nodes per-page.
 * Major database changes.
