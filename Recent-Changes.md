@@ -1,301 +1,192 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 ---
 
+![](https://i.imgur.com/0CIl8TG.png)
+
 <p align="center">
-ItemJoin v5.1.0-RELEASE
+<b>Warning:</b> Any existing items.yml AND config.yml files will be automatically backed up and regenerated to the updated version 8, please read the changes below in order to update your old items.yml and config.yml files. <b>Item Commands formatting has changed!</b>
 </p>
 
 ## Changelog
 
-<p align="center">
-<b>WARNING:</b> If Upgrading: Please read the changes below for v5.0.7 as it contains major changes that affect this version.
-</p>
-
 **Added:**
-* Water/Lava/Bukkit Support for the `count-lock` itemflag.
-
-**Fixed:**
-* Conflicts with other plugins using BungeeCord.
-* Bug with cooldown message trying to send a null message if left blank.
-* Bug with Chances "Probability Items".
-* Menu bug if an item was defined as material AIR.
-* Crafting items result slot fix.
-* Bug with the Database/MySQL.
-* Bug with [close] argument on an item command dropping any crafting items.
-* Bug with `/itemjoin get` and `/itemjoin remove` commands not locating players that are specifically named numerical numbers.
-* Bug with CheckforUpdates not refreshing the cache.
-* Bug with duplicating crafting items.
-
----
-
-![](https://i.imgur.com/0RwqEpP.png)
-
-## Changelog
-
-<p align="center">
-<b>WARNING:</b> If Upgrading: Lang.yml's will regenerate as a new version 8 has been released, and ALL PREVIOUS ITEM COMMANDS will BREAK, you will need to redefine them using the new syntax's provided below under the changes section.
-</p>
-
-**Added:**
-* Updated to Minecraft 1.16 for the Nether Update!
-* New Russian Localization.
-  * Simply change the Language in your config.yml to `Russian` and the `ru-lang.yml` file will be generated.
-* New French Localization.
-  * Simply change the Language in your config.yml to `French` and the `fr-lang.yml` file will be generated.
-* Hex Color support for Strings.
-  * This can be done using `&#` followed by the hex color numerical values.
-  * Example; `name: '&#184d47I am a hex color!'`
-* New Lang.yml version 8.
-  * NOTE: Your lang.yml will regenerate when installing this version of ItemJoin, the old lang.yml will be saved.
-  * Major changes including the addition of redefining certain placeholders.
-* Triggers for the `HeldItem-Slot` in the config.yml.
-  * Simply define the trigger(s) separated by a comma, these are the trigger names used for items such as `JOIN, RESPAWN, WORLD-SWITCH`
-  * You will need to add this to the config.yml to properly use the triggers, by default it will be automatically set to ALL triggers enabled if undefined.
-```
-Settings:
-  HeldItem-Slot: DISABLED
-  HeldItem-Triggers: JOIN
-  DataTags: true
-```
-* Blacklist feature to the clear items in the config.yml.
-  * How it works; `{TYPE:VALUE}`.
-  * There are three types; `id`, `slot`, and `name`.
-  * The value is the corresponding value for the types. Do not put any color codes for the value input for the name type, color codes are stripped and are not needed.
-  * The Blacklist identifier requires an apostrophe at the beginning and end of the list of blacklisted items as shown in the example below. This is a limitation of the YML file, forgetting to do so will result in error codes.
-  * In the example below BEDROCK items will not be removed, any item in slot zero will not be removed, and any item containing the name Blazefury will not be removed.
-  * Example of Blacklisting;
-```
-Clear-Items:
-  Type: ALL
-  Delay-Tick: 2
-  Join: true
-  World-Switch: true
-  Region-Enter: DISABLED
-  Options: PROTECT
-  Blacklist: '{id:BEDROCK}, {slot:0}, {name:Blazefury}'
-```
-* Mobs Drop
-  * You can now specify a list of mobs and their probability of dropping the custom item.
-  * A probability of 1.0 is the max probability and is considered to be 100%.
-  * Formatting is ENTITY:PROBABILITY.
-  * The Entity expects an entity type input, obviously all entities will not work such as an ender pearl. The entity input should be a physical mob. List of entities here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
-  * Recommendations (not required): Set triggers to DISABLED to prevent players from getting the items on join. Set the slot of ARBITRARY--there is no real reason for this but it can help with compatibility in the future.
-```
-  mobs-item:
-    id: IRON_SWORD
-    slot: ARBITRARY
-    name: '&cStolen Sword'
-    lore:
-    - '&7Pulled from the ashes of chaos.'
-    mobs-drop:
-    - 'ZOMBIE:0.001'
-    - 'PIG:0.3'
-    triggers: DISABLED
-    enabled-worlds: world, world_the_end
-```
-* Blocks Drop
-  * You can now specify a list of mobs and their probability of dropping the custom item.
-  * A probability of 1.0 is the max probability and is considered to be 100%.
-  * Formatting is MATERIAL:PROBABILITY.
-  * The Material expects a block type input, obviously all materials will not work such as a COOKED_STEAK. The block input should be a physical block. List of materials here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
-  * Recommendations (not required): Set triggers to DISABLED to prevent players from getting the items on join. Set the slot of ARBITRARY--there is no real reason for this but it can help with compatibility in the future.
-```
-  blocks-item:
-    id: DIAMOND_BLOCK
-    slot: ARBITRARY
-    name: '&aSurprise!'
-    mobs-drop:
-    - 'ZOMBIE:0.001'
-    - 'PIG:0.3'
-    triggers: DISABLED
-    enabled-worlds: All
-```
-* Custom Recipe.
-  * You can now specify a recipe for a custom item.
-  * To define a recipe, you must specify the shape with the ingredient characters, as well as the ingredients with their characters. The ingredients expect a single character followed by the material input. See the example item below.
-  * Recipe shapes are quite diverse and can be defined in unique shapes as shown.
-  * X Stands for Air, do NOT include X in the 'ingredients' below.
-  * Examples of Recipe usages:
-```
-    recipe:
-    - 'XGX'
-    - 'IDI'
-    - 'XGX'
-    recipe:
-    - 'XG'
-    - 'XD'
-    recipe:
-    - 'XGX'
-    - 'IDI'
-    recipe:
-    - 'G'
-    - 'D'
-    - 'G'
-```
-
-```
-  recipe-item:
-    id: BEDROCK
-    slot: ARBITRARY
-    name: '&6Essence'
-    lore:
-    - '&7Shhhh don''t tell anyone...'
-    recipe:
-    # X Stands for Air, do NOT include X in the 'ingredients' below.
-    - 'XGX' # First row in the crafting table
-    - 'IDI' # Second row in the crafting table
-    - 'XGX' # Third row in the crafting table
-    ingredients:
-    # Format: LETTER:ITEMID
-    - 'G:GOLD_INGOT' # G Stands for Gold Ingot.
-    - 'I:IRON_INGOT' # I Stands for Iron Ingot.
-    - 'D:DIAMOND' # D Stands for Diamond, you can use any letter here and the ITEMID can be numerical.
-    triggers: DISABLED
-```
-* ClickEvent `change_page` for JSON Books.
-  * Example; `<change_page:2>`
-* First-Life trigger.
-  * Gives the player the item ONLY ONCE upon joining the server, however upon respawning the item will always be given.
-* Glowing itemflag.
-  * Gives the item the "enchanted" glowing effect.
-* Stackable itemflag.
-  * Allows items that are not stackable to be stacked up to x64.
-  * This is done automatically on pickup, click-drag, and shift+click.
-* Selectable itemflag.
-  * Any item with this itemflag will not be allowed to be selected.
-  * If the item is selected the player has about a half-second to move past the item or it will automatically jump to the next available item in the direction the player was originally scrolling.
-* ItemCommand on-death.
-  * This will allow any item with `on-death` commands defined found in the player's inventory to execute a set of commands.
+* Support for Minecraft 1.16.5.
+* Items.yml has been updated to VERSION 8 and will regenerate.
+* Config.yml has been updated to VERSION 8 and will regenerate.
+* `RETURN_SWITCH` to the Clear Items Options.
+  * If you define a set of worlds to clear items from when switching worlds if you have this option enabled and players return to a world where items are not cleared their inventory will be restored.
+* `map-id` is back.
+  * You can now specify a map id for a custom map but leaving this undefined will allow ItemJoin to select a map id to use by itself.
+  * Only define this if you know what you are doing or experience conflicts with another plugin.
+* Vanilla Map ID's
+  * If you do not define a custom-map-image the `map-id` defined will now select the defined VANILLA map (or canvas rendered by another plugin).
+* Definable NBT Properties.
+  * You can now define `properties` for each of your custom items.
+  * You can define a single property or a list of properties separated by a comma.
+  * Format is `Identifier:Value` and for clarification, these are called NBTTags.
+  * Example; `properties: 'TranslatableDisplayName:&aUltra &cItem, Slot:33'`
+  * This will add `TranslatableDisplayName` with the String value `&aUltra &cItem` and add `Slot` with the Integer value 33`.
+  * This is mainly useful for implementing features from other plugins.
+* Purge `first-commands`
+  * The purge command now supports the `first-commands` table.
+* Shulkerbox item nesting.
+  * You can now define EXISTING custom items inside a Shulkerbox.
+  * Start by creating items as normal to be set as an ItemJoin item, except set the triggers to DISABLED. The only limits for these items are they need to be slots from 0 to 26, any smaller or larger will not work as shulker boxes are smaller than a player inventory. You can also use slot `ARBITRARY` any other custom slots will not work since there is no crafting inventory or armor slots.
+  * These contents are the CONFIG NAME of the ItemJoin item you want to be set. The config names are what define the items, in the example, the shulker box is called `shulker-item` which is the config name, (not the item name).
   * Example;
 ```
-  example-item:
-    id: DIAMOND
+  shulker-item:
+    id: BLACK_SHULKER_BOX
     slot: 0
-    commands:
-      on-death:
-      - 'message: &eYou have died!'
-      - 'console: say %player% has met their fate'
+    contents:
+    - ultra-item
+    - map-item
+    - animated-panes
+    triggers: join, respawn, world-switch
+    enabled-worlds: ALL
 ```
-* Item Attributes.
-  * You can now define any available attributes on an item that accepts attributes such as a Diamond Sword.
-  * This is set up by defining `attributes` followed by `{ATTRIBUTE:VALUE}`, you can define multiple attributes separated by a comma.
-  * Example usage; `attributes: '{GENERIC_ATTACK_DAMAGE:15.2}, {GENERIC_ATTACK_SPEED:19.0}'`
-  * These attributes work on Minecraft versions as early as 1.8 to the latest 1.16.2. They do change names so its best to use the `/itemjoin menu` for this.
-  * For current 1.16.2 attributes see; <a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html">Spigot Link</a>.
-  * Legacy JavaDocs can be found here; <a href="https://craftationgaming.com/javadocs/">CG Link</a>.
-* Command to purge map-ids for images.
-  * `/itemjoin purge map-ids <image>
-  * `<image>` is the exact name of the image to purge including the extension such as `image0.gif`
-  * This is useful for resetting custom map items in the event they stop properly rendering due to another plugin.
-* <a href="https://www.spigotmc.org/resources/hyperverse-w-i-p.77550/">Hyperverse</a> Support.
-  * Automagically enabled if Hyperverse is found on the server.
-* <a href="https://www.spigotmc.org/resources/skinsrestorer.2124/">SkinsRestorer</a> Support.
-  * Automagically enabled if SkinsRestorer is found on the server.
-* Maven/Gradle Repository.
-  * Add this to your pom.xml if you are compiling with Maven.
+* You can now Mass Save your inventory into ItemJoin using the `/itemjoin menu` with the exact current slots of the player.
+* Error statements are now sent to admins on login or `/reload` if ItemJoin has a critical error occurred.
+* `first-join` trigger to the active commands in the config.yml.
+* Quit for clear-items in the config.yml.
+  * Specifying true for all worlds or world names separated by commas will allow the player's inventory to be cleared when disconnecting from the server.
+* `Region-Access` trigger.
+  * Gives the item when entering a specified region and removes it when exiting.
+  * Note: Defining Both `Region-Enter, Region-Leave` will do nothing as you should use this new trigger instead.
+* `Region-Egress` trigger.
+  * Gives the item when leaving a specified region and removes it when entering.
+* `REMAIN` command sequence for item commands.
+  * If this is specified as a command sequence, the item will be required to exist in the player inventory for DELAYED commands to be executed.
+  * If the item is removed from the player inventory before the commands finish executing the remaining commands will fail to execute.
+* `on-damage` item command.
+  * When a player has the custom item in their inventory if the player damages an entity or the entity damages the player the command will be executed.
+* `on-hit` item command.
+  * Executed when the player is holding the custom item and hits an entity or another player.
+* `commands-sequence` to the config.yml for Active Commands.
+  * Currently you can specify `SEQUENTIAL` or `RANDOM_SINGLE` to execute the commands sequentially OR execute a single command line randomly.
+* Permission Blocking of Lang.yml Messages.
+  * You can now define `itemjoin.lang.LANGMESSAGE` and set it to FALSE in your permissions plugin to prevent the lang message from being sent to specific players.
+  * You must define both the "general", "category", and the node name of the lang messages.
+  * Example; `itemjoin.lang.commands.default.unknownCommand` and set it to FALSE typically via `:false`
+  * This will block players with this permission from receiving the unknown command message.
+  * commands is the general, default is the category, and unknownCommand is the node name of the lang message.
+* Disposable Conditions
+  * The item will only be removed from the player if the condition is MET, commands will execute regardless.
+  * You can specify a fail message if the condition was not met, this is optional.
+  * You can specify a single condition or a list of conditions, however in the list only ONE of the conditions needs to be MET.
+  * Current conditional operands are `EQUAL`, `NOTEQUAL`, `OVER`, and `UNDER`--Over and Under is specifically INTEGER ONLY conditions.
+  * Remember to add the `disposable` itemflag for this to function.
+  * Example;
 ```
-    <!--CraftationGaming Repository-->
-        <repository>
-            <id>CraftationGaming</id>
-            <url>https://raw.githubusercontent.com/RockinChaos/repository/maven-public/</url>
-        </repository>
-
-    <!--ItemJoin API-->
-        <dependency>
-            <groupId>me.RockinChaos.itemjoin</groupId>
-            <artifactId>ItemJoin</artifactId>
-            <version>5.0.7-RELEASE</version>
-            <scope>provided</scope>
-        </dependency>
+disposable-conditions:
+- '%mypet_has_pet_treat%:equal:true'
+- '%other_placeholder%:notequal:VALUE'
+- '%other_placeholder%:over:300'
+- '%other_placeholder%:under:700'
+disposable-fail-message: '&cYou get to keep your item, lucky!'
 ```
+* Command Conditions
+  * The item command will only be executed if the condition is MET.
+  * You can specify a fail message if the condition was not met, this is optional.
+  * You can specify a single condition or a list of conditions, however in the list only ONE of the conditions needs to be MET.
+  * Current conditional operands are `EQUAL`, `NOTEQUAL`, `OVER`, and `UNDER`--Over and Under is specifically INTEGER ONLY conditions.
+  * Command conditions are defined as their `action-condition` as an example, the action being `inventory-left` would be `inventory-left-condition`.
+  * Example;
+```
+inventory-left-conditions:
+- '%mypet_ishungry%:equal:true'
+- '%other_placeholder%:notequal:VALUE'
+- '%other_placeholder%:over:600'
+- '%other_placeholder%:under:500'
+inventory-left-fail-message: '&cYou cannot execute that command until you feed your pet more.'
+```
+* Trigger Conditions
+  * The item will only be given to the player upon performing the trigger and the condition is MET.
+  * The `/itemjoin get` command(s) respect this condition and will not be given if they are not met.
+  * You can specify a fail message if the condition was not met, this is optional.
+  * You can specify a single condition or a list of conditions, however in the list only ONE of the conditions needs to be MET.
+  * Current conditional operands are `EQUAL`, `NOTEQUAL`, `OVER`, and `UNDER`--Over and Under is specifically INTEGER ONLY conditions.
+  * Example;
+```
+trigger-conditions:
+- '%mypet_has_pet%:equal:true'
+- '%other_placeholder%:notequal:VALUE'
+- '%other_placeholder%:over:100'
+- '%other_placeholder%:under:200'
+trigger-fail-message: '&cYou need to summon your pet.'
+```
+* All config.yml settings have been added to the `/itemjoin menu`.
+* All items.yml settings have been added to the `/itemjoin menu`.
+* `/ij` `get` `getAll` and `getOnline` now have the alias' `give` giveAll` and `giveOnline`.
+* Major errors or warnings that affect the plugin function are now sent to OP (admin) players upon joining the server.
+* [Citizens](https://www.spigotmc.org/resources/citizens.13811/) Support.
+  * Items are now only given to real players instead of being given to Citizens.
+* [ChestSort](https://www.spigotmc.org/resources/1-8-1-16-chestsort-api.59773/) Support.
+  * Items that have the `inventory-modify` itemflag will now properly maintain their position even when sorted by ChestSort.
 
 **Fixed:**
-* Bug with dynamic book items breaking.
-* Bug with JSON book items breaking if no pages were defined.
-* Bug with crafting items clearing chests when stopping the server.
-  * Occurred when players had a chest open at the time of server stop.
-* Bug with crafting items being put into chests if opened quickly enough.
-* Bug with MySQL not supporting UTF-8 symbols.
-* Bug with the protocol manager.
-* Bug with hex colors being reversed when defined for leather armor.
-* Bug with inventory-modify itemflag not blocking the pick-block action in survival/creative.
-* Bug with self-drops itemflag.
-* Bug with the self-drops itemflag when crafting items existed.
-* Bug with regions, items not being given and removed properly.
-* Bug with limit-modes, items not being given and removed properly.
-* Bug with switching worlds duplicating crafting items.
-* Bug with closing inventory with a prepared crafting item duplicating.
-* Bug with Obtain-Items-OP permissions.
-* Bug with item-store itemflag allowing placement into grindstones.
-* Bug with not being able to save items into the `/ij menu` if they were not in the Hotbar slot.
-* Bug with Chat Plugins putting color codes in front of text caught by the `/itemjoin menu`.
-* Bug with other players being able to chat for text input in the `/itemjoin menu`.
-  * This would cause their input to save and the menu to appear on their screen instead of the original executing player.
-* Bug with Language Prefix.
-  * If the prefix was removed, space would still remain in front of the message text.
-* Bug with commands-cost.
-  * The item would fail to execute claiming lack of funds despite the player having enough money.
-  * Issue occurred because Vault wasn't being properly initialized.
-* Bug with items-Spamming not properly functioning if no commands cooldown was defined.
-* The item-store itemflag now properly functions with barrels and foxes.
-* Issues with Map Items.
-* Other random bugs.
+* Major skull item changes, resolved Mojang API Authentication.
+* Bug with legacy skull items.
+* Bug with crafting items incorrectly dropping when `death-drops` were defined.
+* Major database fixes.
+  * MySQL Database connections now use Hikari with Leak prevention.
+  * SQLite is now also handled by Hikari to prevent the need to download a separate driver.
+* WorldGuard bug fix.
+* Vault bug fix.
+* Vanilla itemflag bug fix.
+  * Itemflag wasn't being enabled despite being defined.
+* Consumable item bugs.
+* Async bug fixes.
+* Bugfix with ItemJoin Commands.
+* Protocol Handlers.
+* Having an outdated AuthMe version no longer breaks ItemJoin.
+  * AuthMe will simply be ignored.
+* Placement duplication bug fixes.
+* Count-lock duplication bug fixes.
+* Various `swap-item` bugs.
+* `on-receive` bug fix when multiple slots are defined.
+  * Will now properly execute the `on-receive` commands once per item node instead of once per slot set.
+* Major bug fix for Dependencies.
+  * If they loaded but were classified as disabled, ItemJoin would break.
+* Potion duration is now correctly set using the `/itemjoin menu`
+* Duplication bug in creative mode.
+* `inventory-modify` itemflag now properly blocks Creative mode shift+click to DESTROY items.
+* Crafting items are now loaded properly from the Database.
+* Item Commands cooldowns are now properly restored from the Database when reloading the config(s).
+* Limit-modes now properly function.
+* `death-drops` compatibility with DeathChest plugins.
+  * Both the #getInventory and #getDrops instances now have the item removed.
+* Disposable fixes.
+* Overwrite fixes.
+* Dependencies overload when registering the plugin at startup.
+* UUID bug fix for unsupported MC 1.7.
+* Synchronized Item Commands.
+
 
 **Changed:**
-* ItemCommands (Command Actions) has been rewritten.
-  * This means any prior command actions such as `multi-click` will no longer function.
-  * Please see the list below for proper command actions;
-  * `Interact` - Actions performed with the player's inventory closed, usually with the item in their hand.
-  * `Inventory` - Actions performed with the player's inventory open, usually clicking the item with their cursor.
-  * **The Commands:**
-  * interact - Executes the commands when the player is `left` or `right` clicking a `block` or the `air` with the item in their hand.
-  * interact-air - Executes the commands when the player is `left` or `right` clicking the `air` with the item in their hand.
-  * interact-block - Executes the commands when the player is `left` or `right` clicking a `block` with the item in their hand.
-  * interact-left - Executes the commands when the player is `left` clicking a `block` or the `air` with the item in their hand.
-  * interact-air-left - Executes the commands when the player is `left` clicking the `air` with the item in their hand.
-  * interact-block-left - Executes the commands when the player is `left` clicking a `block` with the item in their hand.
-  * interact-right - Executes the commands when the player is `right` clicking a `block` or the `air` with the item in their hand.
-  * interact-air-right - Executes the commands when the player is `right` clicking the `air` with the item in their hand.
-  * interact-block-right - Executes the commands when the player is `right` clicking a `block` with the item in their hand.
-  * inventory - Executes the command when the player is `middle-mouse`, `left`, `right`, `shift-left`, `shift-right` clicking the item in their inventory.
-  * inventory-middle - Executes the command when the player is `middle-mouse` clicking the item in their inventory.
-  * inventory-creative - Executes the command when the player is in `creative mode` and `clicks` the item in their inventory, `any click action` will trigger this event.
-  * inventory-left - Executes the command when the player is `left` clicking the item in their inventory.
-  * inventory-right - Executes the command when the player is `right` clicking the item in their inventory.
-  * inventory-shift-left - Executes the command when the player is `shift-left` clicking the item in their inventory.
-  * inventory-shift-right - Executes the command when the player is `shift-right` clicking the item in their inventory.
-  * inventory-swap-cursor - Executes the command when the player is `swapping` the item on their `cursor` with the item in their inventory.
-  * on-receive - Executes the commands when the player `receives` the item for every x second(s) for every x number of times. 
-    * Every x second(s) is defined by setting the wait value as the commands-cooldown. 
-    * The every x number of times is defined by adding commands-receive to the item and setting a numerical value.
-  * on-hold - Executes the commands every x second(s) while the player is `holding` the item. 
-    * Every x second(s) is defined by setting the wait value as the commands-cooldown.
-  * on-equip - Executes the commands when `equipping` the item into an `armor slot`.
-  * un-equip - Executes the commands when `unequipping` the item from an `armor slot`.
-  * on-death - Executes the command when the `player holding` the item in their inventory `dies`.
-  * physical - Executes the command if a player `steps on a pressure plate`, `hits a mob`, `opens a chest`, or any other physical actions with that item in the player's hand.
-* Commands-Cooldown is now stored in the database.db.
-  * If players exit the server or the server restarts the cooldown duration will still remain the same.
-* The Options for clear items now support `PROTECT_OP` and `PROTECT_CREATIVE`.
-  * This prevents op and/or creative mode players from having their items cleared.
-  * Removed the Bypass section for clear-items, this is no longer needed.
-* Removed `Log-Coloration` from the config.yml.
-  * This is no longer needed as ItemJoin now uses the server logger to send messages which are no longer sent with color codes.
-* Defining an item with 100 percent probability now sends a console error.
-* Book and Quill will now be auto-closed if it has the `cancel-events` itemflag defined.
-* Completely rewrote the class which handles GIF images on map items, they now properly render with the correct speed/delay.
-* Rewrote a lot of core code.
-  * Massive optimizations, performance increase.
-  * Added commenting to every single plugin method.
-  * Added commenting to every class file with the new license format.
-* Database tables now start with the prefix `ij_`.
-  * Helps make them unique and easy to identify.
-* The Licensing is now properly being attached to the jar file and now has a new license [GNU Lesser General Public License v3.0] instead of the previous restrictive custom license.
-* Updated TokenEnchant dependency to support the latest version.
-* Updated BetterNick dependency to support both old and new API revisions.
-* Updated WorldGuard and WorldEdit dependency to support Legacy and Current API revisions.
-* Updated issues templates, readme, and other git files.
-
-**Removed:**
-* Commands-Type as it is no longer needed.
-  * Please see the **Changes** section.
+* `Count-lock` now supports Arrows when using a Bow or Crossbow.
+* `Count-lock` now supports consumable items.
+* `item-store` now supports brewing stands.
+* `death-drops` itemflag and global prevent will now be disabled if `gamerule keepInventory` is enabled.
+* Recipes can now have custom items defined in them by specifying the item node instead of a material name.
+* `/ij permissions` pages are now dynamically generated to have a max of 15 permission nodes per-page.
+* Major database changes.
+  * Database is now handled using DataObjects.
+  * Tables have been refactored to remove the Player_Name category.
+* `slot` now supports Placeholders.
+* `table` is now redefined as `database` in the config.yml.
+* `/itemjoin autoupgrade` is now defined as `/itemjoin upgrade`
+* Item Commands no longer use the `commands` identifier to be defined.
+  * If your item has the `commands` identifier it will need to be removed for items to function again.
+  * Do make sure you implement proper YAML formatting as when you remove the `commands` node there are two spaces in front of the interact-right node you need to remove.
+So commands which resembled;
+```
+    commands:
+      interact-right:
+      - 'player: deluxemenus open navigation4'
+```
+Should now look like;
+```
+    interact-right:
+    - 'player: deluxemenus open navigation4'
+```
