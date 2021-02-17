@@ -12,22 +12,19 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 </p>
 
 <p align="center">
-ItemJoin-v5.2.1-SNAPSHOT
+ItemJoin-v5.2.2-SNAPSHOT
 </p>
 
 ## Changelog
 
 **Added:**
-* New Dutch Localization.
-  * Simply change the Language in your config.yml to `Dutch` and the `nl-lang.yml` file will be generated.
-  * Thank you Marijn2341
+* ...
 
 **Fixed:**
-* Random Hikari Leak.
+* ...
 
 **Changed:**
-* Hikari Leaks are now sent as debug messages rather than a large stack trace.
-  * Leaks are automatically killed if they exceed the set threshold.
+* ...
 
 
 
