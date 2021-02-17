@@ -1,6 +1,32 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 ---
 
+<p align="center">
+ItemJoin-v5.2.1-SNAPSHOT
+</p>
+
+<p align="center">
+<b>NOTE</b>: Please read the changelog below for the prior version v5.2.0 as it contains MAJOR changes for existing users.
+</p>
+
+## Changelog
+
+**Added:**
+* New Dutch Localization.
+  * Simply change the Language in your config.yml to `Dutch` and the `nl-lang.yml` file will be generated.
+  * Thank you Marijn2341
+
+**Fixed:**
+* Random Hikari Leak.
+* Major Database bug.
+  * Database wasn't even being used/connected causing first-join, map-ids, etc to fail.
+
+**Changed:**
+* Hikari Leaks are now sent as debug messages rather than a large stack trace.
+  * Leaks are automatically killed if they exceed the set threshold.
+
+---
+
 ![](https://i.imgur.com/0CIl8TG.png)
 
 <p align="center">
