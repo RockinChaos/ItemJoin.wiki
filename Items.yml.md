@@ -11,7 +11,7 @@ If you are looking for help on how to create custom ItemJoin items, please view 
 
 ---
 
-#### items-Version: 6
+#### items-Version: 8
 > This should NEVER be touched, modifying this will cause the items.yml file to break and regenerate.
 
 
