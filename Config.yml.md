@@ -15,13 +15,14 @@ This is a quick overview of the <a href="https://github.com/RockinChaos/ItemJoin
 
 ---
 
-#### config-Version: 7
+#### config-Version: 8
 > This should NEVER be touched, modifying this will cause the config.yml file to break and regenerate.
 
 
 #### Language: 'English'
 > This identifies the language that ItemJoin will use as well as the lang file that it will generate.
-Current, the available languages are [English](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/en-lang.yml), [Spanish](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/es-lang.yml), [Russian](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/ru-lang.yml), [French](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/fr-lang.yml), [Traditional Chinese](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/tw-lang.yml), and [Simplified Chinese](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/cn-lang.yml). However, editing the en-lang.yml can allow you to modify the English language to what you prefer.
+Current, the available languages are [English](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/en-lang.yml), [Spanish](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/es-lang.yml), [Russian](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/ru-lang.yml), [French]
+(https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/nl-lang.yml), [Dutch](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/fr-lang.yml), [Traditional Chinese](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/tw-lang.yml), and [Simplified Chinese](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/cn-lang.yml). However, editing the en-lang.yml can allow you to modify the English language to what you prefer.
 
 
 ## General
@@ -148,6 +149,12 @@ This was implemented because some server owners were using the * permission node
 > Example of specific worlds defined: `Join: world, world_nether, world_the_end`
 
 
+####  Quit: false
+> Setting this to true will either clear All Items or Only ItemJoin items upon exiting the server, depending on what the Clear-Items option is set to do. Also, instead of setting this to true you can define specific worlds that you wish to clear in if a player disconnects within that world.
+
+> Example of specific worlds defined: `Quit: world, world_nether, world_the_end`
+
+
 #### World-Switch: false
 > Setting this to true will either clear All Items or Only ItemJoin items upon switching to a different world, depending on what the Clear-Items option is set to do. Also, instead of setting this to true you can define specific worlds that you wish to clear in if a player switches to that specific world(s).
 
@@ -160,8 +167,8 @@ This was implemented because some server owners were using the * permission node
 > Example of specific regions defined: `Region-Enter: region1, region2`
 
 
-#### Options: PROTECT, PROTECT_OP, PROTECT_CREATIVE, RETURN
-> Currently, there is only four option(s), that being PROTECT, PROTECT_OP, PROTECT_CREATIVE, and RETURN. To these options, simply set this to DISABLED.
+#### Options: PROTECT, PROTECT_OP, PROTECT_CREATIVE, RETURN, RETURN_SWITCH
+> Currently, there is only four option(s), that being PROTECT, PROTECT_OP, PROTECT_CREATIVE, RETURN, and RETURN_SWITCH. To these options, simply set this to DISABLED.
 
 > PROTECT - will protect ALL ItemJoin items that are First-World or First-Join items so they will not be cleared upon `world-switch` or `join` from the player's inventory.
 
@@ -170,6 +177,8 @@ This was implemented because some server owners were using the * permission node
 > PROTECT_CREATIVE - will protect ALL ItemJoin items for `CREATIVE MODE` players so they will not be cleared upon `world-switch` or `join` from their inventory.
 
 > RETURN - will return any cleared items when exiting the region that was entered. This option only works with the Region-Enter clearing event.
+
+> RETURN_SWITCH - will return any cleared items when returning to the said world which the inventory was cleared. This option only works with the World-Switch clearing event.
 
 
 #### Blacklist: '{id:BEDROCK}, {slot:9}, {name:Blazefury}'
