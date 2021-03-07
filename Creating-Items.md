@@ -134,27 +134,26 @@ items:
     lore:
       - '&7A god sword..'
       - '&7This is generations old!'
-    commands:
-      interact:
-        - 'message: &eYou can send yourself custom messages!'
-        - 'console: say You can even execute more than one command!'
-        - 'player: say This is item slot 1'
-        - 'say Hello world!'
-      interact-right:
-        - 'console: gamemode 1 %player%'
-        - 'message: &eYou have been set to creative mode.'
-      interact-left:
-        - 'console: gamemode 3 %player%'
-        - 'message: &eYou have been set to spectator mode.'
-      interact-air:
-        - 'message: &eThis will prevent commands from being executed when you click on blocks such as a sign.'
-      interact-air-right:
-        - 'message: &eThis will prevent commands from being executed when you click on blocks such as a sign.'
-      interact-air-left:
-        - 'message: &eThis will prevent commands from being executed when you click on blocks such as a sign.'
-      inventory:
-        - 'console: gamemode 2 %player%'
-        - 'message: &eYou have been set to adventure mode.'
+    interact:
+      - 'message: &eYou can send yourself custom messages!'
+      - 'console: say You can even execute more than one command!'
+      - 'player: say This is item slot 1'
+      - 'say Hello world!'
+    interact-right:
+      - 'console: gamemode 1 %player%'
+      - 'message: &eYou have been set to creative mode.'
+    interact-left:
+      - 'console: gamemode 3 %player%'
+      - 'message: &eYou have been set to spectator mode.'
+    interact-air:
+      - 'message: &eThis will prevent commands from being executed when you click on blocks such as a sign.'
+    interact-air-right:
+      - 'message: &eThis will prevent commands from being executed when you click on blocks such as a sign.'
+    interact-air-left:
+      - 'message: &eThis will prevent commands from being executed when you click on blocks such as a sign.'
+    inventory:
+      - 'console: gamemode 2 %player%'
+      - 'message: &eYou have been set to adventure mode.'
     enchantment: FIRE_ASPECT:3, DAMAGE_ALL:5, DAMAGE_UNDEAD:5, KNOCKBACK:8
     commands-sequence: SEQUENTIAL
     commands-sound: BLOCK_NOTE_PLING
@@ -496,14 +495,13 @@ RANDOM_LIST - Executes a random list of commands, remember multi-list commands w
 
 In this example of `RANDOM_LIST`, there are two commands lists defined for the interact-right action. Since there are only two lists it has a 50% chance to be a winner or 50% chance to be a loser.
 ```
-    commands:
-      interact-right:
-          winner:
-          - 'message: &aYou have won the dice role!'
-          - 'console: give %player% diamond 64'
-          loser:
-          - 'message: &cYou have lost the dice role..'
-          - 'console: kill %player%'
+    interact-right:
+        winner:
+        - 'message: &aYou have won the dice role!'
+        - 'console: give %player% diamond 64'
+        loser:
+        - 'message: &cYou have lost the dice role..'
+        - 'console: kill %player%'
 ```
 
 Note; you do not have to add commands-sequence if no sequence is defined they will simply just execute sequentially.
@@ -516,13 +514,12 @@ random-item:
     id: EMERALD
     slot: 0
     name: '&aRandomizer'
-    commands:
-      interact:
-        - 'message: &eCOMMAND 1'
-        - 'message: &eCOMMAND 2'
-        - 'message: &eCOMMAND 3'
-        - 'message: &eCOMMAND 4'
-        - 'message: &eCOMMAND 5'
+    interact:
+      - 'message: &eCOMMAND 1'
+      - 'message: &eCOMMAND 2'
+      - 'message: &eCOMMAND 3'
+      - 'message: &eCOMMAND 4'
+      - 'message: &eCOMMAND 5'
     commands-sound: BLOCK_NOTE_PLING
     commands-sequence: RANDOM_SINGLE
     commands-cooldown: 5
@@ -533,17 +530,17 @@ random-item:
 ```
 Finally, we have command instances. Commands can be executed by 4 instances; console, player, server, serverswitch, and message. If no instance is specified in the commands string, then by default it will be executed by the player.
 If you still do not understand what each does;
-* **console**, executes the set command by console.
+* **console**, executes the set command by the console.
 * **op**, executes the command as if the player executed it themselves, but ignoring all the permissions (as if they were Oped.
 * **player**, executes the command as if the player executed it as themselves.
 * **server**, sends the player to that directed server name. (Intended for use on switching server that is using BungeeCord).
-* **bungee**, executes a bungeecord command, certain commands may not work.
+* **bungee**, executes a BungeeCord command, certain commands may not work.
 * **delay**, executes the commands after this identifier, delayed by the specified amount of ticks.
 * **message**, sends the player a custom message of your choosing.
 * **swap-item**, changes the item in the player's hand to another existing ItemJoin item. This will replace the existing item in their hand to another custom item, however, it will ignore the defined slot and place it in the exact slot the previous item existed in.
 
 Along with these command instances come a few optional command identifiers that can perform some interesting actions.
-**Closing a player's inventory** - You can specify `[close]` for all player, console, op, and default commands to close the player's inventory once the command is executed. This specifically closes the executing player's inventory, so despite it being executed by the console, it will close the player's inventory since obviously the console does not have an inventory. Example, `'player: [close]'`
+**Closing a player's inventory** - You can specify `[close]` for all player, console, op, and default commands to close the player's inventory once the command is executed. This specifically closes the executing player's inventory, so despite it being executed by the console, it will close the player's inventory since obviously, the console does not have an inventory. Example, `'player: [close]'`
 
 Here is an example of an item with a command;
 ```
@@ -551,25 +548,24 @@ items:
   ultra-item:
     id: DIAMOND_SWORD
     slot: 0
-    commands:
-      interact:
-        - 'message: &eYou can send yourself custom messages!'
-        - 'console: say You can even execute more than one command!'
-        - 'player: say I am executed by player'
-        - 'op: say I am executed by player but I have all the permissions!'
-        - 'delay: 100'
-        - 'server: survival'
-        - 'say I am executed by player since I dont have a executor...'
-        - 'swap-item: ultra-item'
-      interact-right:
-        - 'console: gamemode 1 %player%'
-        - 'message: &eYou have been set to creative mode.'
-      interact-left:
-        - 'console: gamemode 3 %player%'
-        - 'message: &eYou have been set to spectator mode.'
-      inventory:
-        - 'console: gamemode 2 %player%'
-        - 'message: &eYou have been set to adventure mode.'
+    interact:
+      - 'message: &eYou can send yourself custom messages!'
+      - 'console: say You can even execute more than one command!'
+      - 'player: say I am executed by player'
+      - 'op: say I am executed by player but I have all the permissions!'
+      - 'delay: 100'
+      - 'server: survival'
+      - 'say I am executed by player since I dont have a executor...'
+      - 'swap-item: ultra-item'
+    interact-right:
+      - 'console: gamemode 1 %player%'
+      - 'message: &eYou have been set to creative mode.'
+    interact-left:
+      - 'console: gamemode 3 %player%'
+      - 'message: &eYou have been set to spectator mode.'
+    inventory:
+      - 'console: gamemode 2 %player%'
+      - 'message: &eYou have been set to adventure mode.'
     commands-sequence: SEQUENTIAL
     commands-sound: BLOCK_NOTE_PLING
     commands-particle: HEART:3
