@@ -23,6 +23,7 @@ If you are having troubles setting up the items, such as spacing or not knowing 
 * [Creating a Custom Book](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-book)
 * [Creating a Custom Firework](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-firework)
 * [Creating a Custom Map (Images)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-map-images)
+* [Adding a Map ID](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#adding-a-map-id)
 * [Creating a Custom Skull (Player Heads)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-skull-player-heads)
 * [Creating a Custom Skull (Skull Textures)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-skull-skull-textures)
 * [Creating a Custom Arrow](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-arrow)
@@ -35,6 +36,9 @@ If you are having troubles setting up the items, such as spacing or not knowing 
 * [Setting up Mob Drops](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#setting-up-mob-drops)
 * [Setting up Block Drops](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#setting-up-block-drops)
 * [Setting up Custom Recipes](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#setting-up-block-drops)
+* [ShulkerBox Nesting](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#shulkerbox-nesting)
+* [Setting up NBTProperties](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#setting-up-nbtproperties)
+* [Setting up Conditions](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#setting-up-conditions)
 
 ---
 
@@ -181,6 +185,15 @@ To set an item in your armor slots you would simply type the name of the slot yo
 
 To set an item in your crafting slots you would simply have to type CRAFTING then the number of the slot as [#]. See the chart below for the exact slot numbers for crafting. You can define a crafting slot as either CRAFTING[#], C[#], or C(#). The # is the input 0, 1, 2, 3, or 4 for the slot number.
 
+You can also set a slot as a placeholder from PlaceholderAPI, usually used in the instance of hooking into another plugin that uses PlaceholderAPI to create its own placeholders.
+
+Placeholder example;
+```
+  placeholder-item:
+    id: EMERALD
+    slot: %player_health%
+```
+
 Example of crafting slot items;
 ```
   diamond-item:
@@ -299,13 +312,13 @@ These are custom itemflags, all itemflags with description are listed below, Ite
 * **inventory-modify** - Prevents this item from being moved, placed in an item frame, or switched to offhand in the player's inventory.
 * **dynamic** - This will allow the item to dynamically update every 100 ticks by default, changing any previous placeholder values to the now up-to-date values. See how to set up dynamic items below.
 * **animate** - This will allow the item to animate between the different name and lore iterations every 100 ticks by default, you can make the name of the item and/or the lore to anything you could want, between a different name entirely or just changing the color codes to create a cool effect. See how to set up animated items below.
-* **item-store** - Prevents the storage of the item in a trapped chest, chest, enderchest, hopper, anvil, crafting table, shulker box, furnace, item frame, minecart with chest, droppers, dispensers, item-stands, llama chests, and donkey chests.
+* **item-store** - Prevents the storage of the item in a trapped chest, chest, enderchest, hopper, anvil, crafting table, shulker box, furnace, item frame, minecart with chest, droppers, dispensers, item-stands, brewing-stands, llama chests, and donkey chests.
 * **cancel-events** - Prevents the player from opening a chest while this item is in hand or any open-able items. Useful for canceling the event of opening a book to set custom book items.
-* **count-lock** - Prevents the player from using all of the items. If the item is set to count: 32 then each time the player places the block item the stack will be refreshed back to 32.
-* **death-drops** - Clears this item if it is dropped on the ground when the player dies.
+* **count-lock** - Prevents the player from using all of the items. If the item is set to count: 32 then each time the player places the block item the stack will be refreshed back to 32. This also works for bows, crossbows, arrows, and other consumable items.
+* **death-drops** - Clears this item if it is dropped on the ground when the player dies. This itemflag will respect the `/gamerule keepInventory` value, so if it's set to true then the death-drops itemflag will be disabled.
 * **self-drops** - Prevents the player from dropping this item, either clicking it out of inventory or using the drop key, usually (q).
 * **disposable** - If a command is run from the item it will remove x1 of the item from the player's inventory.
-* **inventory-close** - If a inventory is open while the player interacts with the item, it will close this inventory.
+* **inventory-close** - If an inventory is open while the player interacts with the item, it will close this inventory.
 * **item-repairable** - This will block the usage of the specified ItemJoin item in an anvil repair recipe. If this itemflag is also used on a consumable recipe item such as a diamond the itemflag will still prevent the repair of an item.
 * **item-craftable** - This will block the usage of the specified ItemJoin item in a crafting recipe via the crafting table or the player's own personal crafting menu. If an item using this itemflag is placed in either of those following locations the item will be automatically moved back to the first available slot of the player's inventory.
 * **item-modifiable** - This will prevent the specified item from being modified via an ANVIL or ENCHANTING.
@@ -343,8 +356,10 @@ These are custom triggers, all triggers with description are listed below.
 * **respawn** - This item will be given on respawn if a player dies.
 * **world-change** - This item will be given when the player changes worlds. When you enter the world this item is allowed in it will be given.
 * **gamemode-switch** - This works well with the limit-modes identifier, however, it will work without it. If the player switches to a gamemode that is not defined in the limit-mode this trigger will remove the item from the player's inventory. If the player is missing an item that is defined by the limit-modes it will be given if they are switching to the correct gamemode.
-* **region-enter** - This will give the item upon entering a region and remove it upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
-* **region-remove** - This will remove the item upon entering a region and add it back upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
+* **region-enter** - This will give the item upon entering a region and will **NOT** remove this when exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
+* **region-access** - This will give the item upon entering a region and **WILL** remove it upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
+* **region-remove** - This will remove the item upon entering a region and will **NOT** add it back upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
+* **region-egress** - This will remove the item upon entering a region and **WILL** add it back upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
 * **disabled** - This will prevent the item from being given on join, respawn, world-change, and region-enter. This is helpful if you only wish to get the item using /itemjoin get <item>.
 
 Here is an example of an item with all triggers;
@@ -466,6 +481,8 @@ These are the different types of commands actions:
 * **inventory-shift-left** - Executes the command when the player is `shift-left` clicking the item in their inventory.
 * **inventory-shift-right** - Executes the command when the player is `shift-right` clicking the item in their inventory.
 * **inventory-swap-cursor** - Executes the command when the player is `swapping` the item on their `cursor` with the item in their inventory.
+* **on-damage** - Executes the command when the player has the custom item in their inventory if the player damages an entity or the entity damages the player the command will be executed.
+* **on-hit** - Executes the command when the player is holding the custom item and hits an entity or another player.
 * **on-receive** - Executes the commands when the player `receives` the item for every x second(s) for every x number of times. 
   * Every x second(s) is defined by setting the wait value as the commands-cooldown. 
   * The every x number of times is defined by adding commands-receive to the item and setting a numerical value.
@@ -489,6 +506,7 @@ You are able to setup `commands-particle` for the item as well. There are two fo
 
 There are also commands-sequence identifiers
 SEQUENTIAL - Executes the commands in order.
+REMAIN - Item will be required to exist in the player inventory for DELAYED commands to be executed. If the item is removed from the player inventory before the commands finish executing the remaining commands will fail to execute.
 RANDOM - Executes ALL of the commands in random order.
 RANDOM_SINGLE - Executes a single command that is randomly chosen.
 RANDOM_LIST - Executes a random list of commands, remember multi-list commands will only be executed if this is defined as your command-sequence.
@@ -761,6 +779,25 @@ items:
     id: FILLED_MAP
     slot: 0
     custom-map-image: 'default.png'
+```
+
+
+## Adding a Map ID
+
+* Custom Map Images on a specific Map ID.
+  * You can specify a map id for a custom map but leaving this undefined will allow ItemJoin to select a map id to use by itself.
+  * Only define this if you know what you are doing or experience conflicts with another plugin.
+
+* Vanilla Map ID's
+  * If you do not define a custom-map-image the `map-id` defined will now select the defined VANILLA map (or canvas rendered by another plugin).
+
+Example;
+```
+items:
+  map-item:
+    id: FILLED_MAP
+    slot: 0
+    map-id: 17
 ```
 
 ## Creating a Custom Skull (Player Heads)
@@ -1171,4 +1208,102 @@ Example Recipe item that is crafted using a 3x3 crafting bench, and GOLD_INGOT, 
     - 'I:IRON_INGOT' # I Stands for Iron Ingot.
     - 'D:DIAMOND' # D Stands for Diamond, you can use any letter here and the ITEMID can be numerical.
     triggers: DISABLED
+```
+
+You can also define the ingredients as a custom item node. So if you have a custom item you wish to have as an ingredient in the current custom items recipe you can define it by using the item node such as `ultra-item`.
+
+Example;
+```
+    ingredients:
+    - 'G:GOLD_INGOT' # G Stands for Gold Ingot.
+    - 'U:ultra-item' # U Stands for the custom ultra-item.
+    - 'B:bungee-item' # B Stands for the custom bungee-item.
+```
+
+## ShulkerBox Nesting
+
+* You can now define EXISTING custom items inside a Shulkerbox.
+* Start by creating items as normal to be set as an ItemJoin item, except set the triggers to DISABLED. The only limits for these items are they need to be slots from 0 to 26, any smaller or larger will not work as shulker boxes are smaller than a player inventory. You can also use slot ARBITRARY any other custom slots will not work since there is no crafting inventory or armor slots.
+* These contents are the CONFIG NAME of the ItemJoin item you want to be set. The config names are what define the items, in the example, the shulker box is called shulker-item which is the config name, (not the item name).
+
+Example using default items from the items.yml;
+```
+  shulker-item:
+    id: BLACK_SHULKER_BOX
+    slot: 0
+    contents:
+    - ultra-item
+    - map-item
+    - animated-panes
+    triggers: join, respawn, world-switch
+    enabled-worlds: ALL
+```
+
+## Setting up NBTProperties
+
+* You can now define `properties` for each of your custom items.
+* You can define a single property or a list of properties separated by a comma.
+* Format is `Identifier:Value` and for clarification, these are called NBTTags.
+* Example; `properties: 'TranslatableDisplayName:&aUltra &cItem, Slot:33'`
+* This will add `TranslatableDisplayName` with the String value `&aUltra &cItem` and add `Slot` with the Integer value 33`.
+* This is mainly useful for implementing features from other plugins.
+
+Example;
+```
+  nbt-item:
+    id: COMPASS
+    slot: 33
+    properties: 'TranslatableDisplayName:&aUltra &cItem, Slot:33, Plugin:Waystones'
+    triggers: join, respawn, world-switch
+    enabled-worlds: ALL
+```
+
+## Setting up Conditions
+
+* Disposable Conditions
+  * The item will only be removed from the player if the condition is MET, commands will execute regardless.
+  * You can specify a fail message if the condition was not met, this is optional.
+  * You can specify a single condition or a list of conditions, however in the list only ONE of the conditions needs to be MET.
+  * Current conditional operands are `EQUAL`, `NOTEQUAL`, `OVER`, and `UNDER`--Over and Under is specifically INTEGER ONLY conditions.
+  * Remember to add the `disposable` itemflag for this to function.
+  * Example;
+```
+disposable-conditions:
+- '%mypet_has_pet_treat%:equal:true'
+- '%other_placeholder%:notequal:VALUE'
+- '%other_placeholder%:over:300'
+- '%other_placeholder%:under:700'
+disposable-fail-message: '&cYou get to keep your item, lucky!'
+```
+
+* Command Conditions
+  * The item command will only be executed if the condition is MET.
+  * You can specify a fail message if the condition was not met, this is optional.
+  * You can specify a single condition or a list of conditions, however in the list only ONE of the conditions needs to be MET.
+  * Current conditional operands are `EQUAL`, `NOTEQUAL`, `OVER`, and `UNDER`--Over and Under is specifically INTEGER ONLY conditions.
+  * Command conditions are defined as their `action-condition` as an example, the action being `inventory-left` would be `inventory-left-condition`.
+  * Example;
+```
+inventory-left-conditions:
+- '%mypet_ishungry%:equal:true'
+- '%other_placeholder%:notequal:VALUE'
+- '%other_placeholder%:over:600'
+- '%other_placeholder%:under:500'
+inventory-left-fail-message: '&cYou cannot execute that command until you feed your pet more.'
+```
+
+* Trigger Conditions
+  * The item will only be given to the player upon performing the trigger and the condition is MET.
+  * The `/itemjoin get` command(s) respect this condition and will not be given if they are not met.
+  * You can specify a fail message if the condition was not met, this is optional.
+  * You can specify a single condition or a list of conditions, however in the list only ONE of the conditions needs to be MET.
+  * Current conditional operands are `EQUAL`, `NOTEQUAL`, `OVER`, and `UNDER`--Over and Under is specifically INTEGER ONLY conditions.
+  * Example;
+```
+trigger-conditions:
+- '%mypet_has_pet%:equal:true'
+- '%other_placeholder%:notequal:VALUE'
+- '%other_placeholder%:over:100'
+- '%other_placeholder%:under:200'
+trigger-fail-message: '&cYou need to summon your pet.'
 ```
