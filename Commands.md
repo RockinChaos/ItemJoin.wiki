@@ -49,11 +49,14 @@ Displays a page of every permission node showing which permissions are enabled/d
 * - [x] `itemjoin.permissions`
 
 **Argument(s)**:
-* `<page>` - The page you want to view, currently there are two pages.
+* `<page>` - The page you want to view, these are dynamically generated based on how many permission nodes you have.
 
 **Example(s)**:  
 ```
+/itemjoin permissions
 /itemjoin permissions 2
+/itemjoin permissions 3
+/itemjoin permissions 4
 ```
 ---
 #### `/itemjoin menu`
@@ -131,21 +134,25 @@ Checks for any available updates for the plugin.
 /itemjoin updates
 ```
 ---
-#### `/itemjoin autoupdate`
+#### `/itemjoin upgrade`
 **Description**:  
 Forces the plugin to update to the latest version if a new version is found, a server restart will be required for changes to take effect.
 
 **Permission(s)**:
-* - [ ] `itemjoin.autoupdate`
+* - [ ] `itemjoin.upgrade`
 
 **Example(s)**:  
 ```
-/itemjoin autoupdate
+/itemjoin upgrade
 ```
 ---
 #### `/itemjoin get`
 **Description**:  
 Gives the specified custom item and the amount you specified to the player's inventory.
+
+**Alias(s)**:
+* - get
+* - give
 
 **Permission(s)**:
 * - [ ] `itemjoin.get`
@@ -168,6 +175,10 @@ Gives the specified custom item and the amount you specified to the player's inv
 **Description**:  
 Gives the specified custom item and the amount to all online players.
 
+**Alias(s)**:
+* - getOnline
+* - giveOnline
+
 **Permission(s)**:
 * - [ ] `itemjoin.get.others`
 
@@ -184,6 +195,10 @@ Gives the specified custom item and the amount to all online players.
 #### `/itemjoin getAll`
 **Description**:  
 Gives all custom items to the specified player.
+
+**Alias(s)**:
+* - getAll
+* - giveAll
 
 **Permission(s)**:
 * - [ ] `itemjoin.get`
