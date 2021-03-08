@@ -52,6 +52,24 @@ Bypasses any item movement restrictions.
 Any player with this permission will bypass the inventory-modify itemflags and item movement restrictions for all items, allowing them to be able to move any item in their inventory.
 
 ---
+#### `itemjoin.lang.<categories.node>`
+**Description**:  
+Setting this permission to FALSE in any permission plugin will prevent the lang message from being sent to the specified group or players.
+You must define both the categories and the node when specifying the lang message.
+
+**Information**:  
+- [ ] `Given by default`
+
+If you do not know how to set a permission as FALSE in your permission plugin please contact the developer.
+
+**Example(s)**:  
+```
+itemjoin.lang.commands.default.unknownCommand
+itemjoin.lang.general.failedOverwrite
+itemjoin.lang.commands.menu.openMenu
+```
+
+---
 #### `itemjoin.all`
 **Description**:  
 Grants access to all aspects of the plugin, including every permission node.
@@ -59,7 +77,7 @@ Grants access to all aspects of the plugin, including every permission node.
 **Information**:  
 - [ ] `Given by default`
 
-Alternative permission node is `itemjoin.*` as they have the same effect, although is not recommended.
+The alternative permission node is `itemjoin.*` as they have the same effect, although is not recommended.
 
 ---
 #### `itemjoin.menu`
