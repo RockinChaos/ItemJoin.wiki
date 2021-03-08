@@ -61,8 +61,8 @@ You can see the ItemJoin stats page here; https://bstats.org/plugin/bukkit/ItemJ
 > The port of your MySQL database. Port 3306 is the standard port and is normally used. If you can't connect with this port, and you can't find any clues about the port the database is using, you should contact your service provider, to ask for the port.
 
 
-#### table: 'database_name'
-> The name of the table (directory), that will be created. You can call database_name whatever you want, as long as it is a unique table name.
+#### database: 'database_name'
+> The name of the database (directory), that will be created. You can call database_name whatever you want, as long as it is a unique table name.
 
 
 #### user: 'root'
