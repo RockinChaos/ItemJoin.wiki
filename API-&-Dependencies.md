@@ -182,6 +182,14 @@ Items will be given after the player types the login command and fully registers
 ## How does [SkinRestorer](https://www.spigotmc.org/resources/skinsrestorer.2124/) work?
 There is nothing here that the user needs to configure, this should automatically fix and player heads given by ItemJoin.
 
+## How does [Citizens](https://www.spigotmc.org/resources/citizens.13811/) work?
+There is nothing here that the user needs to configure.
+This will simply prevent NPC players from receiving custom items.
+
+
+## How does [ChestSort](https://www.spigotmc.org/resources/1-8-1-16-chestsort-api.59773/) work?
+There is nothing here that the user needs to configure.
+This prevents custom items with the `inventory-modify` itemflag or the global `Prevent.itemMovement:true` from having the items sorted in the player's inventory.
 
 ## How does [Hyperverse](https://www.spigotmc.org/resources/hyperverse-w-i-p.77550/) work?
 There is nothing here that the user needs to configure.
