@@ -203,7 +203,7 @@ This was implemented because some server owners were using the * permission node
 There is also the option to execute these commands only once per player, via; first-join.
 
 #### trigger: JOIN
-> Currently, there is only two trigger(s), that being JOIN, and `FIRST-JOIN`.
+> Currently, there is only two trigger(s), that being `JOIN`, and `FIRST-JOIN`.
 
 > This will execute the command(s) upon the player performing the trigger.
 
