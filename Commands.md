@@ -314,4 +314,6 @@ Purges ALL data or the specified data from the database file for ALL players or 
 /itemjoin purge ip-limits RockinChaos
 /itemjoin purge map-ids
 /itemjoin purge map-ids image0.gif
+/itemjoin purge first-commands
+/itemjoin purge first-commands RockinChaos
 ```
