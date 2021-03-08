@@ -202,6 +202,11 @@ This was implemented because some server owners were using the * permission node
 > This is where you list the commands you wish to execute, keep in mind these are executed as Console so if you wish for them to relate to a specific player you will have to use %player% and other placeholders.
 There is also the option to execute these commands only once per player, via; first-join.
 
+#### commands-sequence: SEQUENTIAL
+> Currently, there are only two sequences(s), that being `SEQUENTIAL`, and `RANDOM_SINGLE`.
+
+> This will execute the command(s) sequentially or execute a single command line randomly.
+
 #### trigger: JOIN
 > Currently, there is only two trigger(s), that being `JOIN`, and `FIRST-JOIN`.
 
