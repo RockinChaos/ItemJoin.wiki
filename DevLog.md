@@ -21,7 +21,8 @@ ItemJoin-v5.2.2-SNAPSHOT
 * ...
 
 **Fixed:**
-* ...
+* Bugfix for the `RETURN` config option.
+* WorldGuard bug fixes.
 
 **Changed:**
 * ...
