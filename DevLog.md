@@ -18,16 +18,33 @@ ItemJoin-v5.2.2-SNAPSHOT
 ## Changelog
 
 **Added:**
-* ...
+* `Database.prefix` to the config.yml.
+  * You can now change the default `ij_` prefix for tables in your SQLite/MySQL database.
+  * Do note, changing this does not transfer existing data.
 
 **Fixed:**
 * Bugfix for the `RETURN` config option.
+* Bugfix for `inventory-close` itemflag on Crafting slots.
+* Performance increases, item commands, and item animations are now run aSync.
 * WorldGuard bug fixes.
+  * If the user logs out and is teleported outside/inside a region while offline the items will still be given/removed.
+* `/ij upgrade` command now has its permission `itemjoin.upgrade` properly defined.
+* UI Bugfix, not being able to create or save custom items on Legacy Minecraft.
 
 **Changed:**
-* ...
+* Slot requirement has been removed.
+  * If a slot is not defined for an item it will default to `Arbitrary`.
+  * If the `Arbitrary` slot is defined in the `/ij menu` then it will not be saved to the items.yml since it automatically defaults.
+  * This officially makes it so the only requirement to create a custom item is to define an `id` (material) and it will be given.
+* Enabled-Worlds now defaults to ALL or GLOBAL if not defined.
+  * If the enabled-worlds is set to ALL or GLOBAL in the `/ij menu` then it will not be saved to the items.yml since it automatically defaults.
+* First-Join/First-World/First-Life/IP-Limits logic.
+  * If these triggers were removed from an item after they were given to a player they would still function instead of having their database data ignored.
+  * If a player gets an item under these conditions and then the condition is removed from the item, it will now correctly be given again.
 
 
 
 **Removed:**
-* ...
+* Hikari
+  * Absolutely the worst API for handling SQLite and MySQL.
+  * I wrote my own method and implemented it so there are now some major database performance increases and bug fixes.
