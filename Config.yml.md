@@ -207,8 +207,8 @@ There is also the option to execute these commands only once per player, via; fi
 
 > This will execute the command(s) sequentially or execute a single command line randomly.
 
-#### trigger: JOIN
-> Currently, there is only two trigger(s), that being `JOIN`, and `FIRST-JOIN`.
+#### triggers: JOIN
+> Currently, there are four different triggers, those being `JOIN`, `FIRST-JOIN`, `WORLD-SWITCH` and `RESPAWN`.
 
 > This will execute the command(s) upon the player performing the trigger.
 
