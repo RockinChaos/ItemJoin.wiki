@@ -287,9 +287,10 @@ Enables the use of custom items for all players or specified player globally or 
 /itemjoin enable RockinChaos world_the_end
 ```
 ---
-#### `/itemjoin disabled`
+#### `/itemjoin disable`
 **Description**:  
 Disables the use of custom items for all players or specified player globally or specified player and world.
+Unsure if you disabled items for players/a player? Simply enable debugging in the config.yml and attempt to get the item via a trigger and if custom items are disabled for the player a debug message will be sent in the console window.
 
 **Permission(s)**:
 * - [ ] `itemjoin.disable`
