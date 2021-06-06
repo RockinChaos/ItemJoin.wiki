@@ -80,6 +80,7 @@ Settings:
   * If you use specifically `textures.minecraft.net` you can specify the ending texture bytes instead of the full URL resembling `url-955d611a878e821231749b2965708cad942650672db09e26847a88e2fac2946`
   * The URL can be either HTTP or HTTPS.
   * Example skull items;
+
 ```
   skull1:
     id: PLAYER_HEAD
@@ -88,6 +89,7 @@ Settings:
     id: PLAYER_HEAD
     skull-texture: 'url-http://textures.minecraft.net/texture/955d611a878e821231749b2965708cad942650672db09e26847a88e2fac2946'
 ```
+
 * Support for `%player_uuid%` placeholder for `skull-texture`
   * Specifying `skull-texture: '%player_uuid%'` will attempt to fetch the player's skin directly from Mojang.
   * Useful if you are unable to have the spigot API fetch the skull-owner directly.
