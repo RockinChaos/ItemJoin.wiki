@@ -48,13 +48,61 @@ ItemJoin-v5.2.2-SNAPSHOT
 ```
 * `death-keep` itemflag.
   * Retains the custom item on-death so it will exist in the player's inventory upon respawn.
+* `on-consume` item command.
+  * Executed when the player is able to "eat" / "consume" / or "use" the item.
+* `on-fire` item command.
+  * Executed when the player fires an arrow from the bow item.
+  * In 1.16+ you can add this to an arrow that if fired from a bow item will execute a command as well.
+* `potion-effects` for creating custom food items.
+  * Similar to creating custom apples or tipped arrows, you can create custom foods using `potion-effects` including skull items with food skins.
+* `HeldItem-Animations`to the config.yml.
+  * Setting this to false will DISABLE the animate and dynamic itemflag while the item is being held in the player's hand.
+  * Useful for preventing rapid updating of the player's hand animation.
+  * (IF UPDATING) This will need to be added to the settings section of your config.yml in order to use this option.
+```
+Settings:
+  HeldItem-Animations: true
+```
+* `Default-Triggers` to the config.yml.
+  * If NO TRIGGERS are defined for an item, this will be the default trigger(s) selected to be used by the item.
+  * By default, this is set to JOIN so if no triggers are defined you will get the item on join.
+  * You can add any of the available triggers, these can be listed such as `JOIN, RESPAWN, WORLD-SWITCH`.
+  * (IF UPDATING) This will need to be added to the settings section of your config.yml in order to use this option.
+```
+Settings:
+  Default-Triggers: DISABLED
+``
+* `/itemjoin query <item>` command.
+  * This will display any available information about the custom ItemJoin item, including slot, permission, material, etc.
+* `url-` specification for `skull-texture`
+  * You can now specify a DIRECT URL to the skull-texture map.
+  * Typically this would be something resembling `url-http://textures.minecraft.net/texture/955d611a878e821231749b2965708cad942650672db09e26847a88e2fac2946`
+  * If you use specifically `textures.minecraft.net` you can specify the ending texture bytes instead of the full URL resembling `url-955d611a878e821231749b2965708cad942650672db09e26847a88e2fac2946`
+  * The URL can be either HTTP or HTTPS.
+  * Example skull items;
+```
+  skull1:
+    id: PLAYER_HEAD
+    skull-texture: 'url-13e8bbc8d174aecd6b46888fa63f9bade14b042e5e17063139d67f8e0163a38'
+  skull2:
+    id: PLAYER_HEAD
+    skull-texture: 'url-http://textures.minecraft.net/texture/955d611a878e821231749b2965708cad942650672db09e26847a88e2fac2946'
+```
+* Support for `%player_uuid%` placeholder for `skull-texture`
+  * Specifying `skull-texture: '%player_uuid%'` will attempt to fetch the player's skin directly from Mojang.
+  * Useful if you are unable to have the spigot API fetch the skull-owner directly.
 * Dynamic pages for `/itemjoin list`
   * If you have a lot of items (exceeding 15 items) there will now be multiple `/itemjoin list` pages so they do not get cut-off.
+* Support for [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/).
+  * If ProtocolLib is found on the server, TinyProtocol will be automatically disabled and ProtocolLib will be utilized.
+  * It is highly suggested to use ProtocolLib if you are using crafting slots, especially if you are encountering issues with crafting slots.
 
 **Fixed:**
 * Bugfix for the `RETURN` config option.
 * Bugfix for `inventory-close` itemflag on Crafting slots.
 * Bugfix for crafting items being given with an open inventory resulting in duplication.
+* Bugfix for capitalized command permissions.
+* Bugfix for glitching crafting items with autosave.
 * Performance increases, item commands, and item animations are now run aSync.
 * WorldGuard bug fixes.
   * If the user logs out and is teleported outside/inside a region while offline the items will still be given/removed.
@@ -62,6 +110,13 @@ ItemJoin-v5.2.2-SNAPSHOT
 * Crafting alias'
   * `C[1]`, `C(1)`, and `CRAFTING(1)` now function as alternative alias' to `CRAFTING[1]`
 * UI Bugfix, not being able to create or save custom items on Legacy Minecraft.
+* Bugfix for DataTags with Legacy tagging.
+* Bugfix for Prevent actions recognizing world as being the same as world_nether.
+* Bugfix for Global InventoryModify not blocking Offhand swapping.
+* Bugfix for duplicate item command execution if a random sequence is specified.
+* Bugfix for command interactions in ADVENTURE mode with other menu plugins.
+* A custom items count is now recognized if the count boolean is locked.
+* All cooldowns including item commands are now properly GLOBAL rather than per-world.
 
 **Changed:**
 * Slot requirement has been removed.
@@ -77,7 +132,17 @@ ItemJoin-v5.2.2-SNAPSHOT
   * Example, If an item material is set to be a BOAT and you add a `use-cooldown` then the boat can only be placed into the water when the cooldown is complete.
 * `on-hit` item commands now support Projectiles.
   * Examples; `ENDER_PEARL`, `EGG`, `FISHING_ROD`
-
+* Updated Metrics to latest version.
+  * Reduces file size and TPS usage.
+* Major Async SQL tweaks.
+  * SQL statements are now run in single ASYNC batches in a single thread in order.
+  * Prevents overlapping or database glitches and increases performance.
+* Tweaked First-Join, First-World, and First-Life to have better compatibility with interchangeable triggers.
+  * Example; adding `first-join` and specifying `region-enter` will not give the item on first-join, rather it will give the item when the player enters the `enabled-regions` for the first time.
+* Item Commands are now properly synchronized so they are executed in order SEQUENTIALLY.
+* Updated isPlayer() checklist.
+  * Most fake player or NPC plugins will now be properly recognized so they will not be given custom items or impact performance.
+* Refactored `potion-effect` to be called `potion-effects`.
 
 
 **Removed:**
