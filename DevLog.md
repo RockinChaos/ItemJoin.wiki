@@ -74,6 +74,17 @@ Settings:
 ```
 * `/itemjoin query <item>` command.
   * This will display any available information about the custom ItemJoin item, including slot, permission, material, etc.
+  * Adding the following to your commands section in your lang.yml will be required for this command to work properly.
+  * Translated versions are already available if you are using a translated lang.yml. Simply delete your lang.yml and let it regenerate.
+```
+commands:
+  query:
+    node: '&aNode: &e&l%item%'
+    material: '&aMaterial: &e&l%item_type%'
+    slot: '&aSlot: &e&l%item_slot%'
+    permission: '&aPermission: %item_permission%'
+    badSyntax: '%prefix% &cIncorrect usage! Syntax: /itemjoin query <itemname>!'
+```
 * `url-` specification for `skull-texture`
   * You can now specify a DIRECT URL to the skull-texture map.
   * Typically this would be something resembling `url-http://textures.minecraft.net/texture/955d611a878e821231749b2965708cad942650672db09e26847a88e2fac2946`
