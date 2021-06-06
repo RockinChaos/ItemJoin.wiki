@@ -70,7 +70,7 @@ Settings:
   * (IF UPDATING) This will need to be added to the settings section of your config.yml in order to use this option.
 ```
 Settings:
-  Default-Triggers: DISABLED
+  Default-Triggers: JOIN
 ```
 * `/itemjoin query <item>` command.
   * This will display any available information about the custom ItemJoin item, including slot, permission, material, etc.
