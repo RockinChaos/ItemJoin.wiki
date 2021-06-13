@@ -18,6 +18,10 @@ ItemJoin-v5.2.2-SNAPSHOT
 ## Changelog
 
 **Added:**
+* Support for Minecraft 1.17.
+  * Current support is now Minecraft 1.7 through Minecraft 1.17.
+* Support for Java 16.
+  * Current support is now Java 8 through Java 16.
 * `Database.prefix` to the config.yml.
   * You can now change the default `ij_` prefix for tables in your SQLite/MySQL database.
   * Do note, changing this does not transfer existing data.
@@ -48,6 +52,9 @@ ItemJoin-v5.2.2-SNAPSHOT
 ```
 * `death-keep` itemflag.
   * Retains the custom item on-death so it will exist in the player's inventory upon respawn.
+* `cancel-equip` itemflag.
+  * Prevents the Player from moving/placing the custom item into armor slots.
+  * This allows the item to move freely excluding armor slots.
 * `on-consume` item command.
   * Executed when the player is able to "eat" / "consume" / or "use" the item.
 * `on-fire` item command.
@@ -154,6 +161,8 @@ commands:
 * Updated isPlayer() checklist.
   * Most fake player or NPC plugins will now be properly recognized so they will not be given custom items or impact performance.
 * Refactored `potion-effect` to be called `potion-effects`.
+* `inventory-modify` itemflag now prevents right-clicking to auto-equip armor.
+* Updated Optional Dependencies.
 
 
 **Removed:**
