@@ -16,6 +16,8 @@
   <summary> Click to View<p align="center"><b>English Video(s)</b></p></summary>
 <p align="center">
 
+[![](http://img.youtube.com/vi/gy7T0P9dVDA/0.jpg)](http://www.youtube.com/watch?v=gy7T0P9dVDA "")
+
 [![](http://img.youtube.com/vi/qNsUj5qJMJc/0.jpg)](http://www.youtube.com/watch?v=qNsUj5qJMJc "")
 
 [![](http://img.youtube.com/vi/jEF6H_H5g_w/0.jpg)](http://www.youtube.com/watch?v=jEF6H_H5g_w "")
