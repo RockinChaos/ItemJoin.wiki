@@ -25,6 +25,7 @@ ItemJoin-v5.2.3-SNAPSHOT
 * JSON Text for message item command executor.
   * This acts exactly the same as JSON Books except now it works for the message item command executor.
 * Updated SkinsRestorer API to support the latest version.
+* Updated ChestSort API to support the latest version.
 * Updated the `/itemjoin help` messages to JSON hoverable and clickable text.
 
 **Fixed:**
