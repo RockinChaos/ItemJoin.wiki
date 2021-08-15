@@ -18,13 +18,37 @@ ItemJoin-v5.2.3-SNAPSHOT
 ## Changelog
 
 **Added:**
-* ...
+* Support for Minecraft 1.17.1.
+* Support for 1.17+ remapped and non-remapped dev jars.
+* `disabled-worlds` to custom items.
+  * You can now specify specific worlds to disable instead of specifying worlds to enable.
+* JSON Text for message item command executor.
+  * This acts exactly the same as JSON Books except now it works for the message item command executor.
+* Updated SkinsRestorer API to support the latest version.
+* Updated the `/itemjoin help` messages to JSON hoverable and clickable text.
 
 **Fixed:**
-* ...
+* SQL Bugfixes.
+* Protocol bugfix.
+* Packet bugfix.
+* Async bugfix.
+* In-Game Menu bugfix.
+* un-equip/on-equip bugfixes.
+* query command permissions bugfix.
+* RANDOM_LIST/RANDOM_SINGLE bugfix.
+* TPS Leak bugfix.
+* ExploitFixer solution.
+  * If you use ExploitFixer and you have `itemsfix` enabled in their config.yml, ItemJoin will now scream at you until you disable it ...
+
 
 **Changed:**
-* ...
+* Using Legacy Materials now throws a soft exception and info messages.
+  * If you use a numerical item id and/or data values instead of the proper string name in Minecraft 1.13+ it causes a major lag spike when these materials are attempted to be cached causing a drop in TPS.
+  * These values should not be used in Minecraft 1.13+ so please use proper formatting.
+  * Minecraft versions below 1.13 will remain unaffected and will benefit from numerical ids.
+* Altered Bungeecord support.
+  * ItemJoin-Bungee has been renamed to CloudSync and contains many fixes so ItemJoin has been updated to reflect this.
+  * The old ItemJoin-Bungee version will not function with this version of ItemJoin.
 
 
 **Removed:**
