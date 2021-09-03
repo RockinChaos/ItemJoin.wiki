@@ -1,9 +1,9 @@
 ![](https://i.imgur.com/7rOdaq5.png)
+<!-- [HOST_LATEST]https://www.spigotmc.org/resources/itemjoin.12661/download?version=403809[/HOST_LATEST] -->
 ---
 
 <p align="center">
 ItemJoin-v5.2.2-RELEASE
-<!-- [HOST_LATEST]https://www.spigotmc.org/resources/itemjoin.12661/download?version=403809[/HOST_LATEST] -->
 </p>
 
 ## Changelog
