@@ -160,4 +160,4 @@ commands:
   * Absolutely the worst API for handling SQLite and MySQL.
   * I wrote my own method and implemented it so there are now some major database performance increases and bug fixes.
 
-[HOST_LATEST]https://www.spigotmc.org/resources/itemjoin.12661/download?version=403809[/HOST_LATEST]
+`[HOST_LATEST]https://www.spigotmc.org/resources/itemjoin.12661/download?version=403809[/HOST_LATEST]`
