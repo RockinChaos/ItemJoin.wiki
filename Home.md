@@ -39,7 +39,7 @@
 * [API / Hooks](https://github.com/RockinChaos/ItemJoin/wiki/API-&-Dependencies) - How to take advantage of hooking into other plugins and what each one can do to make your experience with ItemJoin even better.
 
 ## Info
-* [Resolution Center](https://github.com/RockinChaos/ItemJoin/wiki/Resolution-Center) - If you need help, see this list of common problems users run into while using ItemJoin and see the provided resolutions.
+* [Troubleshooting](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting) - If you need help, see this list of common problems users run into while using ItemJoin and see the provided resolutions.
 * [Recent Changes](https://github.com/RockinChaos/ItemJoin/wiki/Recent-Changes) - If you want to know what's happening next or are interested in new changes with ItemJoin.
 * [DevLog](https://github.com/RockinChaos/ItemJoin/wiki/DevLog) - If you want to know what's happening in the most recent snapshots that have been released and what's to come for this next official update with ItemJoin.
 * [Dye Color Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) - List of dye colors you can use.
