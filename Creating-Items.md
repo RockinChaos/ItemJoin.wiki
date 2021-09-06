@@ -856,7 +856,7 @@ items:
 ## Creating a Custom Arrow
 
 Custom Arrows are meant for making Tipped Arrows, these are the new 1.9 arrows with potion effects.
-All you have to do is set the id to TIPPED_ARROW, and add the potion-effect identifier, which is the effect given off by the arrow, the power; strength of the arrows potion effect, the default is 1 and there is no limit that I have found, Lastly would be the time; this is the time in seconds that the effect of the arrow will have on the target it is on in seconds, the default is set to 20 seconds. So formatting would look like this; Effect:LevelOfEffect:DurationInSeconds you can see below I did Wither 1 with 20 seconds of duration.
+All you have to do is set the id to TIPPED_ARROW, and add the potion-effects identifier, which is the effect given off by the arrow, the power; strength of the arrows potion effect, the default is 1 and there is no limit that I have found, Lastly would be the time; this is the time in seconds that the effect of the arrow will have on the target it is on in seconds, the default is set to 20 seconds. So formatting would look like this; Effect:LevelOfEffect:DurationInSeconds you can see below I did Wither 1 with 20 seconds of duration.
 
 Here is an example of a custom arrow item;
 ```
@@ -865,7 +865,7 @@ items:
     id: TIPPED_ARROW
     slot: 0
     count: 16
-    potion-effect: WITHER:1:20
+    potion-effects: WITHER:1:20
 ```
 
 ## Creating a Custom Firework Charge
@@ -884,7 +884,7 @@ items:
 
 ## Creating a Custom Golden Apple (Effects)
 
-Custom golden apples are apples that have custom potion effects. These work with both golden apples and notch apples. Just add the potion-effect identifier like the custom potions. Formatting goes as such Effect:LevelOfEffect:DurationInSeconds as you can see below I did Jump level 2 with 120 seconds of time applied to you upon drinking it.
+Custom golden apples are apples that have custom potion effects. These work with both golden apples and notch apples. Just add the potion-effects identifier like the custom potions. Formatting goes as such Effect:LevelOfEffect:DurationInSeconds as you can see below I did Jump level 2 with 120 seconds of time applied to you upon drinking it.
 
 Here is an example of a custom golden apple item;
 ```
@@ -892,7 +892,7 @@ items:
   golden-apple-item:
     id: GOLDEN_APPLE
     slot: 0
-    potion-effect: JUMP:2:120, NIGHT_VISION:2:400, GLOWING:1:410, REGENERATION:1:160
+    potion-effects: JUMP:2:120, NIGHT_VISION:2:400, GLOWING:1:410, REGENERATION:1:160
 ```
 
 ## Creating a Custom Banner (Patterns)
