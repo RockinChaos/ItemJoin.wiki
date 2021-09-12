@@ -37,6 +37,7 @@ ItemJoin-v5.2.3-SNAPSHOT
 * un-equip/on-equip bugfixes.
 * query command permissions bugfix.
 * RANDOM_LIST/RANDOM_SINGLE bugfix.
+* GeyserMC bugfix.
 * TPS Leak bugfix.
 * ExploitFixer solution.
   * If you use ExploitFixer and you have `itemsfix` enabled in their config.yml, ItemJoin will now scream at you until you disable it ...
