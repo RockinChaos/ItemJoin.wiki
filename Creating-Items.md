@@ -27,6 +27,7 @@ If you are having troubles setting up the items, such as spacing or not knowing 
 * [Creating a Custom Skull (Player Heads)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-skull-player-heads)
 * [Creating a Custom Skull (Skull Textures)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-skull-skull-textures)
 * [Creating a Custom Arrow](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-arrow)
+* [Creating a Custom Potion](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-potion)
 * [Creating a Custom Firework Charge](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-firework-charge)
 * [Creating a Custom Golden Apple (Effects)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-golden-apple-effects)
 * [Creating a Custom Banner (Patterns)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-banner-patterns)
@@ -868,6 +869,27 @@ items:
     potion-effects: WITHER:1:20
 ```
 
+**NOTE:** Any potion effect duration longer than 1800 seconds (30 minutes) will result in an infinite duration!
+
+## Creating a Custom Potion
+
+Custom Potions can be LINGERING, SPLASH, and simply a regular potion bottle.
+The setup is very similar to custom tipped arrows, simply specify the id of the potion, this can be the default (blank) potion or you can specify a specific potion type such as a blindness splash potion (so it looks like an actual blindness potion) and modify its effect(s) by specifying the potion effects, which will overwrite any default potion effects.
+
+So formatting would look like this; Effect:LevelOfEffect:DurationInSeconds you can see below I did BLINDNESS 1 with 20 seconds of duration.
+
+Here is an example of a custom arrow item;
+```
+items:
+  splash-blindness:
+    id: POTION:16392
+    slot: 0
+    count: 16
+    potion-effects: BLINDNESS:1:20
+```
+
+**NOTE:** Any potion effect duration longer than 1800 seconds (30 minutes) will result in an infinite duration!
+
 ## Creating a Custom Firework Charge
 
 This is a very simple feature but you can easily change the color of a firework charge using ItemJoin!
@@ -894,6 +916,8 @@ items:
     slot: 0
     potion-effects: JUMP:2:120, NIGHT_VISION:2:400, GLOWING:1:410, REGENERATION:1:160
 ```
+
+**NOTE:** Any potion effect duration longer than 1800 seconds (30 minutes) will result in an infinite duration!
 
 ## Creating a Custom Banner (Patterns)
 
