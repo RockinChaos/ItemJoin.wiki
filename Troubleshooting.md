@@ -87,7 +87,7 @@ You would want to use /cc open [file] and [file] is the name of the file in the 
 So as shown below I would replace [file] with my options menu;
 
 ```
-      commands:
+      interact:
         - 'player: cc open options'
 ```
 
@@ -95,7 +95,7 @@ So as shown below I would replace [file] with my options menu;
 or
 
 ```
-      commands:
+      interact:
         - 'cc open options'
 ```
 
@@ -114,7 +114,7 @@ MyCommand has implemented a way for other plugins to use their commands via raw 
 
 Use this;
 ```
-      commands:
+      interact:
         - 'console: mycmd-runas player %player% /putcommandhere'
 ```
 replace putcommandhere with the name of the command in the MyCommand file, not the header but the actual command such as;
@@ -131,7 +131,7 @@ I created this in the MyCommands.yml. I need the /gm part.
 
 So I would put it in my ItemJoin items.yml like this;
 ```
-      commands:
+      interact:
         - 'console: mycmd-runas player %player% /gm %player% 1'
 ```
 This will set the user who ran the item command to creative.
