@@ -117,6 +117,12 @@ items:
    enabled-regions: region1, region2
 ```
 
+You can also set it so you only get items upon entering the region for the first time, or the first time per world, and the first time per life.
+Example;
+`triggers: region-enter, first-join` -- The item will be given only for the first time the player enters the region.
+`triggers: region-enter, first-world` -- The item will be given each time the player enters the region per-world, (once per world).
+`triggers: region-enter, first-life` -- The item will be given each time the player enters the region after they die, (once per life).
+
 ### How can I remove items when entering a certain region?
 Using the settings for getting the items when entering a region all you have to do to remove an item when entering a region is to add the region-remove trigger. It is pretty simple, you can also remove certain items in specific regions as well as give certain items in specific regions at the same time.
 
