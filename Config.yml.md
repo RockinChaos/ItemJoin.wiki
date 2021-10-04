@@ -58,7 +58,7 @@ You can see the ItemJoin stats page here; https://bstats.org/plugin/bukkit/ItemJ
 
 
 #### prefix: 'ij_'
-> The name of the prefix to set for each table that will be created. This can be anything you want, as long as it is unique.
+> The name of the prefix to set for each table that will be created. This can be anything you want, as long as it is unique. Do note, changing this does not transfer existing data.
 
 
 #### host: 'localhost'
