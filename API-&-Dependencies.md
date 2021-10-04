@@ -221,6 +221,11 @@ There is nothing here that the user needs to configure.
 It is not recommended to use this since ItemJoin is disabled in any world that is not defined under world-list but, ItemJoin does support PerWorldPlugins if you happen to have it running on your server for some reason and ItemJoin will be disabled in worlds that are not allowed by PerWorldPlugins and will not have any conflictions or errors.
 
 
+## How does [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) work?
+There is nothing here that the user needs to configure, this should automatically fix any bugs when handling crafting items.
+I highly suggest using ProtocolLib as it may resolve any issues you experience with the crafting slot items!
+
+
 ## How does [xInventories](https://www.spigotmc.org/resources/xinventories.657/) work?
 There is nothing here that the user needs to configure.
 Easily set world inventories using ItemJoin. You can make it so you get the items on join and world change without clearing the player's inventory! Very helpful with ItemJoin inventory management.
