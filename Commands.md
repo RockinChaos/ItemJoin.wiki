@@ -86,6 +86,18 @@ Reloads all plugin configuration files and caches any new data.
 /itemjoin reload
 ```
 ---
+#### `/itemjoin query`
+**Description**:  
+Displays information about the custom item you are searching for that is defined in the config.
+
+**Permission(s)**:
+* - [x] `itemjoin.query`
+
+**Example(s)**:  
+```
+/itemjoin query Ultra-Item
+```
+---
 #### `/itemjoin info`
 **Description**:  
 Displays any needed information for the item you are holding, such as material type and in legacy versions the data-value.
