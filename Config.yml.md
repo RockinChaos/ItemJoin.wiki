@@ -53,16 +53,20 @@ You can see the ItemJoin stats page here; https://bstats.org/plugin/bukkit/ItemJ
 > When setting this to true, a MySQL database will be used (and required) for ItemJoin. When set to false, a local .db file which is located in the ItemJoin folder will be used.
 
 
+#### database: 'database_name'
+> The name of the database (directory), that will be created. You can call database_name whatever you want, as long as it is a unique table name.
+
+
+#### prefix: 'ij_'
+> The name of the prefix to set for each table that will be created. This can be anything you want, as long as it is unique.
+
+
 #### host: 'localhost'
 > The hostname of your MySQL database. Use the credentials provided by your MySQL provider.
 
 
 #### port: 3306
 > The port of your MySQL database. Port 3306 is the standard port and is normally used. If you can't connect with this port, and you can't find any clues about the port the database is using, you should contact your service provider, to ask for the port.
-
-
-#### database: 'database_name'
-> The name of the database (directory), that will be created. You can call database_name whatever you want, as long as it is a unique table name.
 
 
 #### user: 'root'
