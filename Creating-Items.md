@@ -30,8 +30,10 @@ If you are having troubles setting up the items, such as spacing or not knowing 
 * [Creating a Custom Potion](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-potion)
 * [Creating a Custom Firework Charge](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-firework-charge)
 * [Creating a Custom Golden Apple (Effects)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-golden-apple-effects)
+* [Creating a Custom Golden Food (Effects)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-golden-food-effects)
 * [Creating a Custom Banner (Patterns)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-banner-patterns)
 * [Creating Custom Dyed Armor](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-custom-dyed-armor)
+* [Creating a Teleport Arrow](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-teleport-arrow)
 * [Dynamic Item Explanation](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#dynamic-item-explanation)
 * [Animated Item Explanation](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#animated-item-explanation)
 * [Setting up Mob Drops](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#setting-up-mob-drops)
@@ -318,6 +320,7 @@ These are custom itemflags, all itemflags with description are listed below, Ite
 * **animate** - This will allow the item to animate between the different name and lore iterations every 100 ticks by default, you can make the name of the item and/or the lore to anything you could want, between a different name entirely or just changing the color codes to create a cool effect. See how to set up animated items below.
 * **item-store** - Prevents the storage of the item in a trapped chest, chest, enderchest, hopper, anvil, crafting table, shulker box, furnace, item frame, minecart with chest, droppers, dispensers, item-stands, brewing-stands, llama chests, and donkey chests.
 * **cancel-events** - Prevents the player from opening a chest while this item is in hand or any open-able items. Useful for canceling the event of opening a book to set custom book items.
+* **cancel-equip** - Prevents the Player from moving/placing the custom item into armor slots. This allows the item to move freely excluding armor slots.
 * **count-lock** - Prevents the player from using all of the items. If the item is set to count: 32 then each time the player places the block item the stack will be refreshed back to 32. This also works for bows, crossbows, arrows, and other consumable items.
 * **death-drops** - Clears this item if it is dropped on the ground when the player dies. This itemflag will respect the `/gamerule keepInventory` value, so if it's set to true then the death-drops itemflag will be disabled.
 * **self-drops** - Prevents the player from dropping this item, either clicking it out of inventory or using the drop key, usually (q).
@@ -331,6 +334,8 @@ These are custom itemflags, all itemflags with description are listed below, Ite
 * **give-next** - This will function similar to the Arbitrary slot idea, any item with a dedicated number slot from 0 to 35 with this itemflag will function as normal if the dedicated slot is empty. However, if it is full, it will give the item in the next available slot AFTER the preceding dedicated slot. The Arbitrary would simply give the item to the first available slot rather than the slot after the dedicated slot.
 * **move-next** - If an item with this flag is set to be given, and the slot where the item should be set in is already full, it will move the old item to another slot to make room for the custom item.
 * **drop-full** - This simply gives the item the ability to drop itself onto the ground when attempting to give the item to the player. The item will drop if the player's inventory is full. This functionality works with any slot type including custom and arbitrary slots.
+* **death-keep** - Retains the custom item on-death so it will exist in the player's inventory upon respawn.
+* **teleport** - Teleport Arrows, adding this itemflag will make it so the player is teleported to the arrows' landing location when fired by a `BOW` or `CROSSBOW`.
 * **allow-modifications** - Allows the item to still function as a normal ItemJoin item if the ENCHANTMENTS, BOOK PAGES, NAME, LORE, and item COUNT are modified by the player or a plugin.
 * **overwrite** - This will perform exactly the same as the items-Overwrite boolean in the items.yml except it is item-specific. Applying this itemflag to the item will prevent that specific item from overwriting any other items in the player's inventory whether they are ItemJoin related or not. This itemflag will take priority over the items-Overwrite boolean.
 * **AllowOpBypass** - This would allow the user IF THEIR OP to bypass most of these itemflags. It will work on ALL non-item modifying flags. This would NOT work on unbreakable, hide-attributes, stuff like that.
@@ -487,6 +492,8 @@ These are the different types of commands actions:
 * **inventory-swap-cursor** - Executes the command when the player is `swapping` the item on their `cursor` with the item in their inventory.
 * **on-damage** - Executes the command when the player has the custom item in their inventory if the player damages an entity or the entity damages the player the command will be executed.
 * **on-hit** - Executes the command when the player is holding the custom item and hits an entity or another player. This also supports projectiles such as `ENDER_PEARL`, `EGG`, `FISHING_ROD`.
+* **on-fire** - Executes the command when the player fires an arrow from the bow/cross-bow item. In 1.16+ you can add this to an arrow that if fired from a bow item will execute a command as well.
+* **on-consume** - Executes the command when the player is able to "eat" / "consume" / or "use" the item aka consumed.
 * **on-receive** - Executes the commands when the player `receives` the item for every x second(s) for every x number of times. 
   * Every x second(s) is defined by setting the wait value as the commands-cooldown. 
   * The every x number of times is defined by adding commands-receive to the item and setting a numerical value.
@@ -556,7 +563,7 @@ If you still do not understand what each does;
 * **op**, executes the command as if the player executed it themselves, but ignoring all the permissions (as if they were Oped.
 * **player**, executes the command as if the player executed it as themselves.
 * **server**, sends the player to that directed server name. (Intended for use on switching server that is using BungeeCord).
-* **bungee**, executes a BungeeCord command, certain commands may not work.
+* **bungee**, executes a BungeeCord command, it is required for you to have the [CloudSync](https://www.spigotmc.org/resources/cloudsync.93382/) plugin in order to execute these commands. This plugin acts as a bridge to pass through the commands to the Bungee server. You will not be able to execute any commands from Bungee plugins without this plugin!
 * **delay**, executes the commands after this identifier, delayed by the specified amount of ticks.
 * **message**, sends the player a custom message of your choosing.
 * **swap-item**, changes the item in the player's hand to another existing ItemJoin item. This will replace the existing item in their hand to another custom item, however, it will ignore the defined slot and place it in the exact slot the previous item existed in.
@@ -612,6 +619,7 @@ These placeholders I have added I call internal placeholders as they are only ac
 * **%player_location%** - Displays the player's current location (x, y, z).
 * **%player_health%** - Displays the player's current health.
 * **%player_food%** - Displays the player's current food level.
+* **%player_hit%** - Currently limited to ItemCommands, this is the player damaged such as `on-hit`.
 * **%player_interact%** - Currently limited to ItemCommands, replaces with the name of the player which you have left-clicked or right-clicked. Example; `/duel %player_interact%`
 
 
@@ -938,6 +946,26 @@ items:
 
 **NOTE:** Any potion effect duration longer than 1800 seconds (30 minutes) will result in an infinite duration!
 
+## Creating a Custom Food (Effects)
+
+Custom food is very similar to custom apples or tipped arrows, you can create custom foods using `potion-effects` including skull items with food skins, this can typically be any consumable item. Formatting goes as such `Effect:LevelOfEffect:DurationInSeconds` as you can see below I did Jump level 2 with 120 seconds of time applied to you upon drinking it.
+
+Here is an example of a custom golden apple item;
+```
+items:
+  beef-item:
+    id: COOKED_BEEF
+    slot: 0
+    potion-effects: NIGHT_VISION:2:400
+  skull-item:
+    id: PLAYER_HEAD
+    slot: 1
+    potion-effects: GLOWING:1:410
+    skull-texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWI3NGNmMDA4ZGNmNDM3NDc0MGU1ODdlM2FkOGE5ZjBhNWY1NDI3ZGUyZDY5ZmZhZjA2MjA2NjNmMjEyYmNkZSJ9fX0='
+```
+
+**NOTE:** Any potion effect duration longer than 1800 seconds (30 minutes) will result in an infinite duration!
+
 ## Creating a Custom Banner (Patterns)
 
 To create custom banners, all you have to do is set your item's id to BANNER, or WHITE_BANNER if you are using Minecraft v1.13 and above, and add the banner-meta identifier as shown below.
@@ -978,6 +1006,21 @@ items:
     id: LEATHER_HELMET
     leather-color: BLUE
     slot: 0
+```
+
+## Creating a Teleport Arrow
+
+Teleport arrows will teleport the player to the arrows' landing location when fired by a `BOW` or `CROSSBOW`. This arrow can display an effect at its landing location as well as a sound. A teleport arrow functions similar to teleport bow plugins used in lobby servers. Upon teleporting the player will retain their facing direction.
+
+To create a teleport arrow you will need to add the `teleport` itemflag for the arrow to function, sounds and effects are completely optional. If you want to add an [effect](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Effect.html) you can add `teleport-effect: ENDER_SIGNAL` to the arrow item and it will be displayed when the arrow lands at its landing location. If you want to add a [sound](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) you can add `teleport-sound: ENTITY_ENDERMAN_TELEPORT` to the arrow item and it will be played when the arrow lands at its landing location.
+Example, (this works with ARROW and TIPPED_ARROW);
+```
+  example-item:
+    id: ARROW
+    slot: 0
+    itemflags: teleport
+    teleport-sound: ENTITY_ENDERMAN_TELEPORT
+    teleport-effect: ENDER_SIGNAL
 ```
 
 ## Dynamic Item Explanation
