@@ -143,6 +143,21 @@ Grants access to the reload command.
 Allows the executor to reload the plugin configuration file(s).
 
 ---
+#### `itemjoin.query`
+**Description**:  
+Grants access to the query command.
+
+**Command(s)**:  
+```
+/itemjoin query
+```
+
+**Information**:  
+- [ ] `Given by default`
+
+Allows the executor to query the plugin for information on a specific custom item.
+
+---
 #### `itemjoin.updates`
 **Description**:  
 Grants access to the updates command.
