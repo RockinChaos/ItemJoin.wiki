@@ -39,6 +39,8 @@ ItemJoin-v5.2.3-SNAPSHOT
 * RANDOM_LIST/RANDOM_SINGLE bugfix.
 * GeyserMC bugfix.
 * TPS Leak bugfix.
+* Commands permission bugfix
+  * Denying permission for all commands including `itemjoin.use` would cause the plugin to break.
 * ExploitFixer solution.
   * If you use ExploitFixer and you have `itemsfix` enabled in their config.yml, ItemJoin will now scream at you until you disable it ...
 
