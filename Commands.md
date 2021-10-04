@@ -43,7 +43,7 @@ Displays a page of the available help menu showing the available commands.
 ---
 #### `/itemjoin permissions`
 **Description**:  
-Displays a page of every permission node showing which permissions are enabled/disabled for the player, including custom item nodes.
+Displays a page of every permission node showing which permissions are enabled/disabled for the player, including custom item nodes. This command may contain multiple pages which are dynamically generated based on the number of items you have defined.
 
 **Permission(s)**:
 * - [x] `itemjoin.permissions`
@@ -112,7 +112,7 @@ Shows you what world you are in, useful for debugging purposes.
 ---
 #### `/itemjoin list`
 **Description**:  
-Shows you what items are defined and their respective enabled worlds.
+Shows you what items are defined and their respective enabled worlds. This command may contain multiple pages which are dynamically generated based on the number of items you have for easy viewing.
 
 **Permission(s)**:
 * - [ ] `itemjoin.list`
@@ -120,6 +120,8 @@ Shows you what items are defined and their respective enabled worlds.
 **Example(s)**:  
 ```
 /itemjoin list
+/itemjoin list 2
+/itemjoin list 3
 ```
 ---
 #### `/itemjoin updates`
