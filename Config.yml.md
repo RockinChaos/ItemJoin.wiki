@@ -86,6 +86,12 @@ You may only define slots 0-8, as you only have 9 slots in your hot-bar. If you 
 #### HeldItem-Triggers: JOIN, WORLD-SWITCH
 > These are the list of `triggers` you want to trigger the held-item slot change. For example, if a player `JOIN` or `WORLD-SWITCH` the held-item slot will change to the predefined `HeldItem-Slot` listed above. Simply define the trigger(s) separated by a comma, these are the trigger names used for items such as `JOIN, RESPAWN, WORLD-SWITCH`.
 
+#### HeldItem-Animations: true
+> Setting this to `false` will `DISABLE` the animate and dynamic itemflag while the item is being held in the player's hand. Useful for preventing rapid updating of the player's hand animation. This does not prevent the itemflags from functioning, it simply stops the itemflags from forcing an update to the item while it is being held, once the item is no longer being held it will resume the animation.
+
+#### Default-Triggers: JOIN
+> If NO TRIGGERS are defined for an item, this will be the default trigger(s) selected to be used by the item. By default, this is set to `JOIN` so if no triggers are defined you will get the item on join. You can add any of the available triggers that exist, a few of these can be listed such as `JOIN, RESPAWN, WORLD-SWITCH`.
+
 #### DataTags: true
 > Setting this from true to false or vice versa will require you to fully clear the player's inventory, old items will break. When this is set to true ItemJoin will give items NBTTags to help identify them as ItemJoin items, if this is set to false it will simply define it within the items name in a way that you won't see it. Keeping this set to true will allow some ItemJoin features to work better so it is best to keep this set to true by default.
 If you don't understand what this does please do not touch it, there should be no change when setting this to false that you would notice.
