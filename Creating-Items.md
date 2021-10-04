@@ -47,12 +47,13 @@ If you are having troubles setting up the items, such as spacing or not knowing 
 
 An Item is fairly simple to create, to create an item you must first list the world identifier. This is the name of the world that you want to receive these items in. The next identifier you must add is the item's identifier, to signify the creation of the items. Now you can simply list the name of the items you wish to create.
 
-The items must have an ID and SLOT to receive the item while in-game. You can also list the enabled-worlds you want each item in, or if you don't list the enabled worlds it will be given to all worlds by default. All of the features are optional and simply for greater configuration. Shown below is an example of creating three items.
+The items must have an ID to receive the item while in-game. You can also list the enabled-worlds and add a slot you want each item in, or if you don't list the enabled worlds it will be given to all worlds by default. If you do not list a slot it will be given in the first available slot by default. All of the features are optional and simply for greater configuration. Shown below is an example of creating three items.
 
 Please Note: Item-ID's (data-values) will continue to function on Minecraft v1.13 and above, however, they are longer be supported in versions above this as Item-ID's do not exist in Minecraft v1.13+. It is recommended to move away from the use of Item-ID's as soon as possible.
 
 Also, Material (ID)'s are able to be animated (change material types upon a given interval) see the Animation Section at the bottom of this page.
 
+The `diamond-item` listed below is entirely valid, this will give the item in all worlds the player joins, and will be given in the first available slot.
 
 Here is an example of some items:
 
@@ -69,6 +70,8 @@ items:
     id: WHEAT
     slot: 4
     enabled-worlds: world, world_nether, world_the_end
+  diamond-item:
+    id: DIAMOND
 ```
 Now I as I said you can add more options to your items to make them so much more custom.
 You can set a custom name, add lines of lore, enchantments, define custom permission nodes to receive the items, as well as the count/amount of each item you get. 
@@ -483,7 +486,7 @@ These are the different types of commands actions:
 * **inventory-shift-right** - Executes the command when the player is `shift-right` clicking the item in their inventory.
 * **inventory-swap-cursor** - Executes the command when the player is `swapping` the item on their `cursor` with the item in their inventory.
 * **on-damage** - Executes the command when the player has the custom item in their inventory if the player damages an entity or the entity damages the player the command will be executed.
-* **on-hit** - Executes the command when the player is holding the custom item and hits an entity or another player.
+* **on-hit** - Executes the command when the player is holding the custom item and hits an entity or another player. This also supports projectiles such as `ENDER_PEARL`, `EGG`, `FISHING_ROD`.
 * **on-receive** - Executes the commands when the player `receives` the item for every x second(s) for every x number of times. 
   * Every x second(s) is defined by setting the wait value as the commands-cooldown. 
   * The every x number of times is defined by adding commands-receive to the item and setting a numerical value.
@@ -826,6 +829,22 @@ Custom Skull Textures are super simple to set up, they work almost identically t
 Finally, just add the skull-texture identifier as shown below and put the texture code (encoded in Base64) that you want to be displayed on the skull.
 
 My system mainly works off of http://minecraft-heads.com, however, it will work for any URL as long as its encoded in Base64, as shown in the screenshots minecraft-heads.com already supplies the needed texture for you so not many people will have to worry about it. If you are using a skull-texture do not define a skull-owner, otherwise, the item will not be given.
+
+If you experience issues or would rather use a players UUID to generate the skull-texture--specifying `skull-texture: '%player_uuid%'` will attempt to fetch the player's skin directly from Mojang. Useful if you are unable to have the spigot API fetch the skull-owner directly.
+
+In addition to supporting the UUID placeholder, you can also add a `url-` specification for skull-texture.
+You can specify a DIRECT URL to the skull-texture map. Typically this would be something resembling `url-http://textures.minecraft.net/texture/955d611a878e821231749b2965708cad942650672db09e26847a88e2fac2946`
+If you use specifically `textures.minecraft.net` you can specify the ending texture bytes instead of the full URL resembling `url-955d611a878e821231749b2965708cad942650672db09e26847a88e2fac2946`
+The URL can be either HTTP or HTTPS.
+Example skull items;
+```
+  skull1:
+    id: PLAYER_HEAD
+    skull-texture: 'url-13e8bbc8d174aecd6b46888fa63f9bade14b042e5e17063139d67f8e0163a38'
+  skull2:
+    id: PLAYER_HEAD
+    skull-texture: 'url-http://textures.minecraft.net/texture/955d611a878e821231749b2965708cad942650672db09e26847a88e2fac2946'
+```
 
 Also, note; Skull Textures are able to be animated (change textures upon a given interval) see the Animation Section at the bottom of this page.
 
