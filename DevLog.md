@@ -20,7 +20,7 @@ ItemJoin-v5.2.3-SNAPSHOT
 **Added:**
 * Support for Minecraft 1.17.1.
 * Support for 1.17+ remapped and non-remapped dev jars.
-* New Toggle Commands.
+* Toggle Commands.
   * You can now allow players to execute a list of command(s) to enable/disable a specific ItemJoin item for themselves.
   * The action `toggle:` must be defined followed by a command or list of commands.
   * You can also specify a `toggle-permission` so only certain players can toggle on/off the command, this does not apply to OP players.
