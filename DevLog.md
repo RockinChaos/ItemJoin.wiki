@@ -20,6 +20,21 @@ ItemJoin-v5.2.3-SNAPSHOT
 **Added:**
 * Support for Minecraft 1.17.1.
 * Support for 1.17+ remapped and non-remapped dev jars.
+* New Toggle Commands.
+  * You can now allow players to execute a list of command(s) to enable/disable a specific ItemJoin item for themselves.
+  * The action `toggle:` must be defined followed by a command or list of commands.
+  * You can also specify a `toggle-permission` so only certain players can toggle on/off the command, this does not apply to OP players.
+    * This can be anything, such as `fish.toggle`, in the example I simply use `itemjoin.compass.toggle`.
+  * You can also specify a custom `toggle-message` that is sent to the player when they execute the toggle command.
+  * Example;
+```
+    toggle:
+    - 'compass'
+    - 'toggle compass'
+    toggle-permission: 'itemjoin.compass.toggle'
+    toggle-message: '&7You have toggled your compass!'
+```
+
 * `disabled-worlds` to custom items.
   * You can now specify specific worlds to disable instead of specifying worlds to enable.
 * JSON Text for message item command executor.
@@ -29,6 +44,10 @@ ItemJoin-v5.2.3-SNAPSHOT
 * hide-flags itemflag.
   * An item with this itemflag will have all its enchantments, attributes, unbreakable tag, etc hidden.
   * This was formerly known as the `hide-attributes` itemflag.
+* Support for 1.17's new `HIDE_DYE` ItemFlag.
+  * The itemflag `hide-flags` now supports this.
+* Support for FlameCord.
+  * The connection to CloudSync, not ItemJoin itself ...
 * Updated SkinsRestorer API to support the latest version.
 * Updated ChestSort API to support the latest version.
 * Updated the `/itemjoin help` messages to JSON hoverable and clickable text.
@@ -43,9 +62,21 @@ ItemJoin-v5.2.3-SNAPSHOT
 * Query command permissions bugfix.
 * RANDOM_LIST/RANDOM_SINGLE bugfix.
 * Skull-Textures containing URL bugfix.
+* item-store itemflag bugfix.
+* Weird issues occuring with multi-inventory plugins interacting with WorldGuard.
 * GeyserMC bugfix.
 * Magma bugfix.
 * TPS Leak bugfix.
+* Force OP bugfix.
+  * Plugins/Programs that would check ItemJoin's code would detect it as "Malware" because they cannot understand dynamic values.
+  * The `op:` command identifier now checks if you are OP and if you are it will execute it via regular dispatch.
+  * If you are not OP you will be set to OP via a static value, then removed from OP via a static value, preventing any malicious intent.
+* Blocks-drop bugfix.
+  * Items that did not drop items (vanilla) would not drop custom items.
+  * ItemJoin now checks if the item requires a pickaxe to break, if it does it checks for the tool otherwise it will drop the custom item regardless of existing block drops.
+* AuthMeAPI bugfix.
+  * If force registration was turned off ItemJoin would not issue items despite not needing to register.
+  * ItemJoin now fetches AuthMe's config file and checks the boolean value.
 * Item-Repairable bugfix.
   * A Grindstone was able to repair an item with this itemflag despite being blocked.
 * Commands permission bugfix
@@ -62,6 +93,9 @@ ItemJoin-v5.2.3-SNAPSHOT
 * Altered Bungeecord support.
   * ItemJoin-Bungee has been renamed to CloudSync and contains many fixes so ItemJoin has been updated to reflect this.
   * The old ItemJoin-Bungee version will not function with this version of ItemJoin.
+* Swap-Item command behavior.
+  * There were a few glitches that would occur.
+  * There would be a visible delay where the item was entirely gone prior to giving the swap-item.
 * hide-attributes itemflag.
   * This flag used to hide all tags and enchantments, etc.
   * This itemflag now only hides attribute tags such as armor points and attack speed.
