@@ -41,6 +41,10 @@ ItemJoin-v5.2.3-SNAPSHOT
   * This acts exactly the same as JSON Books except now it works for the message item command executor.
 * Support for [NickAPI](https://www.spigotmc.org/resources/nickapi-advanced-nickapi-1-8-1-17.26013/).
   * Fixes bugs that may occur if a player is nicked with this plugin.
+* Dynamic worlds.
+  * You can now specify a world (Prefix) followed by a `*` to dynamically enable all worlds or disable all worlds that start with that prefix.
+  * Example; `enabled-worlds: world*` would enable the worlds `world, world_nether, world_the_end` since they all start with world.
+  * Syntax; `prefix*` 
 * hide-flags itemflag.
   * An item with this itemflag will have all its enchantments, attributes, unbreakable tag, etc hidden.
   * This was formerly known as the `hide-attributes` itemflag.
