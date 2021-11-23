@@ -48,6 +48,7 @@ ItemJoin-v5.2.3-SNAPSHOT
   * The itemflag `hide-flags` now supports this.
 * Support for FlameCord.
   * The connection to CloudSync, not ItemJoin itself ...
+* Active-Commands can now be modified via the in-game `/itemjoin menu` under the config settings section.
 * Updated SkinsRestorer API to support the latest version.
 * Updated ChestSort API to support the latest version.
 * Updated the `/itemjoin help` messages to JSON hoverable and clickable text.
@@ -67,6 +68,8 @@ ItemJoin-v5.2.3-SNAPSHOT
 * GeyserMC bugfix.
 * Magma bugfix.
 * TPS Leak bugfix.
+* First-World trigger bugfix.
+  * If used as a trigger instead of an itemflag the JOIN trigger would not automatically enable itself, causing the first-join trigger to not function.
 * Force OP bugfix.
   * Plugins/Programs that would check ItemJoin's code would detect it as "Malware" because they cannot understand dynamic values.
   * The `op:` command identifier now checks if you are OP and if you are it will execute it via regular dispatch.
