@@ -73,7 +73,7 @@ ItemJoin-v5.2.3-SNAPSHOT
 * Magma bugfix.
 * TPS Leak bugfix.
 * First-World trigger bugfix.
-  * If used as a trigger instead of an itemflag the JOIN trigger would not automatically enable itself, causing the first-join trigger to not function.
+  * If used as a trigger instead of an itemflag the JOIN trigger would not automatically enable itself, causing the first-world trigger to not function.
 * Force OP bugfix.
   * Plugins/Programs that would check ItemJoin's code would detect it as "Malware" because they cannot understand dynamic values.
   * The `op:` command identifier now checks if you are OP and if you are it will execute it via regular dispatch.
