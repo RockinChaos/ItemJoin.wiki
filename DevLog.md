@@ -18,7 +18,7 @@ ItemJoin-v5.2.3-SNAPSHOT
 ## Changelog
 
 **Added:**
-* Support for Minecraft 1.17.1.
+* Support for Minecraft 1.18.
 * Support for 1.17+ remapped and non-remapped dev jars.
 * Toggle Commands.
   * You can now allow players to execute a list of command(s) to enable/disable a specific ItemJoin item for themselves.
