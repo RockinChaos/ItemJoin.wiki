@@ -52,6 +52,7 @@ ItemJoin-v5.2.3-SNAPSHOT
   * The itemflag `hide-flags` now supports this.
 * Support for FlameCord.
   * The connection to CloudSync, not ItemJoin itself ...
+* Support for SlimeWorldManager.
 * Active-Commands can now be modified via the in-game `/itemjoin menu` under the config settings section.
 * Updated SkinsRestorer API to support the latest version.
 * Updated ChestSort API to support the latest version.
