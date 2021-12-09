@@ -6,47 +6,51 @@ Bugs or issues left in a review will not be answered.<br>
 If you <a href="https://github.com/RockinChaos/ItemJoin/issues">open a bug report</a> I will work to resolve it and get back to you ASAP.<br>
 
 ![](https://i.imgur.com/GiyZu8u.png)<br>
-
----
 </p>
 
+---
+<h1 align="center"> ⚠️ Attention ⚠️ </h1>
+<p align="center"> This section is undergoing a rewrite. Information may be missing or incomplete until work has been finished </p>
 
+---
 
-## > Item Permissions
-<b>Scenario 1:</b> I installed the plugin but I am not receiving any of the items.
+**Index:**
+* [Item Permission Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-item-permissions)
+* [Config File(s) Resetting/Not Saving](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-config-files-resetting-not-saving)
+* [Placeholder Issues](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting/#-placeholder-issues)
+* [Chest Commands GUI Issues](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting/#-chest-commands-gui-issues)
+* [MyCommand Issues](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting/#-mycommand-issues)
+* [Placeholder Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-i-need-further-help)
+---
 
-Example; De-oped players or players with the default permissions plugin group rank, do not get the items when they join but oped players do.
+## > Item Permission Issues
+<b>Scenario:</b> I installed the plugin but I am not receiving any of the items.
 
-This is happening because you didn't set up the permissions correctly. If you have a permissions-node defined under the items you must use that permission in the permissions group. Otherwise, you have to use one of the two default permissions;
+<b>Solution:</b> This is most likely happening because you didn't set up the permissions correctly. If you defined [custom permission-nodes](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#per-item-permissions) for your item(s) you must use the permission you defined in your items.yml in the group(s) of your permissions plugin. If you did not, you have to use one of the two default permissions;
 
 ```
 itemjoin.WorldName.Name:
 description: Replace Name with the name of the specified item and WorldName with the name of the world to receive that item.
-default: false
 
 itemjoin.WorldName.*:
 description: Gives permission to get all the items from the specified world.
-default: false
 ```
 
 (I recommend `itemjoin.worldname.*` as it would be easier)
-
-or you can set your own custom permission nodes for each item. See; https://github.com/RockinChaos/ItemJoin/wiki/Commands
-just add `permission-node: 'itemjoin.ultra'` to your item. You can change the permission node to whatever you want just add the permissions to a permissions plugin afterward.
 
 Remember permissions are also case sensitive, even the world name!
 This is because of java restrictions and hopefully will change in the future. Sometimes certain permissions plugins fix this but in reality, it depends on the permissions plugin you use.
 
 ---
 
-<b>Scenario 2:</b> I installed the plugin but all players are getting items regardless of permissions.
+<b>Scenario:</b> I installed the plugin but all players are getting items regardless of permissions.
 
-Example; De-oped players or players with the default permissions plugin group rank, keep getting the items.
+<b>Solution:</b> This is most likely happening because you have permissions disabled in your config.yml.
+Simply set `Obtain-Items:` to true for non-OP players to require permissions for the items and set `Obtain-Items-OP:` to true for OP players to require permissions for the items as well.
 
-This is happening because you have permissions disabled in your config.yml.
-Simply set `Permissions.Obtain-Item` to true for non-OP players to require permissions for the items and set `Permissions.Obtain-Item-OP` for OP players to require permissions for the items.
+<h3>--- Revamp ends here for now ---</h3>
 
-## > Config File(s) Resetting, Not Saving
+## > Config File(s) Resetting/Not Saving
 <b>Scenario:</b> I modified one of my config files, but it keeps resetting itself.
 
 Example; I have added new items to my items.yml or removed some of the default items from the items.yml and it is causing my items to not save. It resets itself back to the default items.yml and a new one is generated with numbers.
@@ -142,5 +146,5 @@ So basically console: mycmd-runas player %player% /putcommandhere
 
 
 
-## > I Need Help
+## > I Need Further Help
 If your issue is not listed please send me a direct message or open a bug report on [ItemJoin's Github Repository](https://github.com/RockinChaos/ItemJoin/issues) and I will get back to you ASAP. If you need to get a hold of me quickly, feel free to join the [Discord Server](https://discord.gg/D5FnJ7C)!
