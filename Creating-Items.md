@@ -449,7 +449,7 @@ Remember to replace Your_Specified_World_Name_Here with your world's name. If yo
 
 The other option is to add a permission node for each specific item you have created. You can use these interchangeably such as adding a custom permission node to one item and using the default permission nodes listed above for items without a dedicated permission node.
 
-Simply add the following to your item and replace specialty with your desired text. You can change the permission node to whatever you want such as 'example.fish'. I simply chose to use ItemJoin as the beginning string of the custom permission node. Make sure add the custom permissions you create to a permissions plugin afterward.
+Simply add the following to your item and replace specialty with your desired text. You can change the permission node to whatever you want such as 'example.fish'. I simply chose to use ItemJoin as the beginning word of the custom permission node. Make sure to add the custom permissions you create to a permissions plugin afterward.
 
 You can use all these item permissions interchangeably such as adding a custom permission node to one item and using the default permission nodes for items without a dedicated permission node.
 
