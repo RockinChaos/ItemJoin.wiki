@@ -26,7 +26,8 @@ If you <a href="https://github.com/RockinChaos/ItemJoin/issues">open a bug repor
 ## > Item Permission Issues
 <b>Scenario:</b> I installed the plugin but I am not receiving any of the items.
 
-<b>Solution:</b> This is most likely happening because you didn't set up the permissions correctly. If you defined [custom permission-nodes](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#per-item-permissions) for your item(s) you must use the permission you defined in your items.yml in the group(s) of your permissions plugin. If you did not, you have to use one of the two default permissions;
+<b>Solution:</b> This is most likely happening because you didn't set up the permissions correctly. If you defined
+[custom permission-nodes](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#per-item-permissions) for your item(s) you must use the permission you defined in your items.yml in the group(s) of your permissions plugin. If you did not, you have to use one of the two default permissions;
 
 ```
 itemjoin.WorldName.Name:
@@ -53,18 +54,20 @@ Simply set `Obtain-Items:` to true for non-OP players to require permissions for
 ## > Config File(s) Resetting/Not Saving
 <b>Scenario:</b> I modified one of my config files, but it keeps resetting itself.
 
-Example; I have added new items to my items.yml or removed some of the default items from the items.yml and it is causing my items to not save. It resets itself back to the default items.yml and a new one is generated with numbers.
+<b>Solution:</b> This can happen if you modify either `config-version:` or `items-version:` in your config files. Make sure that those values are never touched.
 
-This is because, when you modified the config file, you lost some spacing; "Correct Structure". YAML files are very, very specific and if there is a single missed space it won't be happy and it will throw a lot of error codes.
+---
 
-An easy fix for this is to copy your modified YAML file, it should have been saved (with numbers) such as; `items231233.yml`.
+<b>Scenario:</b> I modified one of my config files, it doesn't save.
 
-Paste the copied config file this into the following link; https://codebeautify.org/yaml-validator
-You can also use this generic YAML parser but it's not as pretty as code beautify.
-It is possible that code beautify will miss certain errors so follow this link; http://yaml-online-parser.appspot.com/
-Then click Validate and it will tell you exactly where the issue exists.
+<b>Solution:</b> If it seems like the item is not saved, it may be because, when you modified the config file you lost some spacing. YAML files are very, VERY specific and if there is a single missed space it won't be happy and it will throw a lot of errors.
 
+An easy fix for this is to:
 
+1.) Copy your modified YAML file (it should have been saved with a name such as `items231233.yml`).2.) Paste the copied config file into the box from the following link*; https://codebeautify.org/yaml-validator
+3.) Then click Validate and it will tell you exactly where the issue exists.
+
+<sup>*It is possible that code-beautify will miss certain errors so try this link; http://yaml-online-parser.appspot.com/ if you are still having issues</sup>
 
 ## > Placeholder Issues
 <b>Scenario:</b> I am having issues with PlaceholderAPI and placeholders not formatting correctly.
