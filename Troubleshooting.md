@@ -22,7 +22,9 @@ If you <a href="https://github.com/RockinChaos/ItemJoin/issues">open a bug repor
 * [MyCommand Issues](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting/#-mycommand-issues)
 * [Placeholder Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-i-need-further-help)
 
+---
 
+<br />
 
 ## > Item Permission Issues
 <b>Scenario:</b> I installed the plugin but I am not receiving any of the items.
@@ -78,11 +80,11 @@ Example; I have a problem with placeholders, My PlaceholderAPI is up to date, as
 
 ![](http://i.imgur.com/J67cD2y.png)
 
-You are seeing this issue because you need to download vault-extension from the cloud, you can do this by typing `/papi ecloud download Vault`. PlaceholderAPI will then download this extension and you will need to restart your server for this to take effect, now any vault placeholders will work!
+<b>Solution:</b> You are seeing this issue because you need to download the corresponding (vault in this case) extension from the cloud. You can do this by typing `/papi ecloud download Vault`. PlaceholderAPI will then download this extension and you will need to reload PlaceHolderAPI with `/papi reload`. Depending on your PlacehodlerAPI version you might need to fully restart your server instead.
 
 If you need other extensions just look through the list `/papi ecloud list all`.
 
-
+<br />
 
 ## > Chest Commands GUI Issues
 <b>Scenario:</b> I am having issues with [Chest Commands GUI](https://dev.bukkit.org/projects/chest-commands).
