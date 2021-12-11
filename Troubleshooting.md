@@ -21,7 +21,8 @@ If you <a href="https://github.com/RockinChaos/ItemJoin/issues">open a bug repor
 * [Chest Commands GUI Issues](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting/#-chest-commands-gui-issues)
 * [MyCommand Issues](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting/#-mycommand-issues)
 * [Placeholder Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-i-need-further-help)
----
+
+
 
 ## > Item Permission Issues
 <b>Scenario:</b> I installed the plugin but I am not receiving any of the items.
@@ -49,7 +50,7 @@ This is because of java restrictions and hopefully will change in the future. So
 <b>Solution:</b> This is most likely happening because you have permissions disabled in your config.yml.
 Simply set `Obtain-Items:` to true for non-OP players to require permissions for the items and set `Obtain-Items-OP:` to true for OP players to require permissions for the items as well.
 
-<h3>--- Revamp ends here for now ---</h3>
+<br />
 
 ## > Config File(s) Resetting/Not Saving
 <b>Scenario:</b> I modified one of my config files, but it keeps resetting itself.
@@ -64,11 +65,12 @@ Simply set `Obtain-Items:` to true for non-OP players to require permissions for
 
 An easy fix for this is to:
 
-1.) Copy your modified YAML file (it should have been saved with a name such as `items231233.yml`).2.) Paste the copied config file into the box from the following link*; https://codebeautify.org/yaml-validator
-3.) Then click Validate and it will tell you exactly where the issue exists.
+1.) Copy your modified YAML file (it should have been saved with a name such as `items231233.yml`).<br />2.) Paste the copied config file into the box from the following link*; https://codebeautify.org/yaml-validator<br />3.) Then click Validate and it will tell you exactly where the issue exists.
 
 <sup>*It is possible that code-beautify will miss certain errors so try this link; http://yaml-online-parser.appspot.com/ if you are still having issues</sup>
 
+<h3>--- Revamp ends here for now ---</h3>
+<br />
 ## > Placeholder Issues
 <b>Scenario:</b> I am having issues with PlaceholderAPI and placeholders not formatting correctly.
 
