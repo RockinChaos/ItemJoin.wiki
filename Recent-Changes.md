@@ -5,6 +5,8 @@
 ItemJoin-v5.2.3-RELEASE
 </p>
 
+[![](https://img.youtube.com/vi/u4ZQuTNIbeY/0.jpg)](https://youtu.be/u4ZQuTNIbeY "")
+
 ## Changelog
 
 **Added:**
