@@ -71,27 +71,26 @@ An easy fix for this is to:
 
 <sup>*It is possible that code-beautify will miss certain errors so try this link; http://yaml-online-parser.appspot.com/ if you are still having issues</sup>
 
-<h3>--- Revamp ends here for now ---</h3>
 <br />
+
 ## > Placeholder Issues
 <b>Scenario:</b> I am having issues with PlaceholderAPI and placeholders not formatting correctly.
 
-Example; I have a problem with placeholders, My PlaceholderAPI is up to date, as well as ItemJoin and this is what I see;
+<b>Solution:</b> In case you are seeing something like this when using a Placheholder, which is the most likely scenario;
 
 ![](http://i.imgur.com/J67cD2y.png)
 
-<b>Solution:</b> You are seeing this issue because you need to download the corresponding (vault in this case) extension from the cloud. You can do this by typing `/papi ecloud download Vault`. PlaceholderAPI will then download this extension and you will need to reload PlaceHolderAPI with `/papi reload`. Depending on your PlacehodlerAPI version you might need to fully restart your server instead.
+You are having this issue because you need to download the corresponding (vault in this case) extension from the PlaceHolderAPI "cloud". You can do this by typing `/papi ecloud download Vault` in the chat/console. PlaceholderAPI will then download this extension and you will need to reload PlaceHolderAPI with `/papi reload`. Depending on your PlacehodlerAPI version you might need to fully restart your server instead.
 
 If you need other extensions just look through the list `/papi ecloud list all`.
 
 <br />
 
 ## > Chest Commands GUI Issues
-<b>Scenario:</b> I am having issues with [Chest Commands GUI](https://dev.bukkit.org/projects/chest-commands).
 
-Example; I have a custom command bound to a menu but when I execute the command using an ItemJoin item it says `unknown command!`
+<b>Scenario:</b> I am having issues with [Chest Commands GUI](https://dev.bukkit.org/projects/chest-commands). I have a custom command bound to a menu but when I execute the command using an ItemJoin item it says `unknown command!`
 
-The best way I can explain it is the custom commands that are registered from his plugin are not real. They are ghost commands that are registered after ALL of your plugins are done being enabled. Therefore we cannot grab the command or communicate with it in any way.
+<b>Solution:</b> The best way I can explain it is, that the custom commands from this plugin are not real. They are "ghost" commands that are registered after ALL of your plugins are done being enabled. Normally plugin commands are being "registered" when they load, and this is needed for other plugins to use them, but ChestCommands does not do that with custom commands. Therefore we cannot grab the command or communicate with it in any way.
 
 The easy solution though is to use ChestCommands RAW commands.
 You would want to use /cc open [file] and [file] is the name of the file in the ChestCommandsGUI folder, such as I named this menu options.
@@ -112,16 +111,13 @@ or
 
 
 As long as its not a custom command you created within ChestCommands, it will work.
-If you still don't understand or need more help on this issue? See this completed ticket; here
 
-
+<br />
 
 ## > MyCommand Issues
-<b>Scenario:</b> I am having issues with [MyCommand](https://www.spigotmc.org/resources/mycommand.22272/).
+<b>Scenario:</b> I am having issues with [MyCommand](https://www.spigotmc.org/resources/mycommand.22272/). I have created a custom command but when I execute the command using an ItemJoin item it says unknown command!
 
-Example; I have created a custom command but when I execute the command using an ItemJoin item it says unknown command!
-
-MyCommand has implemented a way for other plugins to use their commands via raw commands.
+<b>Solution:</b> Custom commands from MyCommand are not actually being "registered" to the server preventing other plugins from using them. However, the author implemented a way for other plugins to use their commands via so-called raw commands.
 
 Use this;
 ```
@@ -146,12 +142,19 @@ So I would put it in my ItemJoin items.yml like this;
         - 'console: mycmd-runas player %player% /gm %player% 1'
 ```
 This will set the user who ran the item command to creative.
-%player% gets the user who ran the item command.
-Make sure you include a / when you type the command from MyCommands.
-console: mycmd-runas player %player% / is required as it is the basics to start at.
-So basically console: mycmd-runas player %player% /putcommandhere
 
+<br><b>Trivia:</b>
 
+<br>1.) %player% gets the user who ran the item command.<br>
+<br>2.) Make sure you include a / when you type the command from MyCommands.<br>
+<br>3.) `console: mycmd-runas player %player% /` is required, after that you can use your custom command.<br>
+<br>4.) So basically `console: mycmd-runas player %player% /putcommandhere`<br>
+
+<br />
 
 ## > I Need Further Help
-If your issue is not listed please send me a direct message or open a bug report on [ItemJoin's Github Repository](https://github.com/RockinChaos/ItemJoin/issues) and I will get back to you ASAP. If you need to get a hold of me quickly, feel free to join the [Discord Server](https://discord.gg/D5FnJ7C)!
+If your issue is not listed please send me a direct message on Spigot or open a bug report on [ItemJoin's Github Repository](https://github.com/RockinChaos/ItemJoin/issues) and I will get back to you ASAP. If you need to get a hold of me quickly, feel free to join the [Discord Server](https://discord.gg/D5FnJ7C)!
+
+<br />
+
+<h3>--- Revamp ends here for now ---</h3>
