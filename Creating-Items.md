@@ -609,7 +609,7 @@ items:
 
 ## Custom Placeholders
 
-These placeholders can be used in anything to do with ItemJoin, whether it is an item name/lore/command/etc. These are independent and added by ItemJoin if you wish to have additional placeholders you will need to install and enable PlaceholderAPI in the config.yml.
+These placeholders can be used in anything to do with ItemJoin, whether it is an item name/lore/command/etc. These are independent and added by ItemJoin if you wish to have additional placeholders you will need to install PlaceholderAPI and download desired [Expansions](https://api.extendedclip.com/all/) with the command ``/papi ecloud download <ExpansionName>``.
 
 These placeholders I have added I call internal placeholders as they are only accessible by ItemJoin;
 * **%player%** - Displays the player's current display name.
