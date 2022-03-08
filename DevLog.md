@@ -18,14 +18,32 @@ ItemJoin-v5.2.4-SNAPSHOT
 ## Changelog
 
 **Added:**
-* ...
+* Minecraft 1.18.2 Support
+  * Previous versions of ItemJoin do not function on 1.18.2.
+* ignoreDepend to the config.yml.
+  * You can now specify a plugin or list of plugins for ItemJoin ignore hooking into such as AuthMe or WorldGuard.
+  * This will need to be manually added to previously generated config files.
+```
+General:
+  CheckforUpdates: true
+  Metrics-Logging: true
+  Log-Commands: true
+  ignoreDepend: NONE
+  Debugging: false
+```
 
 **Fixed:**
-* ...
+* Bugfix for Player Heads breaking including the loss of the skin texture.
+* Major bug fixes for recipes.
+  * This includes a fix for using the same exact materials and same patterns for multiple recipes but having different NBT Data for each.
+* Protocol bugfix
+
 
 
 **Changed:**
-* ...
+* Specifying `Chinese` as the Language will now default to Simplified Chinese instead of Traditional Chinese.
+* There is now a permission check if specified for a recipe item.
+  * Players will be required to have this permission in order to craft the recipe item.
 
 
 **Removed:**
