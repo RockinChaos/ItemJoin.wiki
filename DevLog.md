@@ -37,6 +37,8 @@ General:
 * Major bug fixes for recipes.
   * This includes a fix for using the same exact materials and same patterns for multiple recipes but having different NBT Data for each.
 * Protocol bugfix
+* Major WorldGuard bugfixes
+  * WorldGuard items were essentially non-functional until `/itemjoin reload` was executed after the server had started.
 
 
 
