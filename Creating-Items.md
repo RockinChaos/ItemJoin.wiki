@@ -310,7 +310,7 @@ These are custom itemflags, all itemflags with description are listed below, Ite
 * **ip-limit** - This will only give the item after checking the IP of a player, so if someone has already joined and then joins with an alt the alt will not get the item, preventing players from loading up on free items. This will limit the item to the player's IP address.
 * **unbreakable** - Set the item as INDESTRUCTIBLE!
 * **hide-attributes** - Hides ALL attributes, such as firework color, damage the item does, enchantments. (Hides everything from lore except the custom lore).
-* **hide-durability** - Hides the durability bar from the item.
+* **hide-durability** - Hides the durability bar from the item by setting the item as Unbreakable.
 * **glowing** - Gives the item the "enchanted" glowing effect.
 * **stackable** - Allows items that are not stackable to be stacked up to x64. This is done automatically on pickup, click-drag, and shift+click.
 * **selectable** - Any item with this itemflag will not be allowed to be selected. If the item is selected the player has about a half-second to move past the item or it will automatically jump to the next available item in the direction the player was originally scrolling.
