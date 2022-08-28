@@ -2,7 +2,7 @@
 ---
 
 <p align="center">
-ItemJoin-v5.2.5-SNAPSHOT
+ItemJoin-v5.2.5-RELEASE
 </p>
 
 ## Changelog
