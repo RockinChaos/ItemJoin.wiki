@@ -21,7 +21,9 @@ ItemJoin-v5.2.6-SNAPSHOT
 * ...
 
 **Fixed:**
-* ...
+* - A bug that made items from recipes loose their properties.
+* - Items that are supposed to be in the player's crafting menu would be moved to the hotbar.
+
 
 
 **Changed:**
