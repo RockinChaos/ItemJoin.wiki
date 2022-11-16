@@ -11,19 +11,24 @@
 * [Permissions](https://github.com/RockinChaos/ItemJoin/wiki/Permissions) - The list of permissions for custom items and command permissions.
 
 ## Video Help
-* If you need some help and are too lazy to read like I am or you are unable to find what is wrong with your plugin setup, refer to these great lists of videos!
+* If you need some help and are too lazy to read like I am or you are unable to find what is wrong with your plugin setup, refer to these great lists of videos! (Note: Almost all of these videos are outdated)
 <details>
   <summary> Click to View<p align="center"><b>English Video(s)</b></p></summary>
 <p align="center">
 
+### (Slightly outdated)
 [![](http://img.youtube.com/vi/gy7T0P9dVDA/0.jpg)](http://www.youtube.com/watch?v=gy7T0P9dVDA "")
 
+### (Majorly outdated)
 [![](http://img.youtube.com/vi/qNsUj5qJMJc/0.jpg)](http://www.youtube.com/watch?v=qNsUj5qJMJc "")
 
+### (Majorly outdated)
 [![](http://img.youtube.com/vi/jEF6H_H5g_w/0.jpg)](http://www.youtube.com/watch?v=jEF6H_H5g_w "")
 
+### (Majorly outdated)
 [![](http://img.youtube.com/vi/pBpvsSK7O2U/0.jpg)](http://www.youtube.com/watch?v=pBpvsSK7O2U "")
 
+### (Majorly outdated)
 [![](http://img.youtube.com/vi/LkJMuLxWNjI/0.jpg)](http://www.youtube.com/watch?v=LkJMuLxWNjI "")
 </p></details>
 
