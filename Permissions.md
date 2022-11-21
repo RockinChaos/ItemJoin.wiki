@@ -170,6 +170,18 @@ Grants access to the updates command.
 **Information**:  
 - [ ] `Given by default`
 ---
+#### `itemjoin.upgrade`
+**Description**:  
+Grants access to the upgrade command.
+
+**Command(s)**:  
+```
+/itemjoin upgrade
+```
+
+**Information**:  
+- [ ] `Given by default`
+---
 #### `itemjoin.autoupdate`
 **Description**:  
 Grants access to the autoupdate command.
