@@ -313,6 +313,8 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 #### globalPlayersFailed
 > This is the message sent when all players are already enabled.
 
+#### togglePlayerFailed
+> This is the message sent when you try to enable a specific item, but items are disabled globally.
 
 ## Disabled
 > These messages are sent in relation to the `/itemjoin disable` command(s).
@@ -341,6 +343,8 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 #### globalPlayersFailed
 > This is the message sent when all players are already disabled.
 
+#### togglePlayerFailed
+> This is the message sent when you try to disable a specific item, but items are disabled globally.
 
 ## Placeholders
 > These placeholders are specific to the plugin messages.
