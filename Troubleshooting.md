@@ -21,7 +21,9 @@ If you <a href="https://github.com/RockinChaos/ItemJoin/issues">open a bug repor
 * [Chest Commands GUI Issues](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting/#-chest-commands-gui-issues)
 * [MyCommand Issues](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting/#-mycommand-issues)
 * [Placeholder Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-i-need-further-help)
-
+* [Compass Warp Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-compass-warp-issues)
+* [Item Overwrite Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-item-overwrite-issues)
+* [Knowledge Book Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-knowledge-book-issues)
 ---
 
 <br />
@@ -142,6 +144,21 @@ So I would put it in my ItemJoin items.yml like this;
         - 'console: mycmd-runas player %player% /gm %player% 1'
 ```
 This will set the user who ran the item command to creative.
+
+## > Compass Warp Issues
+<b>Scenario:</b> I am having issues with my compass item. It will warp me to another location when left- or right-clicking it.
+
+<b>Solution:</b> This is most likely happening because of WorldEdit. The compass is the standard item defined by WorldEdit to allow warping quickly. Only Operators and users with permission will have this issue. If you wish to change the standard item, navigate to your WorldEdit plugin folder, and open your config.yml file. Look for Line 123, and change the item ID ``compass`` to another item's ID. Suggestion: ``knowledge-book`` as it can't be used with ItemJoin properly because of how it works.
+
+## > Item Overvrite Issues
+<b>Scenario:</b> I am getting an error that my item can't be overwritten. What should I do?
+
+<b>Solution:</b> This usually means that either your inventory is full, or the slot where your custom item is suppused to be is occupied. To prevent this from happening you have three options in form of [itemflags](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-an-items-itemflags). Use either ``Overwrite``, ``give-next`` or ``move-next``. Click the blue "itemflags" link to navigate to the itemflag section to find out what each flag does, and how to use them.
+
+## > Knowledge Book Issues
+<b>Scenario:</b> I am trying to use the knowledge book as a custom item, but the server console is getting spammed.
+
+<b>Solution:</b> The knowledge book is known to cause errors with ItemJoin. Unfortunately there is nothing we can do about it, because of how the book is coded. Still, it should not cause any game-breaking problems using it. But if you absolutely must use it, never use it with the ``cancel-events`` itemflag, because for some reason it will consume the item if you do.
 
 <br><b>Trivia:</b>
 
