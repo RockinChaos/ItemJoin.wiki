@@ -17,6 +17,7 @@ If you are having troubles setting up the items, such as spacing or not knowing 
 * [Defining an Items Triggers](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-an-items-triggers)
 * [Defining an Items Attributes](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-an-items-attributes)
 * [Defining Gamemode Limitations](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-gamemode-limitations)
+* [Defining an Items Enchants](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-an-items-enchants)
 * [Establishing ItemPermissions (Required!)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#establishing-itempermissions-required)
 * [Establishing ItemCommands](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#establishing-itemcommands)
 * [Custom Placeholders](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#custom-placeholders)
@@ -427,6 +428,18 @@ An example item that you can only get in SURVIVAL and ADVENTURE mode;
     triggers: join, respawn, world-change
     enabled-worlds: world, world_nether, world_the_end
 ```
+
+## Defining an Items Enchants
+
+ItemJoin allows you to add Minecraft enchantments to your custom item. For this you need to add the ``enchantments:`` identifier and an enchantment level as shown in the example below:
+```
+  enchanted-item:
+    id: DIAMOND_SWORD
+    slot: 0
+    triggers: JOIN
+    enchantments: PROTECTION_ENVIRONMENTAL:3
+```
+The number with the collon defines the level of the enchantment. Without this, the enchantment level will default to 1. Of course, you can add multiple enchantments to your item, by seperating each new enchant with a comma. Please note tough, that ItemJoin uses the Spigot API names of enchantments. This means that using for example ``UNBREAKABLE`` will not work, and you will instead have to use ``DURABILITY``. A full list of valid names can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) in the collumn named "Field".
 
 ## Establishing ItemPermissions (Required!)
 
