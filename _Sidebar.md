@@ -4,6 +4,7 @@
 
 [Home](https://github.com/RockinChaos/ItemJoin/wiki)
 * [Creating Items](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items)
+* [Importing Items (Incomplete)](https://github.com/RockinChaos/ItemJoin/wiki/How-to-import-an-existing-item-%5BIncomplete%5D)
 * [Troubleshooting](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting)
 * [API & Dependencies](https://github.com/RockinChaos/ItemJoin/wiki/API-&-Dependencies)
 * [Commands](https://github.com/RockinChaos/ItemJoin/wiki/Commands)
