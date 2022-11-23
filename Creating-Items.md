@@ -439,7 +439,7 @@ ItemJoin allows you to add Minecraft enchantments to your custom item. For this 
     triggers: JOIN
     enchantments: PROTECTION_ENVIRONMENTAL:3
 ```
-The number with the collon defines the level of the enchantment. Without this, the enchantment level will default to 1. Of course, you can add multiple enchantments to your item, by seperating each new enchant with a comma. Please note tough, that ItemJoin uses the Spigot API names of enchantments. This means that using for example ``UNBREAKABLE`` will not work, and you will instead have to use ``DURABILITY``. A full list of valid names can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) in the collumn named "Field".
+The number with the collon defines the level of the enchantment. Without this, the enchantment level will default to 1. Of course, you can add multiple enchantments to your item by seperating each new enchant with a comma. A full list of valid names can be found [here](https://www.digminecraft.com/lists/enchantment_list_pc.php). Note: If you are using Minecraft 1.8 or below and these do not work for you, you may need to use the values found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) in the collumn named "Field".
 
 ## Establishing ItemPermissions (Required!)
 
