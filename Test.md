@@ -10,7 +10,7 @@ This plugin grants the ability to give highly custom items to players upon join,
 </p>
 
 <p align="center">
-This plugin can be used with [Chest Commands](http://dev.bukkit.org/bukkit-plugins/chest-commands/), [BossShop](http://dev.bukkit.org/bukkit-plugins/bossshop/), [DeluxeMenu's](https://www.spigotmc.org/resources/deluxemenus.11734/), or even [CustomGUI](https://www.spigotmc.org/resources/customgui-1-13-updates-bug-fixes-feature-additions.7386/) which will allow the creation of menus made of items which ItemJoin could have an item with a command bound to open these menus or to execute commands on a compass to warp players to specific locations. There are no specific restrictions for how ItemJoin can interact with other plugins, as long as the plugin of interest has commands to execute their objectives such as /menu, then ItemJoin can utilize that as an ItemCommand.
+This plugin can be used with <a href="http://dev.bukkit.org/bukkit-plugins/chest-commands/">Chest Commands</a>, <a href="http://dev.bukkit.org/bukkit-plugins/bossshop/">BossShop</a>, <a href="https://www.spigotmc.org/resources/deluxemenus.11734/">Deluxe Menu's</a>, or even <a href="https://www.spigotmc.org/resources/customgui-1-13-updates-bug-fixes-feature-additions.7386/">CustomGUI</a> which will allow the creation of menus made of items which ItemJoin could have an item with a command bound to open these menus or to execute commands on a compass to warp players to specific locations. There are no specific restrictions for how ItemJoin can interact with other plugins, as long as the plugin of interest has commands to execute their objectives such as /menu, then ItemJoin can utilize that as an ItemCommand.
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@ This plugin can be used with [Chest Commands](http://dev.bukkit.org/bukkit-plugi
 </p>
 
 <p align="center">
-This plugin is unique for its high functionality and hyperactive developer, if there is a feature that is missing or a new bug in the latest update it will be resolved swiftly. Out of the very few similar category plugins that give items, this is currently the only plugin out there that gives the player an item of their choice in a specific world, so players do not carry items to a black-listed world. If the world is not defined under the custom item players will not be given that item in the unspecified world although, items will transfer worlds unless it has been restricted, clear on world-switch or use a multi-inventory plugin. ItemJoin is always expanding and adding new quality-of-life features, other plugins are either out of date, inactive developer, missing features, or limiting items to a specific world is broken! ItemJoin was built on the idea of resolving these problems, to become the ultimate custom items on join plugin!
+This plugin is unique for its high functionality and hyperactive developer, if there is a feature that is missing or a new bug in the latest update it will be resolved swiftly. Out of the very few similar category plugins that give items, this is currently the only plugin out there that gives the player an item of their choice in a specific world, so players do not carry items to a black-listed world. If the world is not defined under the custom item players will not be given that item in the unspecified world although, items will transfer worlds unless it has been restricted, clear on world-switch, or use a multi-inventory plugin. ItemJoin is always expanding and adding new quality-of-life features, other plugins are either out of date, have inactive developers, missing features, or limiting items to a specific world is broken! ItemJoin was built on the idea of resolving these problems, to become the ultimate custom items on join plugin!
 </p>
 
 <p align="center">
@@ -29,16 +29,16 @@ This plugin is unique for its high functionality and hyperactive developer, if t
 <img src="https://i.imgur.com/Y90ob62.png">
 </p>
 
-* Individual items can be defined with specific itemflags which give the item special utilizations and modified values.
+* Individual items can be defined with specific itemflags which give the item special utilization and modified values.
 * Each item can be set with specific trigger events called triggers which will determine when the item will be given.
-* Items can be specified with their own specific ItemCommands which can be executed as an instance console, player, server, message and more available in the wiki.
+* Items can be specified with their own specific ItemCommands which can be executed as an instance console, player, server, message, and more available in the wiki.
 * ItemCommands can be executed with certain actions if defined, multi-click, left/right-click, physical, and/or inventory click, which will allow the user to define different commands for each action.
 * Executed commands can be charged an economical cost and put on a custom cooldown with custom sounds and particles.
 * Set custom skull textures and skull owners to player head items.
 * Supports custom features for player heads, tipped arrows, books, banners, fireworks, leather armor, map items, and more.
 * Every item slot is supported, including armor slots and crafting slots.
-* Restrict certain items to a players ip-address, reducing the chances of item abuse.
-* Give vanilla unmodified items as well as vanilla items which have the functionality of some defined features.
+* Restrict certain items to a player's ip-address, reducing the chances of item abuse.
+* Give vanilla unmodified items as well as vanilla items that have the functionality of some defined features.
 * Dynamically updates items when a placeholder is changed.
 * Toggle blocking ALL item movement or ALL item pickups in specific worlds.
 * Items can be limited to specific gamemodes.
@@ -46,19 +46,19 @@ This plugin is unique for its high functionality and hyperactive developer, if t
 * Items can be given a probability of players receiving an item, a random chance.
 * General commands can be executed upon join, first-join, and world-switch.
 * Custom enchants and unsafe levels.
-* Toggle between clearing ALL or only ItemJoin items upon join or world-switch.
-* Toggle overwriting existing items in players inventories.
+* Toggle between clearing ALL or only ItemJoin items upon joining or world-switch.
+* Toggle overwriting existing items in the player's inventories.
 * Supports [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245), see the [valid placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders).
 
 <p align="center">
-The number of features is limitless and its thanks to all of you supporting this plugin and the developer.
+The number of features is limitless and it's thanks to all of you supporting this plugin and the developer.
 </p>
 <p align="center">
 <img src="https://i.imgur.com/1r08m6N.png">
 </p>
 <p align="center">
-Commands
-You can either use /ItemJoin or /IJ to execute a command.
+<b>Commands</b>
+<p>You can either use /ItemJoin or /IJ to execute a command.</p>
 </p>
 
 ```
@@ -223,8 +223,8 @@ You can either use /ItemJoin or /IJ to execute a command.
 
 
 <p align="center">
-Permissions
-Please note; permissions are case-sensitive, including the world names!
+<b>Permissions</b>
+<p>Please note; permissions are case-sensitive, including the world names!</p>
 </p>
 
 ```
@@ -310,8 +310,8 @@ Please note; permissions are case-sensitive, including the world names!
 
 
 <p align="center">
-Item Permissions
-These are the permission(s) required for players who are not a server administrator to receive the item(s).
+<b>Item Permissions</b>
+<p>These are the permission(s) required for players who are not a server administrator to receive the item(s).</p>
 </p>
 
 ```
@@ -328,7 +328,8 @@ Replace the <world> argument with the name of the world to receive that item.
 
 <p align="center">
 While this permission is NOT given by default, ALL items have their permission requirement disabled by default. In order for this permission to work (only if you intend on using item permissions), in the config.yml set Permissions.Obtain-Item to TRUE.
-
+</p>
+<p align="center">
 If you want to have a custom permission node for each item, you can set up individual ones which will supersede the default node shown above. All you have to do is add the permission-node to your item, in this case, we will call it itemjoin.specialty but it can technically be anything such as chicken.fingers. The permission you choose will need to be given to the player and added to the item in this format permission-node: 'itemjoin.specialty'. Lastly, custom permission nodes can be used interchangeably with the default permission nodes in the instance where you only want a few items to have custom permission nodes.
 </p>
 
@@ -345,7 +346,7 @@ items:
 ```
 
 <p align="center">
-If you want more detailed, better-explained [commands](https://github.com/RockinChaos/ItemJoin/wiki/Commands) and [permissions](https://github.com/RockinChaos/ItemJoin/wiki/Permissions) they can be found on the [wiki](https://github.com/RockinChaos/ItemJoin/wiki).
+If you want more detailed, better-explained <a href="https://github.com/RockinChaos/ItemJoin/wiki/Commands">commands</a> and <a href="https://github.com/RockinChaos/ItemJoin/wiki/Permissions">permissions</a> they can be found on the <a href="https://github.com/RockinChaos/ItemJoin/wiki">wiki</a>.
 </p>
 
 <p align="center">
@@ -355,34 +356,47 @@ If you want more detailed, better-explained [commands](https://github.com/Rockin
 <b>English Tutorial(s)</b>
 </p>
 
-[MEDIA=youtube]gy7T0P9dVDA[/MEDIA]
-
-[MEDIA=youtube]qNsUj5qJMJc[/MEDIA]
-
-[MEDIA=youtube]jEF6H_H5g_w[/MEDIA]
-
-[MEDIA=youtube]pBpvsSK7O2U[/MEDIA]
-
-[MEDIA=youtube]LkJMuLxWNjI[/MEDIA]
+<p align="center">
+<iframe width="420" height="315"
+src="https://www.youtube.com/embed/gy7T0P9dVDA">
+</iframe>
+<iframe width="420" height="315"
+src="https://www.youtube.com/embed/qNsUj5qJMJc">
+</iframe>
+<iframe width="420" height="315"
+src="https://www.youtube.com/embed/jEF6H_H5g_w">
+</iframe>
+<iframe width="420" height="315"
+src="https://www.youtube.com/embed/pBpvsSK7O2U">
+</iframe>
+<iframe width="420" height="315"
+src="https://www.youtube.com/embed/LkJMuLxWNjI">
+</iframe>
+</p>
 
 <p align="center">
 <b>Italian Tutorial(s)</b>
 </p>
 
-[MEDIA=youtube]w8wVSak4m5E[/MEDIA]
-
 <p align="center">
+<iframe width="420" height="315"
+src="https://www.youtube.com/embed/w8wVSak4m5E">
+</iframe>
+</p>
+
+<p align="right">
 <img src="https://i.imgur.com/xZTQNQs.png">
 
 <a href="https://www.spigotmc.org/resources/cloudsync.93382/"><img src="https://i.imgur.com/lss4q1E.png"></a><a href="https://www.spigotmc.org/resources/signutils.66019/"><img src="https://i.imgur.com/NTwyxq1.png"></a><a href="https://www.spigotmc.org/resources/fakecreative.95959/"><img src="https://i.imgur.com/MsKQaAq.png"></a>
-
+</p>
+<p align="center">
 <img src="https://i.imgur.com/RWoqJWC.png">
 </p>
 
 _Does ItemJoin have its own [Custom API](https://github.com/RockinChaos/ItemJoin/wiki/API-&-Dependencies#itemjoins-custom-api)?_
-** Yes, ItemJoin does in fact allow other plugins to hook into it if needed. All API options are located under me.RockinChaos.itemjoin.api.ItemJoinAPI.
-** You can see all available methods here; [Available Methods](https://github.com/RockinChaos/ItemJoin/blob/master/src/me/RockinChaos/itemjoin/api/ItemJoinAPI.java).
-** If you wish to see a method added feel free to submit a request on [GitHub](https://github.com/RockinChaos/ItemJoin/issues)!
+* Yes, ItemJoin does in fact allow other plugins to hook into it if needed. All API options are located under me.RockinChaos.itemjoin.api.ItemJoinAPI.
+* You can see all available methods here; [Available Methods](https://github.com/RockinChaos/ItemJoin/blob/master/src/me/RockinChaos/itemjoin/api/ItemJoinAPI.java).
+* If you wish to see a method added feel free to submit a request on [GitHub](https://github.com/RockinChaos/ItemJoin/issues)!
 
 _Does ItemJoin support placeholders?_
 * Yes, ItemJoin has few placeholders by default but you can hook ItemJoin with [PlaceholderAPI ](https://www.spigotmc.org/resources/placeholderapi.6245/)for ultimate placeholders! Just set PlaceholderAPI to true in the config.yml
@@ -416,7 +430,7 @@ _Does ItemJoin have any dependencies?_
 
 <p align="center">
 More Information on ItemJoin can be found here;
-<a href="https://github.com/RockinChaos/ItemJoin/wiki">
+<a href="https://github.com/RockinChaos/ItemJoin/wiki">https://github.com/RockinChaos/ItemJoin/wiki</a>
 </p>
 
 <p align="center">
@@ -438,7 +452,7 @@ A massive thanks to those who have donated to help support the plugin's developm
     MrPranklez       =>         $10.00USD
     Jaocb            =>         $5.00USD
     Kubson_19        =>         $5.00USD
-    Graatvis          =>        $3.00USD
+    Graatvis         =>         $3.00USD
     TheColdEmerald   =>         $1.00USD
     Vxrrxckter       =>         $1.00USD
     CloneMC          =>         $0.55USD
@@ -451,7 +465,7 @@ A massive thanks to those who have donated to help support the plugin's developm
 ```
 
 <p align="center">
-Supporters who are listed with an UNK value are those who I am unable to calculate the amount donated. If you are of these supporters and know the amount you contributed, please contact me and I will fill in the proper value. If you wish to be apart of these amazing supporters, consider donating as it is the best way to say thanks to the developer!
+Supporters who are listed with a UNK value are those for who I am unable to calculate the amount donated. If you are of these supporters and know the amount you contributed, please contact me and I will fill in the proper value. If you wish to be a part of these amazing supporters, consider donating as it is the best way to say thanks to the developer!
 </p>
 
 <p align="center">
@@ -461,16 +475,16 @@ Supporters who are listed with an UNK value are those who I am unable to calcula
 <p align="center">
 <b>★ Requested Changes ★</b>
 Please Pm me with feature requests! I will always look them over and get back to you.
-Crossed Out requests means that they have been completed.
+Crossed Out requests mean that they have been completed.
 <b>no.1)</b> ...
 </p>
 
 <p align="center">
 <img src="https://bstats.org/signatures/bukkit/ItemJoin.svg">
 </p>
-<p align="center">
+<p align="right">
 <img src="https://i.imgur.com/GiyZu8u.png">
 </p>
 <p align="center">
-<img src="http://i.imgur.com/WR5dVKN.png"><img src="http://i.imgur.com/CYWBKxL.png">
+<a href="https://discord.gg/D5FnJ7C"><img src="http://i.imgur.com/WR5dVKN.png"></a><a href="http://ci.craftationgaming.com/"><img src="http://i.imgur.com/CYWBKxL.png"></a>
 </p>
