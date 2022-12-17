@@ -23,9 +23,12 @@ This plugin is unique for its high functionality and hyperactive developer, if t
 
 <p align="center">
 <img src="https://i.imgur.com/VdwK6yK.gif"><img src="https://i.imgur.com/x6VSLMM.gif">
-<p> 
+</p>
+<p align="center">
 <img src="https://i.imgur.com/Tj7Uq3b.png">
+</p>
 
+<p align="center">
 <img src="https://i.imgur.com/Y90ob62.png">
 </p>
 
@@ -58,7 +61,8 @@ The number of features is limitless and it's thanks to all of you supporting thi
 </p>
 <p align="center">
 <b>Commands</b>
-<p>You can either use /ItemJoin or /IJ to execute a command.
+</p>
+<p align="center">You can either use /ItemJoin or /IJ to execute a command.
 </p>
 
 ```
@@ -224,7 +228,9 @@ The number of features is limitless and it's thanks to all of you supporting thi
 
 <p align="center">
 <b>Permissions</b>
-<p>Please note; permissions are case-sensitive, including the world names!
+</p>
+<p align="center">
+Please note; permissions are case-sensitive, including the world names!
 </p>
 
 ```
@@ -311,7 +317,9 @@ The number of features is limitless and it's thanks to all of you supporting thi
 
 <p align="center">
 <b>Item Permissions</b>
-<p>These are the permission(s) required for players who are not server administrators to receive the item(s).
+</p>
+<p align="center">
+These are the permission(s) required for players who are not server administrators to receive the item(s).
 </p>
 
 ```
