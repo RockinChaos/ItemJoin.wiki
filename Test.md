@@ -1,3 +1,5 @@
+> Having issues with ItemJoin?
+Please see [Troubleshooting](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting) to resolve your problem.
 <p align="center">
 This plugin grants the ability to give highly custom items to players upon joining, respawning, world-switch, region-enter, region-exit, first-join, and first-world. This is a multi-purpose plugin for giving items to players on a hub server, minigame servers, or even competitive servers such as survival, factions, skyblock, and other alternative game settings. You can set up an infinite amount of items for any specific world(s) you define. Players can be given the item every time upon joining or limit them to a set amount so they do not have any duplicate items. There are so many possibilities and limitless features but only if you want that ability. If there is a feature you are looking for it is likely to have already been implemented.
 </p>
