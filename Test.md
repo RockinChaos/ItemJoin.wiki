@@ -1,5 +1,5 @@
 <p align="center">
-This plugin grants the ability to give highly custom items to players upon join, respawn, world-switch, region-enter, region-exit, first-join, and first-world. This is a multi-purpose plugin for giving items to players on a hub server, minigame servers, or even competitive servers such as survival, factions, skyblock, and other alternative game settings. You can set up an infinite amount of items for any specific world(s) you define. Players can be given the item every time upon joining or limit them to a set amount so they do not have any duplicate items. There are so many possibilities and limitless features but only if you want that ability. If there is a feature you are looking for it is likely to have already been implemented.
+This plugin grants the ability to give highly custom items to players upon joining, respawning, world-switch, region-enter, region-exit, first-join, and first-world. This is a multi-purpose plugin for giving items to players on a hub server, minigame servers, or even competitive servers such as survival, factions, skyblock, and other alternative game settings. You can set up an infinite amount of items for any specific world(s) you define. Players can be given the item every time upon joining or limit them to a set amount so they do not have any duplicate items. There are so many possibilities and limitless features but only if you want that ability. If there is a feature you are looking for it is likely to have already been implemented.
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@ This plugin grants the ability to give highly custom items to players upon join,
 </p>
 
 <p align="center">
-This plugin can be used with <a href="http://dev.bukkit.org/bukkit-plugins/chest-commands/">Chest Commands</a>, <a href="http://dev.bukkit.org/bukkit-plugins/bossshop/">BossShop</a>, <a href="https://www.spigotmc.org/resources/deluxemenus.11734/">Deluxe Menu's</a>, or even <a href="https://www.spigotmc.org/resources/customgui-1-13-updates-bug-fixes-feature-additions.7386/">CustomGUI</a> which will allow the creation of menus made of items which ItemJoin could have an item with a command bound to open these menus or to execute commands on a compass to warp players to specific locations. There are no specific restrictions for how ItemJoin can interact with other plugins, as long as the plugin of interest has commands to execute their objectives such as /menu, then ItemJoin can utilize that as an ItemCommand.
+This plugin can be used with <a href="http://dev.bukkit.org/bukkit-plugins/chest-commands/">Chest Commands</a>, <a href="http://dev.bukkit.org/bukkit-plugins/bossshop/">BossShop</a>, <a href="https://www.spigotmc.org/resources/deluxemenus.11734/">DeluxeMenus</a>, or even <a href="https://www.spigotmc.org/resources/customgui-1-13-updates-bug-fixes-feature-additions.7386/">CustomGUI</a> which will allow the creation of menus made of items which ItemJoin could have an item with a command bound to open these menus or to execute commands on a compass to warp players to specific locations. There are no specific restrictions for how ItemJoin can interact with other plugins, as long as the plugin of interest has commands to execute their objectives such as /menu, then ItemJoin can utilize that as an ItemCommand.
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@ This plugin is unique for its high functionality and hyperactive developer, if t
 
 <p align="center">
 <img src="https://i.imgur.com/VdwK6yK.gif"><img src="https://i.imgur.com/x6VSLMM.gif">
-
+<p> 
 <img src="https://i.imgur.com/Tj7Uq3b.png">
 
 <img src="https://i.imgur.com/Y90ob62.png">
@@ -58,7 +58,7 @@ The number of features is limitless and it's thanks to all of you supporting thi
 </p>
 <p align="center">
 <b>Commands</b>
-<p>You can either use /ItemJoin or /IJ to execute a command.</p>
+<p>You can either use /ItemJoin or /IJ to execute a command.
 </p>
 
 ```
@@ -98,7 +98,7 @@ The number of features is limitless and it's thanks to all of you supporting thi
           Example: /itemjoin menu - The creator menu has been launched!
    itemjoin info:
       description: Displays any needed information for the item you are holding, such as material type
-      and in legacy versions the data-value.
+      and in legacy versions the data value.
       permission: itemjoin.use
       usage: |
           /itemjoin info
@@ -184,7 +184,7 @@ The number of features is limitless and it's thanks to all of you supporting thi
           Example: /itemjoin removeall - You have removed all of the ItemJoin items from your inventory.
           Example: /itemjoin removeall RockinChaos - You have removed all of the ItemJoin items from RockinChaos.
    itemjoin enable:
-      description: Enables the use of custom items for all players or specified player globally
+      description: Enables the use of custom items for all players or specified players globally
       or specified player and world.
       permission: itemjoin.enable, itemjoin.enable.others
       usage: |
@@ -194,7 +194,7 @@ The number of features is limitless and it's thanks to all of you supporting thi
           Example: /itemjoin enable RockinChaos world_the_end - You have enabled custom items for RockinChaos
           in the world world_the_end!
    itemjoin disable:
-      description: Disables the use of custom items for all players or specified player globally
+      description: Disables the use of custom items for all players or specified players globally
       or specified player and world.
       permission: itemjoin.disable, itemjoin.disable.others
       usage: |
@@ -212,7 +212,7 @@ The number of features is limitless and it's thanks to all of you supporting thi
           Example: /itemjoin purge - You have purged ALL data from the database file!
           Example: /itemjoin purge first-join - You have purged ALL first-join data from the database file!
           Example: /itemjoin purge first-world - You have purged ALL first-world data from the database file!
-          Example: /itemjoin purge ip-limits - You have purged ALL ip-limit data from the database file!
+          Example: /itemjoin purge ip-limits - You have purged ALL IP-limit data from the database file!
           Example: /itemjoin purge first-join RockinChaos - You have purged ALL first-join data of RockinChaos
           from the database file!
           Example: /itemjoin purge first-world RockinChaos - You have purged ALL first-world data of RockinChaos
@@ -224,7 +224,7 @@ The number of features is limitless and it's thanks to all of you supporting thi
 
 <p align="center">
 <b>Permissions</b>
-<p>Please note; permissions are case-sensitive, including the world names!</p>
+<p>Please note; permissions are case-sensitive, including the world names!
 </p>
 
 ```
@@ -294,7 +294,7 @@ The number of features is limitless and it's thanks to all of you supporting thi
       description: Grants access to the basic enable command.
       default: false
    itemjoin.enable.others:
-      description: Grants access to all enable commands that could affect other players individually.
+      description: Grants access to all enabled commands that could affect other players individually.
       default: false
    itemjoin.disable:
       description: Grants access to the basic disable command.
@@ -311,7 +311,7 @@ The number of features is limitless and it's thanks to all of you supporting thi
 
 <p align="center">
 <b>Item Permissions</b>
-<p>These are the permission(s) required for players who are not a server administrator to receive the item(s).</p>
+<p>These are the permission(s) required for players who are not server administrators to receive the item(s).
 </p>
 
 ```
@@ -330,7 +330,7 @@ Replace the <world> argument with the name of the world to receive that item.
 While this permission is NOT given by default, ALL items have their permission requirement disabled by default. In order for this permission to work (only if you intend on using item permissions), in the config.yml set Permissions.Obtain-Item to TRUE.
 </p>
 <p align="center">
-If you want to have a custom permission node for each item, you can set up individual ones which will supersede the default node shown above. All you have to do is add the permission-node to your item, in this case, we will call it itemjoin.specialty but it can technically be anything such as chicken.fingers. The permission you choose will need to be given to the player and added to the item in this format permission-node: 'itemjoin.specialty'. Lastly, custom permission nodes can be used interchangeably with the default permission nodes in the instance where you only want a few items to have custom permission nodes.
+If you want to have a custom permission node for each item, you can set up individual ones which will supersede the default node shown above. All you have to do is add the permission node to your item, in this case, we will call it itemjoin.specialty but it can technically be anything such as chicken.fingers. The permission you choose will need to be given to the player and added to the item in this format permission-node: 'itemjoin.specialty'. Lastly, custom permission nodes can be used interchangeably with the default permission nodes in the instance where you only want a few items to have custom permission nodes.
 </p>
 
 Example(s):
@@ -386,7 +386,8 @@ src="https://www.youtube.com/embed/w8wVSak4m5E">
 
 <p align="right">
 <img src="https://i.imgur.com/xZTQNQs.png">
-
+</p>
+<p align="right">
 <a href="https://www.spigotmc.org/resources/cloudsync.93382/"><img src="https://i.imgur.com/lss4q1E.png"></a><a href="https://www.spigotmc.org/resources/signutils.66019/"><img src="https://i.imgur.com/NTwyxq1.png"></a><a href="https://www.spigotmc.org/resources/fakecreative.95959/"><img src="https://i.imgur.com/MsKQaAq.png"></a>
 </p>
 <p align="center">
@@ -406,16 +407,16 @@ _Does ItemJoin support multiple worlds?_
 You can also have ItemJoin hook into [Multiverse-Core](http://dev.bukkit.org/bukkit-plugins/multiverse-core/) & [Multiverse-Inventories](http://dev.bukkit.org/bukkit-plugins/multiverse-inventories/) so you can have different items per world without clearing the player's inventory when they switch worlds. Just set Multiverse-core and Multiverse-Inventories to true in the config.yml.
 
 _Can I get items on first-join only?_
-* Yes, ItemJoin has extreme compatibility with first join mode. All you have to do is simply add the first-join itemflag to each item in the items.yml to get that item on first join only. You can make it so only a set of items are given on first-join and others are given every time, or simply just make it so all items on first-join. If you want to receive the item every time you join again, just simply remove the first-join itemflag from the item.
+* Yes, ItemJoin has extreme compatibility with the first join mode. All you have to do is simply add the first-join itemflag to each item in the items.yml to get that item on the first join only. You can make it so only a set of items are given on first-join and others are given every time, or simply just make it so all items on first-join. If you want to receive the item every time you join again, just simply remove the first-join itemflag from the item.
 
-_Can I limit items to specific players ip-address?_
-* Yes, ItemJoin has extreme compatibility with ip limit mode. All you have to do is simply add the ip-limit itemflag to each item in the items.yml to limit those items to the specific players ip. You can make it so only a set of items are given in an ip-limit and others are given regardless of the ip-address, or simply just make it so all items in an ip-limit. You can also specify the first-join itemflag to work alongside the ip-limit itemflag to limit items ip-address as well as give them upon first joining only.
+_Can I limit items to specific players' ip-address?_
+* Yes, ItemJoin has extreme compatibility with ip limit mode. All you have to do is simply add the IP-limit itemflag to each item in the items.yml to limit those items to the specific player's ip. You can make it so only a set of items are given in an IP-limit and others are given regardless of the ip-address, or simply just make it so all items are in a limit. You can also specify the first-join itemflag to work alongside the IP-limit itemflag to limit item's ip-address as well as give them upon first joining only.
 
 _Does ItemJoin have any dependencies?_
 * ItemJoin has ZERO required dependencies but there are some optional ones that can make your experience much better!
-* You can learn more about these API / Hooks on the [wiki page](https://github.com/RockinChaos/ItemJoin/wiki/API-&-Dependencies).
+* You can learn more about these APIs / Hooks on the [wiki page](https://github.com/RockinChaos/ItemJoin/wiki/API-&-Dependencies).
     * [Vault ](https://dev.bukkit.org/bukkit-plugins/vault/)- You can hook into Vault to use your economy on ItemJoin's commands!
-    * [PlaceholderAPI ](https://www.spigotmc.org/resources/placeholderapi.6245/)- You can use all of these placeholders on any part of ItemJoin! Whether its commands, name, lore, skull-owner, book-lore, authors, etc! All parts of ItemJoin are hooked into PlaceholderAPI.
+    * [PlaceholderAPI ](https://www.spigotmc.org/resources/placeholderapi.6245/)- You can use all of these placeholders on any part of ItemJoin! Whether it's commands, name, lore, skull-owner, book-lore, authors, etc! All parts of ItemJoin are hooked into PlaceholderAPI.
     * [Multiverse-Core](http://dev.bukkit.org/bukkit-plugins/multiverse-core/) - Only used for Multiverse-Inventories as ItemJoin already has multi-world support without this.
     * [MyWorlds ](https://www.spigotmc.org/resources/myworlds.39594/)- Allows easy multi-world support.
     * [Multiverse-Inventories ](http://dev.bukkit.org/bukkit-plugins/multiverse-inventories/)- Easily set world inventories using ItemJoin. You can make it so you get the items on join and world change without clearing the player's inventory! Very helpful with ItemJoin inventory management.
@@ -423,13 +424,15 @@ _Does ItemJoin have any dependencies?_
     * [PerWorldInventory ](https://www.spigotmc.org/resources/per-world-inventory.4482/)- Easily set world inventories using ItemJoin. You can make it so you get the items on join and world change without clearing the player's inventory! Very helpful with ItemJoin inventory management. I have recently seen this plugin start to pop up everywhere and it seems like an amazing alternative to Multiverse-Inventories.
     * [PerWorldPlugins ](https://dev.bukkit.org/bukkit-plugins/perworldplugins/)- As it is not recommended since ItemJoin is disabled in any world that is not defined under world-list but, ItemJoin does support PerWorldPlugins if you happen to have it running on your server for some reason and ItemJoin will be disabled in worlds that are not allowed by PerWorldPlugins.
     * [AuthMe ](https://www.spigotmc.org/resources/authme-reloaded.6269/)- Items will be given after the player types the login command and fully registers to AuthMe.
-    * [WorldGuard](https://dev.bukkit.org/projects/worldguard) - Items will be given after the player enters the specified region defined under each item, upon leaving the region the items will be revoked. This allows the creation of region only items and can only be used in the specified regions unless defined otherwise.
+    * [WorldGuard](https://dev.bukkit.org/projects/worldguard) - Items will be given after the player enters the specified region defined under each item, upon leaving the region the items will be revoked. This allows the creation of region-only items and can only be used in the specified regions unless defined otherwise.
     * [TokenEnchant](https://www.spigotmc.org/resources/tokenenchant.2287/) - Items will now be able to be given specific TokenEnchantments when receiving them.
     * [BetterNick ](https://www.spigotmc.org/resources/better-nick-api-1-8-3-1-12-2.39633/)- If items for some reason end up breaking and you use this plugin, setting this to true could resolve issues with items not working properly. This allows ItemJoin to easily find your original player name and UUID if you are nicknamed using BetterNick.
     * [HeadDatabase](https://www.spigotmc.org/resources/head-database-11-000-heads.14280/) - Items can now hook into HeadDatabase and fetch player heads from there using <hdb-head id>.
 
 <p align="center">
 More Information on ItemJoin can be found here;
+</p>
+<p align="center">
 <a href="https://github.com/RockinChaos/ItemJoin/wiki">https://github.com/RockinChaos/ItemJoin/wiki</a>
 </p>
 
@@ -482,7 +485,7 @@ Crossed Out requests mean that they have been completed.
 <p align="center">
 <img src="https://bstats.org/signatures/bukkit/ItemJoin.svg">
 </p>
-<p align="right">
+<p align="left">
 <img src="https://i.imgur.com/GiyZu8u.png">
 </p>
 <p align="center">
