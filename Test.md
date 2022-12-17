@@ -3,7 +3,7 @@ This plugin grants the ability to give highly custom items to players upon join,
 
 ![](https://i.imgur.com/pyILqRL.png)
 
-![](https://i.imgur.com/oDvGHIs.png)![](https://i.imgur.com/AhnlGlV.png)![](https://i.imgur.com/B6We7h3.png)![](https://i.imgur.com/leAG4L9.png)
+[![](https://i.imgur.com/oDvGHIs.png)](https://github.com/RockinChaos/ItemJoin/wiki)[![](https://i.imgur.com/AhnlGlV.png)](https://github.com/RockinChaos/ItemJoin/issues)[![](https://i.imgur.com/B6We7h3.png)](https://github.com/RockinChaos/ItemJoin/labels/Feature%20Request)[![](https://i.imgur.com/leAG4L9.png)](http://ci.craftationgaming.com/job/ItemJoin/)
 
 This plugin can be used with [Chest Commands](http://dev.bukkit.org/bukkit-plugins/chest-commands/), [BossShop](http://dev.bukkit.org/bukkit-plugins/bossshop/), [DeluxeMenu's](https://www.spigotmc.org/resources/deluxemenus.11734/), or even [CustomGUI](https://www.spigotmc.org/resources/customgui-1-13-updates-bug-fixes-feature-additions.7386/) which will allow the creation of menus made of items which ItemJoin could have an item with a command bound to open these menus or to execute commands on a compass to warp players to specific locations. There are no specific restrictions for how ItemJoin can interact with other plugins, as long as the plugin of interest has commands to execute their objectives such as /menu, then ItemJoin can utilize that as an ItemCommand.
 
@@ -346,7 +346,7 @@ Italian Tutorial(s)
 
 ![](https://i.imgur.com/xZTQNQs.png)
 
-![](https://i.imgur.com/lss4q1E.png)![](https://i.imgur.com/NTwyxq1.png)![](https://i.imgur.com/MsKQaAq.png)
+[![](https://i.imgur.com/lss4q1E.png)](https://www.spigotmc.org/resources/cloudsync.93382/)[![](https://i.imgur.com/NTwyxq1.png)](https://www.spigotmc.org/resources/signutils.66019/)[![](https://i.imgur.com/MsKQaAq.png)](https://www.spigotmc.org/resources/fakecreative.95959/)
 
 ![](https://i.imgur.com/RWoqJWC.png)
 
@@ -416,12 +416,14 @@ A massive thanks to those who have donated to help support the plugin's developm
 ```
 Supporters who are listed with an UNK value are those who I am unable to calculate the amount donated. If you are of these supporters and know the amount you contributed, please contact me and I will fill in the proper value. If you wish to be apart of these amazing supporters, consider donating as it is the best way to say thanks to the developer!
 
-![](https://i.imgur.com/mQOU22G.png)
+[![](https://i.imgur.com/mQOU22G.png)](https://www.paypal.me/RockinChaos)
 
 ★ Requested Changes ★
 Please Pm me with feature requests! I will always look them over and get back to you.
 Crossed Out requests means that they have been completed.
 no.1) ...
+
+![](https://bstats.org/signatures/bukkit/ItemJoin.svg)
 
 ![](https://i.imgur.com/GiyZu8u.png)
 
