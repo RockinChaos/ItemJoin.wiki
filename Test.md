@@ -54,7 +54,7 @@ This plugin is unique for its high functionality and hyperactive developer, if t
 The number of features is limitless and its thanks to all of you supporting this plugin and the developer.
 </p>
 <p align="center">
-![](https://i.imgur.com/1r08m6N.png)
+<img src="https://i.imgur.com/1r08m6N.png">
 </p>
 <p align="center">
 Commands
@@ -349,7 +349,7 @@ If you want more detailed, better-explained [commands](https://github.com/Rockin
 </p>
 
 <p align="center">
-![](https://i.imgur.com/KGdR4Xn.png)
+<img src="https://i.imgur.com/KGdR4Xn.png">
 </p>
 <p align="center">
 <b>English Tutorial(s)</b>
@@ -372,25 +372,23 @@ If you want more detailed, better-explained [commands](https://github.com/Rockin
 [MEDIA=youtube]w8wVSak4m5E[/MEDIA]
 
 <p align="center">
-![](https://i.imgur.com/xZTQNQs.png)
+<img src="https://i.imgur.com/xZTQNQs.png">
 
-[![](https://i.imgur.com/lss4q1E.png)](https://www.spigotmc.org/resources/cloudsync.93382/)[![](https://i.imgur.com/NTwyxq1.png)](https://www.spigotmc.org/resources/signutils.66019/)[![](https://i.imgur.com/MsKQaAq.png)](https://www.spigotmc.org/resources/fakecreative.95959/)
+<a href="https://www.spigotmc.org/resources/cloudsync.93382/"><img src="https://i.imgur.com/lss4q1E.png"></a><a href="https://www.spigotmc.org/resources/signutils.66019/"><img src="https://i.imgur.com/NTwyxq1.png"></a><a href="https://www.spigotmc.org/resources/fakecreative.95959/"><img src="https://i.imgur.com/MsKQaAq.png"></a>
 
-![](https://i.imgur.com/RWoqJWC.png)
+<img src="https://i.imgur.com/RWoqJWC.png">
 </p>
 
-<p align="center">
-Does ItemJoin have its own [Custom API](https://github.com/RockinChaos/ItemJoin/wiki/API-&-Dependencies#itemjoins-custom-api)?
-Yes, ItemJoin does in-fact allow other plugins to hook into it if needed. All API options are located under me.RockinChaos.itemjoin.api.ItemJoinAPI.
-You can see all available methods here; [Available Methods](https://github.com/RockinChaos/ItemJoin/blob/master/src/me/RockinChaos/itemjoin/api/ItemJoinAPI.java).
-If you wish to see a method added feel free to submit a request on [GitHub](https://github.com/RockinChaos/ItemJoin/issues)!
-</p>
+_Does ItemJoin have its own [Custom API](https://github.com/RockinChaos/ItemJoin/wiki/API-&-Dependencies#itemjoins-custom-api)?_
+** Yes, ItemJoin does in fact allow other plugins to hook into it if needed. All API options are located under me.RockinChaos.itemjoin.api.ItemJoinAPI.
+** You can see all available methods here; [Available Methods](https://github.com/RockinChaos/ItemJoin/blob/master/src/me/RockinChaos/itemjoin/api/ItemJoinAPI.java).
+** If you wish to see a method added feel free to submit a request on [GitHub](https://github.com/RockinChaos/ItemJoin/issues)!
 
 _Does ItemJoin support placeholders?_
 * Yes, ItemJoin has few placeholders by default but you can hook ItemJoin with [PlaceholderAPI ](https://www.spigotmc.org/resources/placeholderapi.6245/)for ultimate placeholders! Just set PlaceholderAPI to true in the config.yml
 
 _Does ItemJoin support multiple worlds?_
-* Yes, ItemJoin gives items to each specified world in the items.yml. Any worlds not defined in the items.yml will not receive items.
+* Yes, ItemJoin gives items to each specified world in the items.yml. Any server worlds not defined in the items.yml will not receive items.
 You can also have ItemJoin hook into [Multiverse-Core](http://dev.bukkit.org/bukkit-plugins/multiverse-core/) & [Multiverse-Inventories](http://dev.bukkit.org/bukkit-plugins/multiverse-inventories/) so you can have different items per world without clearing the player's inventory when they switch worlds. Just set Multiverse-core and Multiverse-Inventories to true in the config.yml.
 
 _Can I get items on first-join only?_
@@ -400,8 +398,8 @@ _Can I limit items to specific players ip-address?_
 * Yes, ItemJoin has extreme compatibility with ip limit mode. All you have to do is simply add the ip-limit itemflag to each item in the items.yml to limit those items to the specific players ip. You can make it so only a set of items are given in an ip-limit and others are given regardless of the ip-address, or simply just make it so all items in an ip-limit. You can also specify the first-join itemflag to work alongside the ip-limit itemflag to limit items ip-address as well as give them upon first joining only.
 
 _Does ItemJoin have any dependencies?_
-** ItemJoin has ZERO required dependencies but there are some optional ones that can make your experience much better!
-** You can learn more about these API / Hooks on the [wiki page](https://github.com/RockinChaos/ItemJoin/wiki/API-&-Dependencies).
+* ItemJoin has ZERO required dependencies but there are some optional ones that can make your experience much better!
+* You can learn more about these API / Hooks on the [wiki page](https://github.com/RockinChaos/ItemJoin/wiki/API-&-Dependencies).
 ** [Vault ](https://dev.bukkit.org/bukkit-plugins/vault/)- You can hook into Vault to use your economy on ItemJoin's commands!
 ** [PlaceholderAPI ](https://www.spigotmc.org/resources/placeholderapi.6245/)- You can use all of these placeholders on any part of ItemJoin! Whether its commands, name, lore, skull-owner, book-lore, authors, etc! All parts of ItemJoin are hooked into PlaceholderAPI.
 ** [Multiverse-Core](http://dev.bukkit.org/bukkit-plugins/multiverse-core/) - Only used for Multiverse-Inventories as ItemJoin already has multi-world support without this.
@@ -416,12 +414,18 @@ _Does ItemJoin have any dependencies?_
 ** [BetterNick ](https://www.spigotmc.org/resources/better-nick-api-1-8-3-1-12-2.39633/)- If items for some reason end up breaking and you use this plugin, setting this to true could resolve issues with items not working properly. This allows ItemJoin to easily find your original player name and UUID if you are nicknamed using BetterNick.
 ** [HeadDatabase](https://www.spigotmc.org/resources/head-database-11-000-heads.14280/) - Items can now hook into HeadDatabase and fetch player heads from there using <hdb-head id>.
 
+<p align="center">
 More Information on ItemJoin can be found here;
-https://github.com/RockinChaos/ItemJoin/wiki
+<a href="https://github.com/RockinChaos/ItemJoin/wiki">
+</p>
 
-![](https://i.imgur.com/03wDYi6.png)
+<p align="center">
+<img src="https://i.imgur.com/03wDYi6.png">
+</p>
 
+<p align="center">
 A massive thanks to those who have donated to help support the plugin's development. It is not the amount donated that matters, it is the fact that these supporters donated to support what they love. Even the smallest donation means so much because it grants the feeling that I have created something that is wanted. Every donation inspires and gives me the motivation to keep this plugin alive and thriving.
+</p>
 
 ```
 <Awesome Crafters>
@@ -445,17 +449,28 @@ A massive thanks to those who have donated to help support the plugin's developm
     Askarion         =>         $UNKUSD
 </Awesome Crafters>
 ```
+
+<p align="center">
 Supporters who are listed with an UNK value are those who I am unable to calculate the amount donated. If you are of these supporters and know the amount you contributed, please contact me and I will fill in the proper value. If you wish to be apart of these amazing supporters, consider donating as it is the best way to say thanks to the developer!
+</p>
 
-[![](https://i.imgur.com/mQOU22G.png)](https://www.paypal.me/RockinChaos)
+<p align="center">
+<a href="https://www.paypal.me/RockinChaos"><img src="https://i.imgur.com/mQOU22G.png"></a>
+</p>
 
-★ Requested Changes ★
+<p align="center">
+<b>★ Requested Changes ★</b>
 Please Pm me with feature requests! I will always look them over and get back to you.
 Crossed Out requests means that they have been completed.
-no.1) ...
+<b>no.1)</b> ...
+</p>
 
-![](https://bstats.org/signatures/bukkit/ItemJoin.svg)
-
-![](https://i.imgur.com/GiyZu8u.png)
-
-[](http://i.imgur.com/WR5dVKN.png!)[](http://i.imgur.com/CYWBKxL.png)
+<p align="center">
+<img src="https://bstats.org/signatures/bukkit/ItemJoin.svg">
+</p>
+<p align="center">
+<img src="https://i.imgur.com/GiyZu8u.png">
+</p>
+<p align="center">
+<img src="http://i.imgur.com/WR5dVKN.png"><img src="http://i.imgur.com/CYWBKxL.png">
+</p>
