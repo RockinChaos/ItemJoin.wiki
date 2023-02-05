@@ -181,6 +181,8 @@ items:
     enabled-regions: region1, region2
     enabled-worlds: world, world_nether, world_the_end
 ```
+<br></br>
+Note: You can define extra parameters to ``commands-sound:`` for further customization. It is possible to add volume and pitch, which would look like that in your config: ``commands-sound: 'BLOCK_NOTE_PLING:10:1'``. The first value stands for the volume, while the second one stands for the pitch. You can use decimals like 0.75 too, but make sure that you add the two '' in the example one line above when working with special characters or else you risk your configuration breaking.
 
 ## Defining an Items Slot
 
