@@ -115,7 +115,7 @@ items:
     slot: 0
     name: '&eYou have been chosen..'
     probability: 15
-    triggers: join, world-change
+    triggers: join, world-switch
     enabled-worlds: world, world_nether, world_the_end
   herobrine-apple:
     id: GOLDEN_APPLE
@@ -128,7 +128,7 @@ items:
     slot: 0
     name: '&fUseless Pickaxe'
     probability: 110
-    triggers: join, world-change
+    triggers: join, world-switch
     enabled-worlds: world, world_nether, world_the_end
 ```
 As said all options are optional and can be removed if you do not want to use them in your item, you just must have the defining characteristics of an item, **ID** and **Slot**.
@@ -176,7 +176,7 @@ items:
     probability: 25
     use-cooldown: 10
     itemflags: inventory-modify, death-drops, unbreakable, disposable, count-lock, cancel-events, placement, hide-durability, hide-attributes, self-drops, first-join, CreativeBypass, AllowOpBypass
-    triggers: join, respawn, world-change
+    triggers: join, respawn, world-switch
     permission-node: 'itemjoin.ultra'
     enabled-regions: region1, region2
     enabled-worlds: world, world_nether, world_the_end
@@ -366,13 +366,13 @@ These are custom triggers, all triggers with description are listed below.
 * **first-world** - This will only give the specified item once per world for each player. Note: This is the exact same as the first-join itemflag, however, this will automatically apply the join and world-switch trigger. If you want any other triggers you will need to manually add them.
 * **first-life** - This will only give the specified item once upon joining the server, however upon respawning the item will always be given--for each player.
 * **respawn** - This item will be given on respawn if a player dies.
-* **world-change** - This item will be given when the player changes worlds. When you enter the world this item is allowed in it will be given.
+* **world-switch** - This item will be given when the player switches worlds. When you enter the world this item is allowed in it will be given.
 * **gamemode-switch** - This works well with the limit-modes identifier, however, it will work without it. If the player switches to a gamemode that is not defined in the limit-mode this trigger will remove the item from the player's inventory. If the player is missing an item that is defined by the limit-modes it will be given if they are switching to the correct gamemode.
 * **region-enter** - This will give the item upon entering a region and will **NOT** remove this when exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
 * **region-access** - This will give the item upon entering a region and **WILL** remove it upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
 * **region-remove** - This will remove the item upon entering a region and will **NOT** add it back upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
 * **region-egress** - This will remove the item upon entering a region and **WILL** add it back upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
-* **disabled** - This will prevent the item from being given on join, respawn, world-change, and region-enter. This is helpful if you only wish to get the item using /itemjoin get <item>.
+* **disabled** - This will prevent the item from being given on join, respawn, world-switch, and region-enter. This is helpful if you only wish to get the item using /itemjoin get <item>.
 
 Here is an example of an item with all triggers;
 ```
@@ -380,7 +380,7 @@ items:
   ultra-item:
     id: DIAMOND_SWORD
     slot: 0
-    triggers: join, respawn, world-change, region-enter, gamemode-switch
+    triggers: join, respawn, world-switch, region-enter, gamemode-switch
     enabled-regions: region1
     enabled-worlds: world
   second-item:
@@ -415,7 +415,7 @@ Gamemode-Switch example;
 
 ## Defining Gamemode Limitations
 
-Setting up an item to be limited to a specific gamemode is fairly easy, any item that is defined under limit-modes will be allowed to have the specified item. If a limit-mode is set to a specific item, the player will only be given the items if they are in the defined gamemode upon an action defined by the triggers. If you wish to actively give and remove the item based on a player gamemode rather than upon join/world-change/respawn/region you can add the Gamemode-Switch TRIGGER which will active make sure you have the correct items for your defined limit-modes.
+Setting up an item to be limited to a specific gamemode is fairly easy, any item that is defined under limit-modes will be allowed to have the specified item. If a limit-mode is set to a specific item, the player will only be given the items if they are in the defined gamemode upon an action defined by the triggers. If you wish to actively give and remove the item based on a player gamemode rather than upon join/world-switch/respawn/region you can add the Gamemode-Switch TRIGGER which will active make sure you have the correct items for your defined limit-modes.
 
 
 Simply ass the limit-modes identifier as shown;
@@ -427,7 +427,7 @@ An example item that you can only get in SURVIVAL and ADVENTURE mode;
     name: '&fArrow'
     count: 32
     limit-modes: SURVIVAL, ADVENTURE
-    triggers: join, respawn, world-change
+    triggers: join, respawn, world-switch
     enabled-worlds: world, world_nether, world_the_end
 ```
 
@@ -570,7 +570,7 @@ random-item:
     commands-sequence: RANDOM_SINGLE
     commands-cooldown: 5
     cooldown-message: '&7[&eItemJoin&7] &a[%item%&a] &cis on cooldown for &a%timeleft% &cseconds..'
-    triggers: join, respawn, world-change, region-enter
+    triggers: join, respawn, world-switch, region-enter
     permission-node: 'itemjoin.ultra'
     enabled-worlds: world, world_nether, world_the_end
 ```
@@ -1160,7 +1160,7 @@ Example of an item with Animated Skull-Texture;
       - '&7You can create your own skull texture'
       - '&7and apply it to a skull item!'
     itemflags: inventory-modify, death-drops, self-drops, animate
-    triggers: join, respawn, world-change
+    triggers: join, respawn, world-switch
     enabled-worlds: world, world_nether, world_the_end
 ```
 Example of an item with Animated Skull-Owner;
@@ -1173,7 +1173,7 @@ Example of an item with Animated Skull-Owner;
       2: 'RockinChaos'
       3: 'Notch'
     itemflags: animate
-    triggers: join, respawn, world-change
+    triggers: join, respawn, world-switch
     enabled-worlds: world, world_nether, world_the_end
 ```
 Example of an item with Animated Material;
@@ -1189,7 +1189,7 @@ Example of an item with Animated Material;
     slot: Arbitrary, Arbitrary, Arbitrary, Arbitrary
     name: '&f'
     itemflags: inventory-modify, placement, animate
-    triggers: join, world-change
+    triggers: join, world-switch
     enabled-worlds: world, world_nether, world_the_end
 ```
 Better example item;
@@ -1215,7 +1215,7 @@ Better example item;
       - '<delay:60>&cHealth: %player_health%'
       - '&cFood Level: %player_food%'
     itemflags: death-drops, animate
-    triggers: join, respawn, world-change
+    triggers: join, respawn, world-switch
     enabled-worlds: world, world_nether, world_the_end
 ```
 ![](https://i.imgur.com/VdwK6yK.gif)
