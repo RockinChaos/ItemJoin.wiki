@@ -312,7 +312,8 @@ These are custom itemflags, all itemflags with description are listed below, Ite
 * **vanilla-control** - Allows the item to be given as a vanilla item although, commands, itemflags, and other ItemJoin features will still continue to function. There will be no DataTags or ItemJoin item identifiers on the item, so the item can be given by another plugin (created by another plugin and given) and ItemJoin will still see it as an ItemJoin item. The downside is that if players have access to color codes and lore modification plugins they can rename a regular item to an ItemJoin item and it will function as such. Use with caution.
 * **ip-limit** - This will only give the item after checking the IP of a player, so if someone has already joined and then joins with an alt the alt will not get the item, preventing players from loading up on free items. This will limit the item to the player's IP address.
 * **unbreakable** - Set the item as INDESTRUCTIBLE!
-* **hide-attributes** - Hides ALL attributes, such as firework color, damage the item does, enchantments. (Hides everything from lore except the custom lore).
+* **hide-attributes** - only hides attribute tags such as armor points and attack speed.
+* **hide-flags** - Hides ALL ALTERNATE attributes, such as firework color, damage the item does, and enchantments. (Hides everything from lore except the custom lore and the armor/attack speed).
 * **hide-durability** - Hides the durability bar from the item by setting the item as Unbreakable.
 * **glowing** - Gives the item the "enchanted" glowing effect.
 * **stackable** - Allows items that are not stackable to be stacked up to x64. This is done automatically on pickup, click-drag, and shift+click.
