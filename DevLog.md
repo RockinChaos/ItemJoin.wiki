@@ -23,6 +23,9 @@ ItemJoin-v6.0.0-SNAPSHOT
   * You will now receive a warning if you are using ItemJoin on an unsupported version of Minecraft.
   * This will cause the plugin to enter compatibility mode and attempt to function as normal (although not guaranteed).
 * PlaceholderAPI support for Enchantments.
+* Teleport trigger
+  * You can now give players items upon teleporting to new locations.
+  * This also applies to the Active-Commands in the config.yml.
 * /itemjoin dump
   * Thank goodness, I can finally debug bug reports.
 * hide-enchants itemflag.
@@ -40,6 +43,9 @@ ItemJoin-v6.0.0-SNAPSHOT
 **Fixed:**
 * A bug that made items from recipes lose their properties.
 * Items that are supposed to be in the player's crafting menu would be moved to the hotbar.
+* Misc NBT bugfix.
+* `/itemjoin getall` bugfix (console).
+* Server crashing bugfix.
 * ItemMap fetching bugfix.
   * Now more simple and more likely to return an ItemMap instead of null.
 * Enchantment level checking
