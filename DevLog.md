@@ -46,11 +46,13 @@ ItemJoin-v6.0.0-SNAPSHOT
 * Misc NBT bugfix.
 * `/itemjoin getall` bugfix (console).
 * Server crashing bugfix.
+* Duplicate condition fail-messages being sent if more than one command was specified in a list.
 * ItemMap fetching bugfix.
   * Now more simple and more likely to return an ItemMap instead of null.
 * Enchantment level checking
   * If the level is detected to be below 1 it will automatically set the level as 1.
 * Animation / Dynamic bugfixes.
+* Major WorldGuard rework/bugfix.
 * ItemCommands bugfix.
 * on-equip bugfix.
   * Now properly only functions on right-clicking.
