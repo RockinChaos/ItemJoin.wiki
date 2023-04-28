@@ -40,8 +40,10 @@ ItemJoin-v6.0.0-SNAPSHOT
 * ignoreErrors in the config.yml.
   * Setting this to true will prevent admins from receiving messages upon login and reloading about ItemJoin errors.
 
+
 **Fixed:**
 * A bug that made items from recipes lose their properties.
+* 2x2 crafting recipe bugfix.
 * Items that are supposed to be in the player's crafting menu would be moved to the hotbar.
 * Misc NBT bugfix.
 * `/itemjoin getall` bugfix (console).
@@ -61,7 +63,6 @@ ItemJoin-v6.0.0-SNAPSHOT
 * Menu bugfixes.
 
 
-
 **Changed:**
 * Major plugin recode.
   * Now implements the use of the "ChaosCore" API.
@@ -69,7 +70,11 @@ ItemJoin-v6.0.0-SNAPSHOT
 * Default config.yml no longer uses the console executor to set players to creative, instead it is now permission-based.
 * ChestSort Support.
   * If the player instance returns null (cannot find the player) then the ChestSort event is ignored and ItemJoin items are allowed to be moved.
+* Model-Data now supports Placeholders.
+* Reworked potions, now they even get the proper potion skin related to their potion effect!
 
 
 **Removed:**
-* ...
+* Slot identifier from NBT Tags.
+  * This is simply just no longer needed and causes unnecessary headaches.
+  * The items (node name) specified as the path of the item are used instead to identify the item features.
