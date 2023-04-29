@@ -8,7 +8,7 @@ ItemJoin-v6.0.0-RELEASE
 ## Changelog
 
 **Added:**
-* Minecraft 1.19.3 Support.
+* Minecraft 1.19.4 Support.
 * NMS Check.
   * You will now receive a warning if you are using ItemJoin on an unsupported version of Minecraft.
   * This will cause the plugin to enter compatibility mode and attempt to function as normal (although not guaranteed).
