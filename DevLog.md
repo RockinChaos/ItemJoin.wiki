@@ -39,16 +39,20 @@ ItemJoin-v6.0.0-SNAPSHOT
 * Portuguese language (pt-lang.yml) thanks to DeskTecc.
 * ignoreErrors in the config.yml.
   * Setting this to true will prevent admins from receiving messages upon login and reloading about ItemJoin errors.
+* Grindstone to the item-modifiable itemflag.
 
 
 **Fixed:**
 * A bug that made items from recipes lose their properties.
+* Bug that prevented crafting slots from being cleared using clear-items.
+* Bug with specific slots being able to bypass the item-modifiable itemflag.
 * 2x2 crafting recipe bugfix.
 * Items that are supposed to be in the player's crafting menu would be moved to the hotbar.
 * Misc NBT bugfix.
 * `/itemjoin getall` bugfix (console).
 * Server crashing bugfix.
 * Duplicate condition fail-messages being sent if more than one command was specified in a list.
+* Condition fail-messages being sent when using a command action that wasn't even sent...
 * ItemMap fetching bugfix.
   * Now more simple and more likely to return an ItemMap instead of null.
 * Enchantment level checking
