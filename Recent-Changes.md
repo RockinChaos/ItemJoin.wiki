@@ -2,6 +2,19 @@
 ---
 
 <p align="center">
+ItemJoin-v6.0.1-RELEASE
+</p>
+
+## Changelog
+
+**Fixed:**
+* Major bug preventing the SQL data from being loaded (breaking multiple features).
+* Database purging bug.
+* Enchant glowing bug on legacy Minecraft versions.
+
+---
+
+<p align="center">
 ItemJoin-v6.0.0-RELEASE
 </p>
 
