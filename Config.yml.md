@@ -143,6 +143,8 @@ This was implemented because some server owners were using the * permission node
 
 > ItemJoin - Specifies only ItemJoin items to be the items cleared.
 
+> Vanilla - Specifies only normal items to be the items cleared, (clears all items excluding ItemJoin items).
+
 > All - Specifies any item within the player's inventory to be cleared.
 
 
