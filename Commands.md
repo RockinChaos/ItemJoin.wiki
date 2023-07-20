@@ -7,6 +7,7 @@
 * [/itemjoin enable](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-enable)
 * [/itemjoin disable](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-disable)
 * [/itemjoin purge](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-purge)
+* [/itemjoin dump](https://github.com/RockinChaos/ItemJoin/wiki/Commands#itemjoin-dump)
 
 <p align="center">
 Permissions <b>with</b> a check mark are enabled for all players by default.
@@ -347,3 +348,16 @@ Purges ALL data or the specified data from the database file for ALL players or 
 /itemjoin purge first-commands
 /itemjoin purge first-commands RockinChaos
 ```
+---
+#### `/itemjoin dump`
+**Description**:  
+Makes a dump of important information, like your items.yml or server version. Use when reporting bugs.
+
+**Permission(s)**:
+* - [ ] `itemjoin.dump`
+
+**Example(s)**:  
+```
+/itemjoin dump
+```
+---
