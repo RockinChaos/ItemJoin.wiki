@@ -300,6 +300,21 @@ items:
     enabled-worlds: All
 ```
 
+However, what if you actually need a way to disable items in certain worlds, because for example you have a plugin that lets your players claim their own worlds? Well, ItemJoin got you covered. ``disabled-worlds`` will disable ItemJoin items in all worlds that are defined.
+
+Here is an example;
+```
+items:
+  any-text:
+    id: 284
+    slot: 0
+    disabled-worlds: world_name_here, another_world_name
+  wheat-item:
+    id: WHEAT
+    slot: 4
+    disabled-worlds: world, world_nether, world_the_end
+```
+
 ## Defining an Items ItemFlags
 
 Itemflags allow HUGE modifications to the items. All you have to do to add itemflags to an item is adding the itemflags identifier to the item as shown below.
@@ -314,10 +329,12 @@ These are custom itemflags, all itemflags with description are listed below, Ite
 * **unbreakable** - Set the item as INDESTRUCTIBLE!
 * **hide-attributes** - only hides attribute tags such as armor points and attack speed.
 * **hide-flags** - Hides ALL ALTERNATE attributes, such as firework color, damage the item does, and enchantments. (Hides everything from lore except the custom lore and the armor/attack speed).
+* **hide-enchants** - Hides the list of enchantments from the item's lore.
 * **hide-durability** - Hides the durability bar from the item by setting the item as Unbreakable.
 * **glowing** - Gives the item the "enchanted" glowing effect.
 * **stackable** - Allows items that are not stackable to be stacked up to x64. This is done automatically on pickup, click-drag, and shift+click.
 * **selectable** - Any item with this itemflag will not be allowed to be selected. If the item is selected the player has about a half-second to move past the item or it will automatically jump to the next available item in the direction the player was originally scrolling.
+* **no-hat** - Prevents the ItemJoin item from being used as a helmet via Essential's /hat command.
 * **placement** - Prevents this item from being placed if it is a BLOCK, or if the item is being placed in an item-frame.
 * **inventory-modify** - Prevents this item from being moved, placed in an item frame, or switched to offhand in the player's inventory.
 * **dynamic** - This will allow the item to dynamically update every 100 ticks by default, changing any previous placeholder values to the now up-to-date values. See how to set up dynamic items below.
@@ -332,7 +349,7 @@ These are custom itemflags, all itemflags with description are listed below, Ite
 * **inventory-close** - If an inventory is open while the player interacts with the item, it will close this inventory.
 * **item-repairable** - This will block the usage of the specified ItemJoin item in an anvil repair recipe. If this itemflag is also used on a consumable recipe item such as a diamond the itemflag will still prevent the repair of an item.
 * **item-craftable** - This will block the usage of the specified ItemJoin item in a crafting recipe via the crafting table or the player's own personal crafting menu. If an item using this itemflag is placed in either of those following locations the item will be automatically moved back to the first available slot of the player's inventory.
-* **item-modifiable** - This will prevent the specified item from being modified via an ANVIL or ENCHANTING.
+* **item-modifiable** - This will prevent the specified item from being modified via an ANVIL, ENCHANTING or a GRINDSTONE.
 * **always-give** - This will always give the specified ItemJoin item when a player acts upon one of the defined triggers such as on join. This itemflag also has multiple functions, allowing the hasItem restriction bypass on the regular `/itemjoin get <item>` and `/itemjoin get <item> <player>` with no amount being specified.
 * **auto-remove** - Upon performing one of the defined triggers for the item, if the custom item is found in the player's inventory and is in a world which is not defined under the enabled-worlds it will be automatically removed. This best works with the `world-switch` trigger that way when players switch to a world that is not enabled for the item, it will simply be removed.
 * **give-next** - This will function similar to the Arbitrary slot idea, any item with a dedicated number slot from 0 to 35 with this itemflag will function as normal if the dedicated slot is empty. However, if it is full, it will give the item in the next available slot AFTER the preceding dedicated slot. The Arbitrary would simply give the item to the first available slot rather than the slot after the dedicated slot.
@@ -373,6 +390,7 @@ These are custom triggers, all triggers with description are listed below.
 * **region-access** - This will give the item upon entering a region and **WILL** remove it upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
 * **region-remove** - This will remove the item upon entering a region and will **NOT** add it back upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
 * **region-egress** - This will remove the item upon entering a region and **WILL** add it back upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
+* **teleport** - This will give the item whenever a player teleports from one location to another.
 * **disabled** - This will prevent the item from being given on join, respawn, world-switch, and region-enter. This is helpful if you only wish to get the item using /itemjoin get <item>.
 
 Here is an example of an item with all triggers;
