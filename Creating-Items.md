@@ -1291,6 +1291,7 @@ Example Block Drops item that could potentially be dropped from a GOLD_ORE or mo
 * You can specify a recipe for a custom item.
 * To define a recipe, you must specify the shape with the ingredient characters, as well as the ingredients with their characters. The ingredients expect a single character followed by the material input. See the example item below.
 * Recipe shapes are quite diverse and can be defined in unique shapes as shown.
+* You may require a player to put more then one item in a single slot to craft an item. This would look like this: ``- 'I:IRON_INGOT:#3'``
 * X Stands for Air, do NOT include X in the 'ingredients' below.
 
 Examples of Recipe usages, these are ways to allow the user to craft the item, you can only choose one, you can restrict an item to a 3x3 bench or keep it a 2x2 size for crafting in a player inventory:
@@ -1342,6 +1343,34 @@ Example;
     - 'B:bungee-item' # B Stands for the custom bungee-item.
 ```
 
+Furthermore, you may also define multiple recipes for a single item. To do this, simply assign a unique number to each recipe.
+
+Here is an example;
+```
+  recipe-item:
+    id: BEDROCK
+    slot: ARBITRARY
+    name: '&6Essence'
+    lore:
+    - '&7Shhhh don''t tell anyone...'
+    recipe:
+      '1':
+      - 'XAX'
+      - 'DXB'
+      - 'XCX'
+      '2':
+      - 'XAX'
+      - 'EXE'
+      - 'XFX'
+    ingredients:
+      - 'A:COAL'
+      - 'B:IRON_INGOT'
+      - 'C:DIAMOND'
+      - 'D:EMERALD'
+      - 'E:GOLD_INGOT'
+      - 'F:NETHER_STAR'
+    triggers: DISABLED
+```
 ## ShulkerBox Nesting
 
 * You can now define EXISTING custom items inside a Shulkerbox.
