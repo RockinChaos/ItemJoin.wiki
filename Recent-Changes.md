@@ -2,6 +2,29 @@
 ---
 
 <p align="center">
+ItemJoin-v6.0.2-RELEASE
+</p>
+
+## Changelog
+
+**Added:**
+* 1.20/1.20.1 Support
+* ALLAY support to the item-store itemflag.
+  * ALLAYs will no longer be able to take your item if the item is using the item-store itemflag.
+
+
+**Fixed:**
+* VirusTotal (False Flag) bugfix.
+* Major SQL/Database bugfixes.
+* Legacy skull items bugfix.
+
+
+**Changed:**
+* The glowing itemflag will now only register the glowing enchantment when the itemflag is actually used.
+
+---
+
+<p align="center">
 ItemJoin-v6.0.1-RELEASE
 </p>
 
