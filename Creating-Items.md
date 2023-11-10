@@ -388,7 +388,7 @@ These are custom triggers, all triggers with description are listed below.
 * **gamemode-switch** - This works well with the limit-modes identifier, however, it will work without it. If the player switches to a gamemode that is not defined in the limit-mode this trigger will remove the item from the player's inventory. If the player is missing an item that is defined by the limit-modes it will be given if they are switching to the correct gamemode.
 * **region-enter** - This will give the item upon entering a region and will **NOT** remove this when exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
 * **region-access** - This will give the item upon entering a region and **WILL** remove it upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
-* **region-remove** - This will remove the item upon entering a region and will **NOT** add it back upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
+* **region-leave** - This will give the item upon leaving an enabled-region, you must have WorldGuard set to true and have enabled-regions listed for the item.
 * **region-egress** - This will remove the item upon entering a region and **WILL** add it back upon exiting, you must have WorldGuard set to true and have enabled-regions listed for the item.
 * **teleport** - This will give the item whenever a player teleports from one location to another.
 * **disabled** - This will prevent the item from being given on join, respawn, world-switch, and region-enter. This is helpful if you only wish to get the item using /itemjoin get <item>.
@@ -405,7 +405,7 @@ items:
   second-item:
     id: PAPER
     slot: 1
-    triggers: disabled, region-remove
+    triggers: disabled, region-leave
     enabled-regions: region2
     enabled-worlds: world
 ``` 
