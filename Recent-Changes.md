@@ -55,6 +55,7 @@ ItemJoin-v6.0.3-RELEASE
 * Implemented a "query" test in the menu.
   * Currently only setting the name of the item triggers the new query menu.
 
+
 **Removed:**
 * BetterNick dependency support.
   * It's a dead plugin that can't be downloaded anymore, use NickAPI instead.
