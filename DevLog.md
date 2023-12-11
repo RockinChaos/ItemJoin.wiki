@@ -18,16 +18,26 @@ ItemJoin-v6.0.4-SNAPSHOT
 ## Changelog
 
 **Added:**
-* .
+* 1.20.3/1.20.4 Support.
+  * Note that old JSON books will likely break!
+  * Note that old items with the glowing itemflag will likely break!
 
 
 **Fixed:**
-* .
+* Null check bug fixes for Legacy Minecraft.
+* Java 8 support.
+  * Some newer methods were accidentally implemented resulting in errors in Java 8.
+* Death-drops bugfix with multi-slots.
 
 
 **Changed:**
-* .
+* `enchantment:` and `enchantments:` are now acceptable on an item.
+  * Previously only `enchantment:` would function.
+* `/itemjoin dump` has been switched to a self-hosted paste alternative.
+  * Pastebin has been dropped, mainly because of it being blocked in quite a few regions.
 
 
 **Removed:**
-* .
+* Minecraft 1.7 support.
+  * According to statistics, nobody is using this version and it was A PAIN to support.
+  * There is no reason to be using this instead Minecraft 1.8 should be used to avoid combat mechanics...
