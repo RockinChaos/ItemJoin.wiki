@@ -4,9 +4,10 @@
 <p align="center">
 If you feel like something is missing and needs to be added or clarified please send me a message on <a href="https://www.spigotmc.org/conversations/add?to=RockinChaos">spigot</a> or <a href="https://discord.gg/D5FnJ7C">join our discord server</a> and I will add it.​
 </p>
-<p align="center">
-If you are having troubles setting up the items, such as spacing or not knowing what an item really needs to function properly, you can put the item that you want to be given in your inventory and type the command: <b>/itemjoin menu <item-name></b>, click the friendly little hopper and drop the item onto the hopper! You will then be able to modify and save it to the items.yml.
-​</p>
+
+> \[!NOTE]
+>
+>If you are having troubles setting up the items, such as spacing or not knowing what an item really needs to function properly, you can put the item that you want to be given in your inventory and type the command: <b>/itemjoin menu <item-name></b>, click the friendly little hopper and drop the item onto the hopper! You will then be able to modify and save it to the items.yml.
 
 ---
 **Index:**
