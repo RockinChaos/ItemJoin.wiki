@@ -429,8 +429,8 @@ Gamemode-Switch example;
 * This is set up by defining `attributes` followed by `{ATTRIBUTE:VALUE}`, you can define multiple attributes separated by a comma.
 * Example usage; `attributes: '{GENERIC_ATTACK_DAMAGE:15.2}, {GENERIC_ATTACK_SPEED:19.0}'`
 * These attributes work on Minecraft versions as early as 1.8 to the latest 1.16.2. They do change names so it's best to use the `/itemjoin menu` for this.
-* For current 1.16.2 attributes see; [Spigot Link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html).
-* Legacy JavaDocs can be found here; [CG Link](https://craftationgaming.com/javadocs/).
+* For current 1.16.2 attributes see; [Spigot Link](https://hub.spigotmc.org/api/javadocs/spigot/org/bukkit/attribute/Attribute.html).
+* Legacy JavaDocs can be found here; [CG Link](https://craftationgaming.com/api/javadocs/).
 
 
 ## Defining Gamemode Limitations
