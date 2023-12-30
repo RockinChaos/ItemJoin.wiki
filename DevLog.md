@@ -56,6 +56,8 @@ ItemJoin-v6.0.4-SNAPSHOT
   * Typically only occurred if you had an item with the `vanilla` itemflag defined and tried to craft items.
 * Implemented fall-back toggle messages into the lang.yml files.
   * Furthermore the plugin prefix has been removed from custom toggle messages that are defined per-item.
+* CheckforUpdates bugfix.
+  * Just wasn't working, accidentally hard-coded instead of checking config.yml.
 
 
 **Changed:**
