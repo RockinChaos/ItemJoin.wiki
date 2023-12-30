@@ -46,7 +46,6 @@ ItemJoin-v6.0.4-SNAPSHOT
     on-kill:
       - 'message: &aYou killed a player!'
 ```
-* 
 
 **Fixed:**
 * Null check bug fixes for Legacy Minecraft.
