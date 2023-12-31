@@ -49,6 +49,7 @@ ItemJoin-v6.0.4-SNAPSHOT
 * CheckforUpdates bugfix.
   * Just wasn't working, accidentally hard-coded instead of checking config.yml.
 * GameProfiles/PlayerProfiles are now properly cached.
+* Auto Chat-Tab-Completion for the upgrade command. Was still set to autoupdate which no longer exists.
 
 
 **Changed:**
