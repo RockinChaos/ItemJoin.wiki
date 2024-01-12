@@ -2,6 +2,24 @@
 ---
 
 <p align="center">
+ItemJoin-v6.0.5-SNAPSHOT
+</p>
+
+## Changelog
+
+**Added:**
+* `dynamic-count` itemflag.
+  * Automatically sets the items count back to its original defined stack size defined in the items.yml.
+  * The `dynamic` or `animate` itemflag must be enabled for this to function.
+  * This was originally a feature by default but now must be specified via this new itemflag.
+
+**Fixed:**
+* SkinsRestorer API bugs...
+* Hex colors not properly functioning for custom book pages or the `messages` command identifier.
+
+---
+
+<p align="center">
 ItemJoin-v6.0.4-SNAPSHOT
 </p>
 
