@@ -12,6 +12,8 @@ ItemJoin-v6.0.5-SNAPSHOT
   * Automatically sets the items count back to its original defined stack size defined in the items.yml.
   * The `dynamic` or `animate` itemflag must be enabled for this to function.
   * This was originally a feature by default but now must be specified via this new itemflag.
+* `color` option for JSON books.
+  * Specify the text and then the color as such; `<text:Hello World!><color:#663e10>`
 
 **Fixed:**
 * SkinsRestorer API bugs...
