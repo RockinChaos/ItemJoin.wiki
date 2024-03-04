@@ -8,11 +8,6 @@ If you <a href="https://github.com/RockinChaos/ItemJoin/issues">open a bug repor
 ![](https://i.imgur.com/GiyZu8u.png)<br>
 </p>
 
----
-<h1 align="center"> ⚠️ Attention ⚠️ </h1>
-<p align="center"> This section is undergoing a rewrite. Information may be missing or incomplete until work has been finished </p>
-
----
 
 **Index:**
 * [Item Permission Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-item-permissions)
@@ -173,5 +168,3 @@ This will set the user who ran the item command to creative.
 If your issue is not listed please send me a direct message on Spigot or open a bug report on [ItemJoin's Github Repository](https://github.com/RockinChaos/ItemJoin/issues) and I will get back to you ASAP. If you need to get a hold of me quickly, feel free to join the [Discord Server](https://discord.gg/D5FnJ7C)!
 
 <br />
-
-<h3>--- Revamp ends here for now ---</h3>
