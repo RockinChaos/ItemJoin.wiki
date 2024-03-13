@@ -151,9 +151,12 @@ This will set the user who ran the item command to creative.
 <b>Solution:</b> This usually means that either your inventory is full, or the slot where your custom item is suppused to be is occupied. To prevent this from happening you have three options in form of [itemflags](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-an-items-itemflags). Use either ``Overwrite``, ``give-next`` or ``move-next``. Click the blue "itemflags" link to navigate to the itemflag section to find out what each flag does, and how to use them.
 
 ## > Knowledge Book Issues
-<b>Scenario:</b> I am trying to use the knowledge book as a custom item, but the server console is getting spammed.
+<b>Scenario:</b> I am trying to use the knowledge book as a custom item, but the server console is getting spammed by a `tag not valid` error.
 
-<b>Solution:</b> The knowledge book is known to cause errors with ItemJoin. Unfortunately there is nothing we can do about it, because of how the book is coded. Still, it should not cause any game-breaking problems using it. But if you absolutely must use it, never use it with the ``cancel-events`` itemflag, because for some reason it will consume the item if you do.
+<b>Solution:</b> The knowledge book is known to cause errors with ItemJoin. Unfortunately, there is nothing we can do about it, because of how the book is coded by Mojang. This is because consuming an empty knowledge book throws this error. Still, it should not cause any game-breaking problems using it. If you do not want the item to be consumed use the `cancel-events` itemflag as this will prevent consumption and also prevent the `tag not valid` error since the book is not consumed.
+
+
+---
 
 <br><b>Trivia:</b>
 
