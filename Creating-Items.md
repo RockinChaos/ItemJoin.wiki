@@ -359,7 +359,7 @@ These are custom itemflags, all itemflags with description are listed below, Ite
 * **death-keep** - Retains the custom item on-death so it will exist in the player's inventory upon respawn. Note: This will add the **respawn** trigger to your item.
 * **teleport** - Teleport Arrows, adding this itemflag will make it so the player is teleported to the arrows' landing location when fired by a `BOW` or `CROSSBOW`.
 * **allow-modifications** - Allows the item to still function as a normal ItemJoin item if the ENCHANTMENTS, BOOK PAGES, NAME, LORE, and item COUNT are modified by the player or a plugin.
-* **overwrite** - This will perform exactly the same as the items-Overwrite boolean in the items.yml except it is item-specific. Applying this itemflag to the item will prevent that specific item from overwriting any other items in the player's inventory whether they are ItemJoin related or not. This itemflag will take priority over the items-Overwrite boolean.
+* **overwrite** - This will perform exactly the same as the items-Overwrite boolean in the items.yml except it is item-specific. Applying this itemflag to the item will allow it to overwrite any other items in its designated slot. This itemflag will take priority over the items-Overwrite boolean.
 * **AllowOpBypass** - This would allow the user IF THEIR OP to bypass most of these itemflags. It will work on ALL non-item modifying flags. This would NOT work on unbreakable, hide-attributes, stuff like that.
 * **CreativeBypass** - This would allow the user IF THEY'RE IN CREATIVE MODE to bypass most of these itemflags. It will work on ALL non-item modifying flags. This would NOT work on unbreakable, hide-attributes, stuff like that.
 
