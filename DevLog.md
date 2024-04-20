@@ -20,12 +20,21 @@ ItemJoin-v6.0.6-SNAPSHOT
 **Added:**
 * `on-drop` item command.
   * If you drop an item with on-drop command(s) specified these will execute.
+  * Example;
+```
+  example-item:
+    id: DIAMOND_SWORD
+    slot: 0
+    on-drop:
+      - 'message: &cCome back! You left me behind!'
+```
 * `model-data`, `durability`, and `data` saving using the in-game menu.
   * Previously this information was not saved when trying to import an existing item.
 * Snapshot update checking.
   * If you ever download a snapshot from our [integration server](https://ci.craftationgaming.com/downloads) ItemJoin now checks for updates to see if a new snapshot is available.
   * If a snapshot update is found it can be automatically fetched via `/itemjoin upgrade`.
   * Additionally, if a snapshot is outdated because it has officially hit the release stage, you will be moved off of the snapshot branch to update to the official release. You will **not** be automatically moved to the next snapshot branch (Aka v6.0.6 to v6.0.7). If you wish to move to the new snapshot versioning you will need to manually download it. This is done to encourage updating to the official release since initial snapshots after an official release are typically unstable.
+
 
 **Fixed:**
 * Bug with custom items being held in a cursor was not being removed.
@@ -61,6 +70,7 @@ ItemJoin-v6.0.6-SNAPSHOT
   * Some item types were being detected as ItemJoin items because they had NBT data even though it didn't match ItemJoin's data.
   * NBT data is now properly checked and verified.
 * Miscellaneous Menu bug fixes.
+
 
 **Changed:**
 * `death-keep` itemflag.
