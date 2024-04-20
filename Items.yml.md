@@ -2,7 +2,7 @@
 ---
 
 <p align="center">
-This is a quick overview of the <a href="https://github.com/RockinChaos/ItemJoin/blob/master/files/configs/items.yml">default items.yml configuration</a>.
+This is a quick overview of the <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/configs/items.yml">default items.yml configuration</a>.
 </p>
 
 <p align="center">
