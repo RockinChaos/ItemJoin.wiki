@@ -2,11 +2,11 @@
 ---
 
 <p align="center">
-This is a quick overview of the <a href="https://github.com/RockinChaos/ItemJoin/blob/master/files/locale/en-lang.yml">default lang.yml configuration</a>.
+This is a quick overview of the <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/en-lang.yml">default lang.yml configuration</a>.
 </p>
 
 <p align="center">
-This is the same for all different types of language version. The available languages are <a href="https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/en-lang.yml">English</a>, <a href="https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/es-lang.yml">Spanish</a>, <a href="https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/tw-lang.yml">Traditional Chinese</a>, and <a href="https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/cn-lang.yml">Simplified Chinese</a>.
+This is the same for all different types of language versions. The available languages are <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/en-lang.yml">English</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/es-lang.yml">Spanish</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/ru-lang.yml">Russian</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/pt-lang.yml">Portuguese</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/nl-lang.yml">Dutch</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/it-lang.yml">Italian</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/fr-lang.yml">French</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/tw-lang.yml">Traditional Chinese</a>, and <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/cn-lang.yml">Simplified Chinese</a>.
 </p>
 
 <p align="center">
