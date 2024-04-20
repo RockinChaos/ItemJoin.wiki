@@ -10,7 +10,7 @@
 * [Prevent](https://github.com/RockinChaos/ItemJoin/wiki/Config.yml#prevent) - This determines if the action is allowed for all items in the specified worlds.
 
 <p align="center">
-This is a quick overview of the <a href="https://github.com/RockinChaos/ItemJoin/blob/master/files/configs/config.yml">default config.yml configuration</a>.
+This is a quick overview of the <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/configs/config.yml">default config.yml configuration</a>.
 </p>
 
 ---
@@ -21,7 +21,7 @@ This is a quick overview of the <a href="https://github.com/RockinChaos/ItemJoin
 
 #### Language: 'English'
 > This identifies the language that ItemJoin will use as well as the lang file that it will generate.
-Current, the available languages are [English](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/en-lang.yml), [Spanish](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/es-lang.yml), [Russian](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/ru-lang.yml), [French](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/fr-lang.yml), [Dutch](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/nl-lang.yml), [Traditional Chinese](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/tw-lang.yml), and [Simplified Chinese](https://github.com/RockinChaos/ItemJoin/blob/master/files/locales/cn-lang.yml). However, editing the en-lang.yml can allow you to modify the English language to what you prefer.
+Current, the available languages are <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/en-lang.yml">English</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/es-lang.yml">Spanish</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/ru-lang.yml">Russian</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/pt-lang.yml">Portuguese</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/nl-lang.yml">Dutch</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/it-lang.yml">Italian</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/fr-lang.yml">French</a>, <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/tw-lang.yml">Traditional Chinese</a>, and <a href="https://github.com/RockinChaos/ItemJoin/tree/master/src/main/resources/files/locales/cn-lang.yml">Simplified Chinese</a>. However, editing the en-lang.yml can allow you to modify the English language to what you prefer.
 
 
 ## General
