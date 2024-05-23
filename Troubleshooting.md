@@ -19,6 +19,7 @@ If you <a href="https://github.com/RockinChaos/ItemJoin/issues">open a bug repor
 * [Compass Warp Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-compass-warp-issues)
 * [Item Overwrite Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-item-overwrite-issues)
 * [Knowledge Book Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-knowledge-book-issues)
+* [CMI Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-cmi-issues)
 ---
 
 <br />
@@ -155,6 +156,10 @@ This will set the user who ran the item command to creative.
 
 <b>Solution:</b> The knowledge book is known to cause errors with ItemJoin. Unfortunately, there is nothing we can do about it, because of how the book is coded by Mojang. This is because consuming an empty knowledge book throws this error. Still, it should not cause any game-breaking problems using it. If you do not want the item to be consumed use the `cancel-events` itemflag as this will prevent consumption and also prevent the `tag not valid` error since the book is not consumed.
 
+## > CMI Issues
+<b>Scenario:</b> I am trying to use /clear with CMI, but ItemJoin items won't be removed.
+
+<b>Solution:</b> By default, CMI will ignore any ItemJoin item from the /clear command. If you want the items to be clearable with CMI, you need to edit your CMI config.yml. Simply find the lines ```- NBT:ItemJoin.Name``` and ```- NBT:ItemJoin Name``` and remove them. Save the config and use ```/cmi reload```. ItemJoin items will now be included in the /clear command.
 
 ---
 
