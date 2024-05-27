@@ -70,6 +70,13 @@ ItemJoin-v6.0.6-SNAPSHOT
   * Some item types were being detected as ItemJoin items because they had NBT data even though it didn't match ItemJoin's data.
   * NBT data is now properly checked and verified.
 * Miscellaneous Menu bug fixes.
+* Bug with how items are displayed as loaded.
+  * The incorrect number of items successfully loaded were listed in console at startup.
+  * All items would be listed if they were successfully read instead of listing items that were successfully loaded into memory.
+* `disposable` itemflag duplication bugfix.
+  * Items using the `disposable` itemflag but not having the `item-store` itemflag defined could result in item duplication when storing the item into chests or clicking on item-frames, armor stands, and other entities.
+* Major recipe bugfix for recipes with custom ItemJoin items defined.
+  * These simply wouldn't work and would break the default crafting table functionality.
 
 
 **Changed:**
@@ -77,6 +84,11 @@ ItemJoin-v6.0.6-SNAPSHOT
   * This now functions more as a death-keep itemflag as the name implies.
   * Only items that currently exist at the time of death with the death-keep itemflag will be kept upon respawning.
   * If they do not meet the conditions to be given (enabled-worlds, enabled-regions, or limit-modes) the item will not be kept.
+* PlayerAutoCraftEvent whitelisting.
+  * Plugins that utilize the PlayerAutoCraftEvent to open GUI menus can now request to be added to the whitelist.
+* Region triggers are now handled differently.
+  * Instead of checking the regions when entering/leaving them the regions are always checked on player movement every 10 ticks.
+  * This may result in higher timings but this makes the triggers more accurate reducing bugs and glitches.
 
 
 **Removed:**
