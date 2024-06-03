@@ -12,7 +12,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 </p>
 
 <p align="center">
-ItemJoin-v6.0.7-SNAPSHOT
+ItemJoin-v6.0.8-SNAPSHOT
 </p>
 
 ## Changelog
