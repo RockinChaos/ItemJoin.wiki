@@ -18,27 +18,17 @@ ItemJoin-v6.0.7-SNAPSHOT
 ## Changelog
 
 **Added:**
-* 
+* .
 
 
 **Fixed:**
-* 1.17.0 - 1.17.1 bug with not being able to join the server when defining a custom book item.
-* JSON Books being non-functional for Legacy Minecraft versions 1.8 - 1.20.4.
-* Legacy Minecraft animation spam when updating the Player Inventory.
-  * Even if no action was taken to the player inventory a force update was incorrectly triggered.
-* Legacy PotionMeta bug.
-  * ItemMeta was incorrectly specified in the reflection.
-* Another VirusTotal false-flag.
-  * This is very unlikely to happen again, the method has been entirely rewritten.
-* `commands-cost` bug.
-  * Users with a balance in the negatives (less than zero) would not be allowed to execute commands regardless of `commands-cost` being specified.
-  * `commands-cost` being set to zero or not defined now allows the commands to execute properly.
+* .
 
 
 
 **Changed:**
-* 
+* .
 
 
 **Removed:**
-* 
+* .
