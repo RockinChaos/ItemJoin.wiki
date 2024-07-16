@@ -21,6 +21,7 @@ If you feel like something is missing and needs to be added or clarified please 
 * [Defining an Items Enchants](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-an-items-enchants)
 * [Establishing ItemPermissions (Required!)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#establishing-itempermissions-required)
 * [Establishing ItemCommands](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#establishing-itemcommands)
+* [Creating Toggle Commands](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-toggle-commands)
 * [Custom Placeholders](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#custom-placeholders)
 * [Creating a Custom Book](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-book)
 * [Creating a Custom Firework](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-firework)
@@ -641,6 +642,28 @@ items:
     cooldown-message: '&7[&eItemJoin&7] &a[%item%&a] &cis on cooldown for &a%timeleft% &cseconds..'
     enabled-worlds: world
 ```
+
+## Creating Toggle Commands
+
+You can allow players to execute **one** of a list of command(s) to enable and disable a specific custom item for themselves. The command action `toggle:` must be defined followed by a command or list of commands. 
+
+You can also specify a `toggle-permission` so only certain players can toggle on/off the command, this does not apply to OP players. This can be anything, such as `fish.toggle`, in the example I simply use `itemjoin.compass.toggle`.
+
+You can also specify a custom `toggle-message` that is sent to the player when they execute the toggle command.
+
+In this example, if the user has `itemjoin.compass.toggle` and executes either the `compass` or `toggle compass` command then the item will be removed from their inventory and disabled. If they execute one of those two commands again it will be re-enabled and given to the player;
+```
+items:
+  toggle-item:
+    id: COMPASS
+    toggle:
+      - 'compass'
+      - 'toggle compass'
+    toggle-permission: 'itemjoin.compass.toggle'
+    toggle-message: '&7You have toggled your navigation compass!'
+    enabled-worlds: world
+```
+
 
 ## Custom Placeholders
 
