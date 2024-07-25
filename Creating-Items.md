@@ -33,7 +33,7 @@ If you feel like something is missing and needs to be added or clarified please 
 * [Creating a Custom Potion](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-potion)
 * [Creating a Custom Firework Charge](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-firework-charge)
 * [Creating a Custom Golden Apple (Effects)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-golden-apple-effects)
-* [Creating a Custom Golden Food (Effects)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-golden-food-effects)
+* [Creating a Custom Food (Effects)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-food-effects)
 * [Creating a Custom Banner (Patterns)](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-custom-banner-patterns)
 * [Creating Custom Dyed Armor](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-custom-dyed-armor)
 * [Creating a Teleport Arrow](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#creating-a-teleport-arrow)
