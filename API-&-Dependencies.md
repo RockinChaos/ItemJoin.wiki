@@ -14,7 +14,13 @@ ItemJoin does in-fact allow other plugins to hook into it if needed. All API opt
 
 Example of the API usage; 
 
-`me.RockinChaos.itemjoin.api.ItemJoinAPI.getItems(player)` - You can as a plugin developer, give all custom items to a player by hooking into ItemJoin's new API.
+```
+ItemJoinAPI itemAPI = new ItemJoinAPI();
+itemAPI.getItems(player);
+itemAPI.isCustom(item);
+itemAPI.isCustom(item, world);
+``` 
+You can as a plugin developer, give all custom items to a player by hooking into ItemJoin's new API.
 
 There are A LOT of available API methods and more are constantly being added. You can see all available methods here; [Available Methods](https://github.com/RockinChaos/ItemJoin/blob/master/src/main/java/me/RockinChaos/itemjoin/api/ItemJoinAPI.java).
 If you wish to see a method added feel free to submit a request on [GitHub](https://github.com/RockinChaos/ItemJoin/issues)!
