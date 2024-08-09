@@ -16,7 +16,7 @@ Example of the API usage;
 
 `me.RockinChaos.itemjoin.api.ItemJoinAPI.getItems(player)` - You can as a plugin developer, give all custom items to a player by hooking into ItemJoin's new API.
 
-There are A LOT of available API methods and more are constantly being added. You can see all available methods here; [Available Methods](https://github.com/RockinChaos/ItemJoin/blob/master/src/me/RockinChaos/itemjoin/api/ItemJoinAPI.java).
+There are A LOT of available API methods and more are constantly being added. You can see all available methods here; [Available Methods](https://github.com/RockinChaos/ItemJoin/blob/master/src/main/java/me/RockinChaos/itemjoin/api/ItemJoinAPI.java).
 If you wish to see a method added feel free to submit a request on [GitHub](https://github.com/RockinChaos/ItemJoin/issues)!
 
 If you are using ItemJoin's API, you first have to import it into your project.
@@ -26,8 +26,8 @@ To import ItemJoin, simply add the following code to your pom.xml Replace {VERSI
     <repositories>
     <!--CraftationGaming Repository-->
         <repository>
-            <id>CraftationGaming</id>
-            <url>https://raw.githubusercontent.com/RockinChaos/repository/maven-public/</url>
+            <id>CraftationGaming-chaos</id>
+            <url>https://repo.craftationgaming.com/chaos</url>
         </repository>
     </repositories>
     <dependencies>
