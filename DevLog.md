@@ -72,8 +72,6 @@ ItemJoin-v6.0.8-SNAPSHOT
 * Illegal characters in chat.
   * Only occurred with alternative versions of Spigot, like PaperSpigot.
   * The issue typically was with using chat colors in item commands.
-* selectable itemflag.
-  * Removed delay and added other special cases like click-dropping items and giveTo triggers.
 * `/ij get` enabled-worlds checks.
   * The get commands were not checking to see if the player was in an enabled world for the item.
 * `Clear-Items` region clearing.
@@ -83,7 +81,8 @@ ItemJoin-v6.0.8-SNAPSHOT
 
 
 **Changed:**
-* .
+* selectable itemflag.
+  * Removed delay and added other special cases like click-dropping items and giveTo triggers.
 
 
 **Removed:**
