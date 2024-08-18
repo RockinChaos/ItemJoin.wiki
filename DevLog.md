@@ -18,11 +18,67 @@ ItemJoin-v6.0.8-SNAPSHOT
 ## Changelog
 
 **Added:**
-* .
+* 1.21 & 1.21.1 Support.
+* no-clear itemflag
+  * Prevents the player from using any plugins /clear commands to remove the custom item.
+  * Executing /clear will now clear all items excluding any custom items with the no-clear itemflag.
+* `%state%` placeholder for toggle command messages.
+* erase-drops itemflag
+  * This itemflag entirely removes the item from the player when they try to drop it or on-death.
+  * Unlike the self-drops counterpart, the item is not given back.
+* Polish Language translation.
+  * Thanks [@Coreli0](https://github.com/RockinChaos/ItemJoin/commits?author=Coreli0)!
+* selectable-delay
+  * You can modify your selectable itemflag individually for each item by specifying `selectable-delay: 1` on your item to increase the amount of time the user is allowed to have the item selected before they are forced to unselect it.
+  * By default, the selectable itemflag no longer has a delay, you can add this delay to increase the amount of time the user can select the item. For each numerical value (1..., 2..., 3...) adds 10 ticks, so 1 is half a second, 2 is a full second, 4 is two seconds, etc.
+
 
 
 **Fixed:**
-* .
+* AuthMe authentication.
+  * AuthMe authentication was bypassed when any region trigger was defined.
+* stackable itemflag duplication.
+* self-drop itemflag
+  * With an open GUI menu from any plugin you could drop the item from your inventory via your cursor.
+* placement itemflag
+  * Containers can now be opened when the placement itemflag is present.
+  * Previously the itemflag would prevent containers like chests from being opened.
+* item conditions
+  * If a placeholder had a colon inside it, the conditions would fail to parse.
+* AutoCraft bug
+  * Inventories smaller than 4 slots would cause the AutoCraftEvent to break, for example a furnace.
+* Data loading
+  * Added a short delay to allow items to properly generate before finalizing the data.
+* fireworks use-cooldown
+  * The use-cooldown would fail to function with fireworks if the player was actively flying with an Elytra.
+* region triggers debugging
+  * Disabled "player has item" debug messages for region triggers as they are not necessary and are quite spammy.
+* `/ij get` fail count
+  * Using `/ij get`, `getAll`, or `getOnline` with a non-ItemJoin item occupying the custom item slot would incorrectly say the player has all items.
+  * Now the number of failed items to be given will be displayed if the custom item slot is occupied.
+* accidental removing of vanilla recipes.
+  * Furnace, stone cutter, and enchant recipes were accidentally being removed on `/ij reload` resulting in them being non-functional.
+  * The way recipes are removed has been changed to only remove ItemJoin recipes.
+* crafting items death-keep and death-drops
+  * Crafting items were not being returned despite having the `death-keep` itemflag defined.
+  * Crafting items were not being cleared if `death-drops` was defined.
+* death-keep breaking item animations.
+* death-keep online check.
+* death-keep itemflag with multi-slots
+  * Multi-Slots were not being properly restored, instead they were being stacked.
+* AuthMe authentication
+  * If a user hasn't logged in but hovered over a slot that previously had an ItemJoin item, the Item Commands could be triggered.
+  * AuthMe does not remove items from the player inventory, they simply are made invisible (ghosts).
+* Illegal characters in chat.
+  * Only occurred with alternative versions of Spigot, like PaperSpigot.
+  * The issue typically was with using chat colors in item commands.
+* selectable itemflag.
+  * Removed delay and added other special cases like click-dropping items and giveTo triggers.
+* `/ij get` enabled-worlds checks.
+  * The get commands were not checking to see if the player was in an enabled world for the item.
+* `Clear-Items` region clearing.
+  * Items were constantly being cleared and restored instead of only doing so once.
+  * The original functionality of Region-Enter clearing has been restored.
 
 
 
