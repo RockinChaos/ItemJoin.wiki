@@ -31,6 +31,10 @@ ItemJoin-v6.0.8-SNAPSHOT
 * selectable-delay
   * You can modify your selectable itemflag individually for each item by specifying `selectable-delay: 1` on your item to increase the amount of time the user is allowed to have the item selected before they are forced to unselect it.
   * By default, the selectable itemflag no longer has a delay, you can add this delay to increase the amount of time the user can select the item. For each numerical value (1..., 2..., 3...) adds 10 ticks, so 1 is half a second, 2 is a full second, 4 is two seconds, etc.
+* disabled-regions
+  * This was added as a replacement for region-priority, the idea of this is to allow the specification of enabled-regions while having the ability to disable specific regions inside the enabled-regions. There are other use cases for this but it was the main reason for being added.
+  * This prevents region-enter and region-access items from being given in those regions, (region-access will have them auto-removed).
+  * This also allows region-leave and region-egress items to be given in those regions (works best if they are a sub-region inside an enabled-region)
 
 
 
