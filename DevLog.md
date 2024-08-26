@@ -35,6 +35,23 @@ ItemJoin-v6.0.8-SNAPSHOT
   * This was added as a replacement for region-priority, the idea of this is to allow the specification of enabled-regions while having the ability to disable specific regions inside the enabled-regions. There are other use cases for this but it was the main reason for being added.
   * This prevents region-enter and region-access items from being given in those regions, (region-access will have them auto-removed).
   * This also allows region-leave and region-egress items to be given in those regions (works best if they are a sub-region inside an enabled-region)
+* on-join item command
+  * You can now add on-join item commands to custom items.
+  * This will only trigger if the player already has the custom item while joining the server, not after getting the item.
+  * This respects and waits for AuthMe authorization.
+* item command permissions
+  * Every command action can have its own permission or set of permissions required to execute the command. In the example below I use interact, but this can be anything like interact-right, interact-left, inventory, inventory-creative, etc.
+  * You can use a `!` symbol in front of the permission to invert the condition, making the permission strictly not required to execute the command. If they have that permission and it's not set to false then they will not be allowed to execute the command.
+  * Example;
+```
+    interact:
+    - 'console: eco give %player% 5000'
+    interact-permission: 
+    - '!itemjoin.group.owner'
+    - 'itemjoin.group.newbies'
+    interact-fail-message: '%prefix% &cfailed to execute the interact-right commands.'
+```
+* ...
 
 
 
@@ -81,6 +98,8 @@ ItemJoin-v6.0.8-SNAPSHOT
 * `Clear-Items` region clearing.
   * Items were constantly being cleared and restored instead of only doing so once.
   * The original functionality of Region-Enter clearing has been restored.
+* `/ij dump` (paste api)
+  * Servers would crash in some geo-blocked locations.
 
 
 
