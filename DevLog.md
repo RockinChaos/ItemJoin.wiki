@@ -12,7 +12,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 </p>
 
 <p align="center">
-ItemJoin-v6.0.8-SNAPSHOT
+ItemJoin-v6.1.0-SNAPSHOT
 </p>
 
 ## Changelog
@@ -51,7 +51,9 @@ ItemJoin-v6.0.8-SNAPSHOT
     - 'itemjoin.group.newbies'
     interact-fail-message: '%prefix% &cfailed to execute the interact-right commands.'
 ```
-* ...
+* Inverted permission-node on custom items.
+  * You can now use the `!` symbol to invert the permission requirement from permission-node on custom items.
+  * Example; `permission-node: '!fish.cakes'` - players without this permission will be given the item.
 
 
 
@@ -100,6 +102,8 @@ ItemJoin-v6.0.8-SNAPSHOT
   * The original functionality of Region-Enter clearing has been restored.
 * `/ij dump` (paste api)
   * Servers would crash in some geo-blocked locations.
+* count-lock bug with projectiles.
+  * 1.20.5/1.20.6 broke the built-in API for blocking item consumption so a custom method has been added to replace this.
 
 
 
