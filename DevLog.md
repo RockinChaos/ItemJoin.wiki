@@ -19,6 +19,8 @@ ItemJoin-v6.1.0-SNAPSHOT
 
 **Added:**
 * 1.21 & 1.21.1 Support.
+* Folia Support.
+  * Folia is a new fork of PaperSpigot that adds regionized multithreading to the server.
 * no-clear itemflag
   * Prevents the player from using any plugins /clear commands to remove the custom item.
   * Executing /clear will now clear all items excluding any custom items with the no-clear itemflag.
@@ -110,6 +112,7 @@ ItemJoin-v6.1.0-SNAPSHOT
 **Changed:**
 * selectable itemflag.
   * Removed delay and added other special cases like click-dropping items and giveTo triggers.
+* In `/ij menu` the CustomModelData definition will now show a preview of the model data.
 
 
 **Removed:**
