@@ -106,7 +106,11 @@ ItemJoin-v6.1.0-SNAPSHOT
   * Servers would crash in some geo-blocked locations.
 * count-lock bug with projectiles.
   * 1.20.5/1.20.6 broke the built-in API for blocking item consumption so a custom method has been added to replace this.
-
+* `inventory-creative` commands.
+  * A bug would occur when shift+clicking "Destroy Items" in creative mode while having an item defined with `inventory-creative` commands.
+  * Clicking "Destroy Item" would cause any item in the player inventory with `inventory-creative` defined to execute.
+* Check for updates bug.
+  * Major version jumps would not be handled properly causing the updater to get confused.
 
 
 **Changed:**
