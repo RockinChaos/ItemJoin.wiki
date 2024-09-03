@@ -56,6 +56,11 @@ ItemJoin-v6.1.0-SNAPSHOT
 * Inverted permission-node on custom items.
   * You can now use the `!` symbol to invert the permission requirement from permission-node on custom items.
   * Example; `permission-node: '!fish.cakes'` - players without this permission will be given the item.
+* Entity selectors can now be used in plugin commands.
+  * Example; `/itemjoin get item_1 @a[team=afk]`
+* `commands-cost` can now accept placeholders and double values.
+  * Example; `commands-cost: '%player_deaths%'` - increases the cost to execute a command each time the player dies.
+  * Example; `commands-cost: 1.5` - will charge exactly $1.5 from the economy balance.
 
 
 
@@ -111,12 +116,15 @@ ItemJoin-v6.1.0-SNAPSHOT
   * Clicking "Destroy Item" would cause any item in the player inventory with `inventory-creative` defined to execute.
 * Check for updates bug.
   * Major version jumps would not be handled properly causing the updater to get confused.
+* Purge commands.
+  * Trying to purge an entire data-set (not specifying a player) would result in a "command not found" error.
 
 
 **Changed:**
 * selectable itemflag.
   * Removed delay and added other special cases like click-dropping items and giveTo triggers.
 * In `/ij menu` the CustomModelData definition will now show a preview of the model data.
+* Rewrote timers to function better.
 
 
 **Removed:**
