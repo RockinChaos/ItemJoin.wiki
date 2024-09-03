@@ -118,6 +118,12 @@ ItemJoin-v6.1.0-SNAPSHOT
   * Major version jumps would not be handled properly causing the updater to get confused.
 * Purge commands.
   * Trying to purge an entire data-set (not specifying a player) would result in a "command not found" error.
+* ChestSort API double-clicking bug.
+  * Would cause custom items to duplicate when sorting.
+* Concurrent Exceptions.
+* Permission pages.
+  * Would list duplicates.
+* Many many miscellaneous legacy Minecraft bugs.
 
 
 **Changed:**
