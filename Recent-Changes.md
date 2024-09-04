@@ -7,7 +7,7 @@ ItemJoin-v6.1.0-RELEASE
 </p>
 
 <p align="center">
-<b>Notice:</b> This release contains a major change to item permissions. If you define a custom `permission-node` for an item, this will be required in order to get the item, ignoring any permission settings in the config.yml. It is now expected that by setting a custom `permission-node` you actually want to have permissions be required for that item.
+<b>Notice:</b> This release contains a major change to item permissions. If you define a custom permission-node for an item, this will be required in order to get the item, ignoring any permission settings in the config.yml. It is now expected that by setting a custom permission-node you actually want to have permissions be required for that item.
 </p>
 
 ## Changelog
