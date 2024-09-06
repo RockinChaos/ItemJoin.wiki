@@ -11,4 +11,4 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 <b>Notice:</b> This changelog is constantly changing so each new snapshot released will reflect additional information appearing in the changelog. If you don't see something you wanted to be added it likely means I have not completed it yet and does <b>not</b> mean it will not be added when the official release is ready.
 </p>
 
-The changelog for snapshots has been relocated to our official site, see [https://ci.craftationgaming.com/downloads/](https://ci.craftationgaming.com/downloads/) and use the interactable Changelog buttons.
+## The changelog for snapshots has been relocated to our official site, see [https://ci.craftationgaming.com/downloads/](https://ci.craftationgaming.com/downloads/) and use the interactable Changelog buttons.
