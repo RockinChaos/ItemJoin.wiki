@@ -38,6 +38,8 @@ ItemJoin-v6.1.1-RELEASE
   * The first-join trigger/executor was being ignored for Active-Commands defined in the config.yml. Proper function is now restored, first-join will only execute once per-world.
 * slot clearing blacklist ([d86298f](https://github.com/RockinChaos/ItemJoin/commit/d86298fab406ae06129a4400449f3b6fe490c2b6))
   * Defining custom slots to be blacklisted from clearing as in; HELMET, CHESPLATE, LEGGINGS, BOOTS, and OFFHAND would be ignored.
+* SkinsRestorer API ([3eee1f8](https://github.com/RockinChaos/ChaosCore/commit/3eee1f8b0ee2973f9d20e6376deadffa0ed58527))
+  * When SkinsRestorer is in proxy mode or stuck loading it throws errors when initializing.
 
 
 **Changed:**
