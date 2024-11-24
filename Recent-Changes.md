@@ -1,6 +1,51 @@
 ![](https://i.imgur.com/7rOdaq5.png)
 ---
 
+<p align="center">
+ItemJoin-v6.1.1-RELEASE
+</p>
+
+
+## Changelog
+
+**Added:**
+* 1.21.2/1.21.3 Support ([0953236](https://github.com/RockinChaos/ItemJoin/commit/0953236a904bccc2b2777a95219f74772c54add4))
+* first-wild trigger ([1ac6f2d](https://github.com/RockinChaos/ItemJoin/commit/1ac6f2df26c0969619ca48909d58023591e26c1b))
+  * Gives the item once upon the player joining for the first time. It will also give the item to the player every time they respawn as long as they didn't respawn at a bed or anchor.
+* respawn-point trigger ([b073f20](https://github.com/RockinChaos/ItemJoin/commit/b073f208274ff85e4ebc16943b49bb63bfde2fec))
+  * Gives the player the item upon respawning as long as they respawned at a bed or anchor.
+
+
+**Fixed:**
+* memory usage ([19500db](https://github.com/RockinChaos/ItemJoin/commit/19500dbdbe8a05d6f59014d75eab09d6dfc7c5bb))
+* respawn trigger(s) ([4d99408](https://github.com/RockinChaos/ItemJoin/commit/4d994088d7af8ffeee9c00f0406e1d7ed9cc1faa))
+* deprecated compatibility ([cd7e1a8](https://github.com/RockinChaos/ItemJoin/commit/cd7e1a8964fd307c2e455f0c00cea95e56e7cc9b))
+* revealing ghost items ([deeaec3](https://github.com/RockinChaos/ItemJoin/commit/deeaec3d3dc0ca5a4e901eddffa03a53fda12b0e))
+* CarbonSpigot Support ([38b34c7](https://github.com/RockinChaos/ItemJoin/commit/38b34c77f1786f2c49b168e88799d0dfdd4c730d))
+  * Implements a fallback for when the #isEmpty method is missing from the Bukkit Inventory.
+* Menu ConcurrentModificationException ([2ba14c3](https://github.com/RockinChaos/ItemJoin/commit/2ba14c39a8ff71ac65b84c1bf7505ae14f84143f))
+* null item when animating ([c5105b4](https://github.com/RockinChaos/ItemJoin/commit/c5105b4c35371835fc8a3ea9ccd90869323ba6ad))
+  * Sometimes animations would cause an item to return null.
+* invisible menu items ([f8edb6f](https://github.com/RockinChaos/ItemJoin/commit/f8edb6f059e76f50ff7045109e5dc204680585ab))
+* disabled regions ([9f6364d](https://github.com/RockinChaos/ItemJoin/commit/9f6364d7ff5559c9399ddeb518ef8f67236612d4))
+* Metrics Logging ([6e0b69e](https://github.com/RockinChaos/ItemJoin/commit/6e0b69e2fd8c2697e092dfcd6bd6f7f0c27414f7))
+  * Setting Metrics-Logging to false in the config.yml ended up doing nothing because the value wasn't being checked programmatically.
+* menu saving ([3e26789](https://github.com/RockinChaos/ItemJoin/commit/3e267896d453d47b936aa516c68b427cefdf4cc3))
+  * Trying to save a modified or new custom item via /itemjoin menu would incorrectly fail when an item count or command cost was not specified.
+* region messages ([8e510a6](https://github.com/RockinChaos/ItemJoin/commit/8e510a6ad9ede82f96d6198a0d21a282d35b291e))
+  * Region triggers for custom items were causing a lot of message spam for overwrite or inventory full failures in addition to debugging messages. This would happen every time the player moved which was not intended.
+* Active-Commands first-join ([1475481](https://github.com/RockinChaos/ItemJoin/commit/1475481c03e8c2d23cfa528f631b187a895df39a))
+  * The first-join trigger/executor was being ignored for Active-Commands defined in the config.yml. Proper function is now restored, first-join will only execute once per-world.
+* slot clearing blacklist ([d86298f](https://github.com/RockinChaos/ItemJoin/commit/d86298fab406ae06129a4400449f3b6fe490c2b6))
+  * Defining custom slots to be blacklisted from clearing as in; HELMET, CHESPLATE, LEGGINGS, BOOTS, and OFFHAND would be ignored.
+
+
+**Changed:**
+* renamed respawn-point to respawn-wild ([3bdefee](https://github.com/RockinChaos/ItemJoin/commit/3bdefeed3955de7f25732d3e2ccf79c935c77f77))
+  * This naming scheme was counter intuitive and confusing.
+* GitLab to Jenkins ([b9ab699](https://github.com/RockinChaos/ItemJoin/commit/b9ab699d9f8bd48d39f6a5a5e597f6f54c1659f7))
+
+---
 
 <p align="center">
 ItemJoin-v6.1.0-RELEASE
