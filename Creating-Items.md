@@ -522,7 +522,7 @@ These are the different types of commands actions:
 * **interact-block-right** - Executes the commands when the player is `right` clicking a `block` with the item in their hand.
 * **inventory** - Executes the command when the player is `middle-mouse`, `left`, `right`, `shift-left`, `shift-right` clicking the item in their inventory.
 * **inventory-middle** - Executes the command when the player is `middle-mouse` clicking the item in their inventory. **NOTE:** No longer supported in Minecraft versions 1.21+ (blame Microsoft).
-* **inventory-creative** - Executes the command when the player is in `creative mode` and `clicks` the item in their inventory, `any click action` will trigger this event. **NOTE:** No longer supported in Minecraft versions 1.21+ (blame Microsoft).
+* **inventory-creative** - Executes the command when the player is in `creative mode` and `clicks` the item in their inventory, `any click action` will trigger this event.
 * **inventory-left** - Executes the command when the player is `left` clicking the item in their inventory.
 * **inventory-right** - Executes the command when the player is `right` clicking the item in their inventory.
 * **inventory-shift-left** - Executes the command when the player is `shift-left` clicking the item in their inventory.
