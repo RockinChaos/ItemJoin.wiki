@@ -47,7 +47,7 @@ Now that we have clicked on the glass item, we are presented with (you guessed i
 ![](https://i.imgur.com/nvWFfuP.png)
 
 
-This is the interace where you will select in which inventory slot ItemJoin should give the custom item. The dark blue glass panes at the bottom represent the quickbar slots, while the light blue glass panes represent the inventory slots. And the first row are the spcial slots in your inventory, like the offhand or armor slots. Select a slot of your choice to continue.
+This is the interface where you will select in which inventory slot ItemJoin should give the custom item. The dark blue glass panes at the bottom represent the quickbar slots, while the light blue glass panes represent the inventory slots. And the first row are the spcial slots in your inventory, like the offhand or armor slots. Select a slot of your choice to continue.
 
 ---
 
