@@ -2,6 +2,80 @@
 ---
 
 <p align="center">
+ItemJoin-v6.1.2-RELEASE
+</p>
+
+
+## Changelog
+
+#### Added:
+
+*   1.21.4 Support ([1362df8](https://github.com/RockinChaos/ItemJoin/commit/1362df83e4368519685a853fa4ef284d5c33ebb9))
+*   custom item models ([c9ba735](https://github.com/RockinChaos/ItemJoin/commit/c9ba7357080ceedd056ce6e7d38ff08607c56817))
+    *   model-data now supports model names in Minecraft 1.21.4+, versions below this will still take the numerical input. 
+    * Example; `model-data: example:custom_sword`
+*   saving NBT Properties ([519a776](https://github.com/RockinChaos/ItemJoin/commit/519a77636b7470d56b531ed7d090ad877d3ca38a))
+    *   When saving an item via the in-game menu, NBT Properties will now be pulled. This is VERY helpful as it adds support for plugins like ItemsAdder, ExecutableItems, and other custom item plugins without having to utilize their API (manually adding support).
+*   nbt package nesting ([c1aafc3](https://github.com/RockinChaos/ItemJoin/commit/c1aafc31a53a9d40ba0b77929673602de3fdd742))
+    *   NBT Properties now support nesting, so you can implement keys inside a package. 
+    * A package is defined by specifying it as a route, e.g package.key. Example with a key having no package and two keys with a package. 
+    * Example; `properties: 'itemsadder.id:icon_next_orange, itemsadder.namespace:_ianternal'`
+*   dyeing leather horse armor ([1f13d52](https://github.com/RockinChaos/ItemJoin/commit/1f13d52914d638aef1189fea5b2641a402eca3a8))
+    *   Minecraft versions 1.14+ now supports dyeing leather horse armor. The functionality is identical to leather armor.
+*   FIRST-WORLD active-commands tigger ([d0f0a85](https://github.com/RockinChaos/ItemJoin/commit/d0f0a8517da6f017a16222be19c22c81ec0021e9))
+    *   Command(s) will be executed in every specified world upon entering the world.
+
+#### Fixed:
+
+*   major paper spigot packet issue ([7f5e34e](https://github.com/RockinChaos/ChaosCore/commit/7f5e34ef480a79510a87f894a5413ac95243c5ec))
+    *   Was causing the selected hotbar item to become "latched" but only server-side, this was not visible on the client causing various bugs.
+*   NBT Properties Nesting/Listing ([7e487b0](https://github.com/RockinChaos/ItemJoin/commit/7e487b0af5ff68d2d5c842118044eb5b5c9f8b87))
+    *   This... never functioned from day 1... just randomly noticed this wasn't working....
+*   chestsort indexoutofbounds ([6b4e03d](https://github.com/RockinChaos/ItemJoin/commit/6b4e03d54b1e6c32ab262d05209b97d0c8778c11))
+    *   Would occur when other plugins utilize the ChestSort API with an inventory lacking viewers. Now these calls will simply be ignored since they can't be handled anyways.
+*   folia item commands ([6696fb2](https://github.com/RockinChaos/ItemJoin/commit/6696fb21fba9c1d1efaeafa61cae947f5b3f4b15))
+*   dropping items running commands ([3264876](https://github.com/RockinChaos/ItemJoin/commit/3264876e054df260f1857044a39034cc8afedd18))
+    *   If you dropped an item with an interact command while holding it, the command had a chance of being ran. Recent changes broke the old check method for drops resulting in the drops check being ran after the interact event already triggered.
+*   database pipeline ([a61a596](https://github.com/RockinChaos/ItemJoin/commit/a61a596b080c8f891e530843d43d8b8ba0d568a4))
+    *   Various fixes that should help improve database connectivity to prevent executions while the connection is refused.
+*   move-next loading legacy methods ([c346e55](https://github.com/RockinChaos/ItemJoin/commit/c346e55b87b9b8f6f59878b8884c1bb42da064ab))
+    *   Was causing major lag when the first player joins the server as Spigot was force loading unsafe legacy methods as a result of #setData being called for the move-next itemflag. Furthermore this lag could result in the loss of the item being moved.
+*   improved %player\_interact% accuracy ([1581b21](https://github.com/RockinChaos/ItemJoin/commit/1581b21f48676f2cfb55c4737c0878e490304537))
+    *   The value wasn't being passed from events that directly include this variable. No need to calculate when we already have the player.
+*   database columns ([ea8be06](https://github.com/RockinChaos/ItemJoin/commit/ea8be06d78d7e027c6cb49397ee2f1e2e03fcbee))
+    *   Changed the larger varchar to text to force MySQL servers to use the max 60k length.
+*   table purging ([a9f3f5e](https://github.com/RockinChaos/ItemJoin/commit/a9f3f5e972a1be711ff7977aca37cefcd9be3701))
+    *   Tables failed to purge if a player argument was missing.
+*   use-cooldown ([6c8d3f0](https://github.com/RockinChaos/ItemJoin/commit/6c8d3f01bf2a899e5434534d85a12852da898e10))
+    *   Simply wasn't working with entities like ender pearls. It only was respecting fireworks and block placements.
+*   data saving to database ([3cc56b3](https://github.com/RockinChaos/ItemJoin/commit/3cc56b3ac2c6c406814006250994a3f1341b4c34))
+    *   Larger inventories were failing to save to the database due to the limited character size.
+*   crafting definition ([735359a](https://github.com/RockinChaos/ItemJoin/commit/735359a9d6be754f3db29142de11900de1016843))
+*   old enum resolving ([9ac611f](https://github.com/RockinChaos/ItemJoin/commit/9ac611f61fc7f1ffb7546972b1924beaca21a8ac))
+    *   1.21.3 contained a change to replace old enums with the registry, this resulted in no longer being able to resolve the old enum names. A change has been implemented to attempt to resolve the old names but it likely will stop working in the future.
+*   return items compression ([465739e](https://github.com/RockinChaos/ItemJoin/commit/465739edc2cf2a3807b47cee328ebef48d1536db))
+    *   Some MYSQL hosts couldn't handle the large Base64 string so it is now compressed to half its original size.
+*   return items ([7288016](https://github.com/RockinChaos/ItemJoin/commit/7288016ce05c6099f5eda55d80e902157f38cecf))
+    *   This simply wasn't working, items were being cleared after these items are returned instead of before.
+*   cancel-equip armor ([1984055](https://github.com/RockinChaos/ItemJoin/commit/1984055b2ea81bd0f6663c360cfb263278e1c4ca))
+*   hide-attributes itemflag ([50fea47](https://github.com/RockinChaos/ItemJoin/commit/50fea477e3af5b9296d4b37d1c09696d49461e3e))
+    *   Paper changed their ItemFlag functionality in 1.20.5 to be different than Spigot. This change made it impossible to hide default attribute values without setting dummy data.
+*   cross-platform experimental features ([26a4cca](https://github.com/RockinChaos/ItemJoin/commit/26a4ccabff906132769ea416d102283fdebab00d))
+    *   Experimental features added by Spigot are sometimes missing in other forks like Purpur.
+
+#### Changed:
+
+*   middle click support ([4861b26](https://github.com/RockinChaos/ItemJoin/commit/4861b267d00813f29546286c296da20a90abe503))
+    *   Middle click support for item commands has been removed in 1.21+. Blame Microsoft.
+*   folia tweaks ([a184e1b](https://github.com/RockinChaos/ItemJoin/commit/a184e1b63970813130d478e536b789c539631db3))
+* Performance improvement ([71318ac](https://github.com/RockinChaos/ChaosCore/commit/71318ac98c7af587f53b011577ab1454ebfc5164))
+  * Introduces class caching when using Reflections.
+
+
+---
+
+
+<p align="center">
 ItemJoin-v6.1.1-RELEASE
 </p>
 
