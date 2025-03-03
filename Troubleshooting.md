@@ -10,12 +10,12 @@ If you <a href="https://github.com/RockinChaos/ItemJoin/issues">open a bug repor
 
 
 **Index:**
-* [Item Permission Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-item-permissions)
-* [Config File(s) Resetting/Not Saving](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-config-files-resetting-not-saving)
+* [Item Permission Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-item-permission-issues)
+* [Config File(s) Resetting/Not Saving](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-config-files-resettingnot-saving)
 * [Placeholder Issues](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting/#-placeholder-issues)
 * [Chest Commands GUI Issues](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting/#-chest-commands-gui-issues)
 * [MyCommand Issues](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting/#-mycommand-issues)
-* [Placeholder Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-i-need-further-help)
+* [Placeholder Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-placeholder-issues)
 * [Compass Warp Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-compass-warp-issues)
 * [Item Overwrite Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-item-overwrite-issues)
 * [Knowledge Book Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-knowledge-book-issues)
@@ -146,7 +146,7 @@ This will set the user who ran the item command to creative.
 
 <b>Solution:</b> This is most likely happening because of WorldEdit. The compass is the standard item defined by WorldEdit to allow warping quickly. Only Operators and users with permission will have this issue. If you wish to change the standard item, navigate to your WorldEdit plugin folder, and open your config.yml file. Look for Line 123, and change the item ID ``compass`` to another item's ID. Suggestion: ``knowledge-book`` as it can't be used with ItemJoin properly because of how it works.
 
-## > Item Overvrite Issues
+## > Item Overwrite Issues
 <b>Scenario:</b> I am getting an error that my item can't be overwritten. What should I do?
 
 <b>Solution:</b> This usually means that either your inventory is full, or the slot where your custom item is suppused to be is occupied. To prevent this from happening you have three options in form of [itemflags](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-an-items-itemflags). Use either ``Overwrite``, ``give-next`` or ``move-next``. Click the blue "itemflags" link to navigate to the itemflag section to find out what each flag does, and how to use them.
