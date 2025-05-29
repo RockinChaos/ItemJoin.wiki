@@ -2,6 +2,48 @@
 ---
 
 <p align="center">
+ItemJoin-v6.1.3-RELEASE
+</p>
+
+
+## Changelog
+
+#### Added:
+
+*   support custom sounds ([3af8c5f](https://github.com/RockinChaos/ItemJoin/commit/3af8c5fc3212568b178c7ad55fd415b2ebf481ed))
+    * Sounds from resource packs are now supported for commands-sounds and teleport-sound.
+* Support 1.21.5 ([00e7936](https://github.com/RockinChaos/ItemJoin/commit/00e79362b8f43de510e14600f7a87bc957dcd7da))
+
+#### Fixed:
+
+*   economy balance checking ([3617208](https://github.com/RockinChaos/ItemJoin/commit/3617208c11c671f56b60ea9258345818ccc179d1))
+    * Now only checks the players economy balance if the custom item is using a commands-cost. Fixes edge case errors with users not using economy while having a registered economy plugin in a disabled state.
+* pale_oak_boat enum not present ([0e0ceaa](https://github.com/RockinChaos/ItemJoin/commit/0e0ceaa44179652c6f41686cd72f5a29c23d0d51))
+    * Issue was with paper or related forks..
+* item-store itemflag with villager trades ([65fe312](https://github.com/RockinChaos/ItemJoin/commit/65fe3120fe586e3c66bf71915fa5c99024785062))
+    * Now properly prevents the trading of items with the item-store itemflag.
+* Wait for MySQL connection ([9c40ad6](https://github.com/RockinChaos/ItemJoin/commit/9c40ad67e6f289cf329d959661cdab4f9c34b0ee))
+    * Players were able to join the server before the MySQL connection was established, resulting in players getting items they had already received. When the server is starting up, it will now wait for the plugin to successfully establish MySQL connection. Fixes issues with first-join and ip-limit.
+* interact offhand commands ([0d1c6fa](https://github.com/RockinChaos/ItemJoin/commit/0d1c6fad4e5d49c0e4621ea293a55863909782be))
+    * Certain command executors like damage and swap-item were non-functional for the offhand slot when using the interact command action.
+* ItemMeta is not PotionMeta ([54d6cd1](https://github.com/RockinChaos/ChaosCore/commit/54d6cd11fbef260e87cc8ee577c016d595f74abb))
+* 1.21.5 Paper Spigot deobfuscation ([90230a1](https://github.com/RockinChaos/ChaosCore/commit/90230a101a4baf60348485a46f4fc9f28ad38c3a))
+* SkinsRestorer proxy mode ([a6b191c](https://github.com/RockinChaos/ChaosCore/commit/a6b191c3dabc9d284f1462f9609f7ac81fc1586b))
+    * Fixes the console spam regarding SkinsRestorer being in the unsupported proxy mode.
+
+#### Changed:
+
+*   update deprecated ([8d76a2a](https://github.com/RockinChaos/ItemJoin/commit/8d76a2a434a0abf7be2fc16308bf6a7985d68746))
+    * Adds support for the new 1.21.5 methods.
+* remove trim patterns enum ([a5b1dc9](https://github.com/RockinChaos/ItemJoin/commit/a5b1dc9e39d55fd4d6c5e819019a3a2f85a18030))
+    * This isn't needed and was very convoluted. The trim pattern is literally just the NamespaceKey name + "_ARMOR_TRIM_SMITHING_TEMPLATE". Not defining static values allows us to dynamically support new patterns.
+* French translation corrections ([94af689](https://github.com/RockinChaos/ItemJoin/commit/94af6893e451f0c0194d7088bf8cce9ec16eef19))
+    * Corrected by wokonago on Discord.
+
+
+---
+
+<p align="center">
 ItemJoin-v6.1.2-RELEASE
 </p>
 
