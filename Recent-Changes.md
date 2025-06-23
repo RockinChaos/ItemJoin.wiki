@@ -2,6 +2,37 @@
 ---
 
 <p align="center">
+ItemJoin-v6.1.4-RELEASE
+</p>
+
+
+## Changelog
+
+#### Added:
+
+* Support 1.21.6 ([7cf4c15](https://github.com/RockinChaos/ItemJoin/commit/7cf4c15f74a2b505e3e8971be5bfe9239743846e))
+* model components ([5d7162a](https://github.com/RockinChaos/ItemJoin/commit/5d7162a30829afd5b2f5d0aa9068f47b31377361))
+  * You can now specify model components for the 1.21.4+ resource packs.
+  * You can specify multiple values, example; `strings: 'chest_old, tutorial_sword'`
+  * Example of all available options;
+```
+    model-components:
+      strings: 'chest_old'
+      colors: ORANGE
+      flags: 'true'
+      floats: '20.0'
+```
+
+#### Fixed:
+
+* always-give itemflag ([c04e592](https://github.com/RockinChaos/ItemJoin/commit/c04e59213ee8d8dced4e18df2256a0090c49d9ea))
+  * The proper function of the always-give itemflag is to ALWAYS give the item upon performing a trigger or getting the item via commands, regardless of the player already having the item or not. This wasn't being respected and was not giving the item in the designated slot FIRST before adding it to the next available if the designated slot was occupied.
+* incorrectly detecting empty slots ([1d1d8e5](https://github.com/RockinChaos/ItemJoin/commit/1d1d8e5f7cede4c6f1d36d8aa42e94fd8fe10a40))
+  * Fixes an issue with Paper where empty slots are no longer null, instead they are Material.AIR.
+
+---
+
+<p align="center">
 ItemJoin-v6.1.3-RELEASE
 </p>
 
