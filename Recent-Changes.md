@@ -2,6 +2,57 @@
 ---
 
 <p align="center">
+ItemJoin-v6.1.5-RELEASE
+</p>
+
+
+## Changelog
+
+#### Added:
+
+* use-cooldown visual ([61868a0](https://github.com/RockinChaos/ItemJoin/commit/61868a045bb01fe12c75cc6676cc3b28d0c1c7cb))
+  * The use-cooldown is now visually shown on the custom item in server versions 1.21.3+.
+* Support 1.21.8 ([aaa02bf](https://github.com/RockinChaos/ItemJoin/commit/aaa02bf0cfa062a7493e8dc89551bcaaf32577cb))
+* Support 1.21.7 ([abd6b80](https://github.com/RockinChaos/ItemJoin/commit/abd6b80809dabf9ffaaabbb48ff66e3ab25f2b56))
+* #getNodes API method ([120cd19](https://github.com/RockinChaos/ItemJoin/commit/120cd19d63875a687f5f1a58150df37edba335b6))
+  * Returns a list of all defined itemNodes.
+
+#### Fixed:
+
+* multi-slot items ([f61f21c](https://github.com/RockinChaos/ItemJoin/commit/f61f21c57541924d65c20965fd2c6a6767a62ace))
+  * Fixes multi-slots being ignored, only the first slot was being given.
+* zero commands cost in menu ([bef06ad](https://github.com/RockinChaos/ItemJoin/commit/bef06ad4e776e38f072e4e93d0a769f6415a2de1))
+* delayed item commands on paper ([04b3b67](https://github.com/RockinChaos/ItemJoin/commit/04b3b672f97bc04705874c5048da8477673157d8))
+  * Paper changed to region schedulers which was causing a noticeable delay when running item commands.
+* use-cooldown bugs ([6e60579](https://github.com/RockinChaos/ItemJoin/commit/6e605795f8e331424ac325bd4a4e590cfdce3c38))
+  * Was not well designed causing a cooldown to trigger for the wrong item or to trigger when it shouldn't have. Use cooldown is now triggered properly upon the respective action.
+
+* null paper edge case ([8794941](https://github.com/RockinChaos/ItemJoin/commit/8794941406c19104b60ad357939060fa4e04b7ca))
+* properties ([01c436a](https://github.com/RockinChaos/ItemJoin/commit/01c436a39720a59a51f9d264b2f310fe73e85ff5))
+  * Fixes properties being cut off when saving. Fixes tag list errors on 1.20.5+.
+* vanilla-control itemflag ([46f3161](https://github.com/RockinChaos/ItemJoin/commit/46f3161724648a2c36b8599d026a76c65f49ef78))
+  * Wasn't properly being identified as a custom item when a name and lore were not specified.
+* item-store trade errors ([9062aa8](https://github.com/RockinChaos/ItemJoin/commit/9062aa8a213e31dd23c58c16f19cffbb367368f7))
+  * Was throwing errors on older server versions.
+* permissions detected as clickable links ([a050e98](https://github.com/RockinChaos/ItemJoin/commit/a050e98802ec91ee5b560a9427d23a9fffbb865e))
+* region-enter duplicating items ([7fe7d68](https://github.com/RockinChaos/ItemJoin/commit/7fe7d6865092fc64af0d6b8c2669c6ce4bf79954))
+* dummy attributes ([c3514cf](https://github.com/RockinChaos/ItemJoin/commit/c3514cf1fbe9a57970885d8d5864243bfb239cce))
+
+#### Changed:
+
+* improve region handling performance ([d9068d0](https://github.com/RockinChaos/ItemJoin/commit/d9068d04ac23b84d9ab7ddcb865a08019ca25640))
+  * Will help avoid expensive calls when they're unnecessary.
+* bump commons-lang ([7ca0e85](https://github.com/RockinChaos/ItemJoin/commit/7ca0e85d18733cd552443abc300d92764623cb01))
+* improve API docs ([12db9ed](https://github.com/RockinChaos/ItemJoin/commit/12db9ed3d6c26c79962c9aba2b360efce3983783))
+  * Clarifies some functionality of the API functions
+
+#### Remove:
+
+* commons-lang ([f0c6c7b](https://github.com/RockinChaos/ItemJoin/commit/f0c6c7b15219496e5da110ec4cfc0c9fdc7356ac))
+
+---
+
+<p align="center">
 ItemJoin-v6.1.4-RELEASE
 </p>
 
