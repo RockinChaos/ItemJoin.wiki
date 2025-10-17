@@ -20,6 +20,7 @@ If you <a href="https://github.com/RockinChaos/ItemJoin/issues">open a bug repor
 * [Item Overwrite Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-item-overwrite-issues)
 * [Knowledge Book Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-knowledge-book-issues)
 * [CMI Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-cmi-issues)
+* [Oraxen Models](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting#-oraxen-models)
 ---
 
 <br />
