@@ -163,6 +163,13 @@ This will set the user who ran the item command to creative.
 
 ---
 
+## > Oraxen Models
+<b>Scenario:</b> I would like to use Oraxen models on ItemJoin items.
+
+<b>Solution:</b> Oraxen models can be used by defining `model-data` on your ItemJoin item. The model should be referenced directly via `model-data: 'oraxen:<item_id>'`; the key is to use Oraxen's registered model identifiers.
+
+---
+
 <br><b>Trivia:</b>
 
 <br>1.) %player% gets the user who ran the item command.<br>
