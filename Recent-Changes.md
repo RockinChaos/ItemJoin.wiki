@@ -2,6 +2,30 @@
 ---
 
 <p align="center">
+ItemJoin-v6.1.6-RELEASE
+</p>
+
+
+## Changelog
+
+#### Added:
+* Support 1.21.9/1.21.10 ([fa6e625](https://github.com/RockinChaos/ItemJoin/commit/fa6e625d539b57167e2322b0883805f6dc5fd701))
+* Support Crafters ([a33395d](https://github.com/RockinChaos/ItemJoin/commit/a33395dcf4310cb1bf5d49e83e234a3af49f75fc))
+  * Custom Recipes will now be properly handled by crafters.
+
+#### Fixed:
+* toggle command overwriting items ([631d3bd](https://github.com/RockinChaos/ItemJoin/commit/631d3bd92e449dd4a9bf69444e18e786eb8b2fd0))
+  * Toggling an item will no longer overwrite items unless the item explicitly allow overwrite or global overwrite is enabled.
+* toggle command tab completion ([fe9e9b2](https://github.com/RockinChaos/ItemJoin/commit/fe9e9b234461b6a907bf3062cfa887e57a7663e7))
+  * Fixes tab completion not functioning for toggle commands.
+* cache isPaper and isFolia ([e051413](https://github.com/RockinChaos/ChaosCore/commit/e051413e6812f752ec82d536a734e0a71d146631))
+
+#### Changed:
+* cache isPaper and isFolia ([9da46a3](https://github.com/RockinChaos/ItemJoin/commit/9da46a3245375799f3c3c0c421b1bcbfd195d963))
+
+---
+
+<p align="center">
 ItemJoin-v6.1.5-RELEASE
 </p>
 
