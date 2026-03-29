@@ -2,6 +2,67 @@
 ---
 
 <p align="center">
+ItemJoin-v6.1.7-RELEASE
+</p>
+
+
+## Changelog
+
+#### Added:
+
+*   **Support 1.21.11** ([8858957](https://github.com/RockinChaos/ItemJoin/commit/88589575222236a87af0ae138f32784f9fe2110a))
+*   **UUID String for skull owner** ([57fbb5d](https://github.com/RockinChaos/ItemJoin/commit/57fbb5d548a8f7c58414960a9e4be9b094393e1d))
+    *   You can now specify the UUID of the player skin as the skull-owner to be set for the item.
+*   **translatable update messages** ([a427733](https://github.com/RockinChaos/ItemJoin/commit/a4277338b5da5b1815e4bef009b930db0247ba0e))
+*   **itemflag messages** ([b7cedd5](https://github.com/RockinChaos/ItemJoin/commit/b7cedd5306e1e7606048f86757a90f640a5e9d91))
+    *   You can now specify messages that will be sent when an itemflag is triggered. 
+    *   Support has been added for the following itemflags; placement, inventory-modify, cancel-equip, not-hat, cancel-events, item-store, item-modifiable, item-craftable, item-repairable, ip-limit, death-drops, self-drops, and erase-drops. 
+    *   A message is defined by simply specifying the itemflag name `-message` e.g: `self-drops-message: '&cYou cannot drop items!'`
+
+#### Fixed:
+
+*   **Folia AuthMe support** ([19a14ea](https://github.com/RockinChaos/ItemJoin/commit/19a14ea1f5a838fcc90c24d7012247f9c51005db))
+*   **item-repairable itemflag** ([c16b966](https://github.com/RockinChaos/ItemJoin/commit/c16b9665d85927ad6f25d02da64c1285a59d8cd2))
+    *   Shift+Clicking the item into a crafting table would occasionally result in the item not being returned to the player.
+*   **death-keep for crafting items** ([a5e1ff7](https://github.com/RockinChaos/ItemJoin/commit/a5e1ff7a836dc2d554fd1260e7eabdee0a03c2bf))
+    *   Items were being incorrectly dropped when the gamerule keepInventory was true. 
+    *   If dying fast enough, it was also possible to have the items be dropped on death.
+*   **incorrect cooldown for on\_hold commands** ([a7876b7](https://github.com/RockinChaos/ItemJoin/commit/a7876b737c5ccf084117efceb218afcc8192abaf))
+*   **item-store itemflag storing in pots** ([c736778](https://github.com/RockinChaos/ItemJoin/commit/c736778fbc6f3905c2b8481ff0b1527d018f7329))
+    *   item-store will now properly block the storage of items in `FLOWER_POT` and `DECORATED_POT`.
+*   **folia delay ticks exception** ([c0b78bc](https://github.com/RockinChaos/ChaosCore/commit/c0b78bc661e9291ca52b02d5e9b173ed9b281c7a))
+*   **windowId on paperspigot** ([4f0728a](https://github.com/RockinChaos/ChaosCore/commit/4f0728a51b3962978cd45ce5be26559e4b0ed793))
+*   **database failure when isClosed not supported** ([63590ef](https://github.com/RockinChaos/ChaosCore/commit/63590ef7fec64d45a3d98a2494641e1faeebabcc))
+    *   Fixes a major bug that prevented data from being fetched from the database when the isClosed method wasn't implemented in the specific sql driver version. 
+    *   The fallback is to assume connections aren't closed to allow the statement to try executing. If it fails, the connection will then be assumed closed and tries to get the connection again.
+*   **rendering menu pages that do not exist** ([cec60a0](https://github.com/RockinChaos/ChaosCore/commit/cec60a062cc82640075de3b628b21f5b5b768996))
+*   **updateInventory** ([9abb123](https://github.com/RockinChaos/ChaosCore/commit/9abb123a5449f1ee999da02e4cefacb6ccbe1bcb))
+    *   Fixes the updateInventory function in Legacy Minecraft Versions due to incorrectly not using the windowId. 
+    *   This fixes ghost items when viewing an open container.
+*   **implement proper reflections caching** ([ed16760](https://github.com/RockinChaos/ChaosCore/commit/ed167601876713c5c38a08a7b8f67c69a2634fb5))
+    *   Improves performance, especially on papers new on-the-fly remapping, which is not performant.
+
+#### Changed:
+
+*   **implement proper reflections caching** ([32820bd](https://github.com/RockinChaos/ItemJoin/commit/32820bd7aefbcc19aeef591a79d869ad2e54014f))
+    *   Improves performance on server forks utilizing on-the-fly remapping.
+*   **rewrite item animation handler** ([6ba7f8a](https://github.com/RockinChaos/ItemJoin/commit/6ba7f8a0e37d0603c95b106accfa0909f5973cb1))
+    *   Fixes item animations still being ran when the animations were suppose to be closed. 
+    *   Fixes duplicate animation tasks when using `/ij remove` and `/ij get` causing animation flicker. 
+    *   Fixes animation flicker when two players are viewing the same inventory. 
+    *   The item(s) will now animate based on the first viewing player. 
+    *   Fixes the accidental closing of animations when items are removed or lost. Items could exist in containers so we should continue trying to animate.
+*   **support 1.21.4+ pick item handling** ([3da6ac7](https://github.com/RockinChaos/ItemJoin/commit/3da6ac766ddf5016e71860d71f37b429fc920964))
+*   **improve handling crafting** ([e2194bc](https://github.com/RockinChaos/ItemJoin/commit/e2194bc4eeb3bffb905a055b9af709a00f23f3fd))
+
+#### Removed
+*  **ProtocolLib as soft depend** ([d4406c4](https://github.com/RockinChaos/ItemJoin/commit/d4406c43672e48e75994f73e68cca919c6a8f01d))
+*  **Temporarily disabled SkinsRestorer support** ([212e042](https://github.com/RockinChaos/ChaosCore/commit/212e042d3bf3a9c6f6b7ce90f1f52e7245d09e34))
+    *   API in newer versions of SkinsRestorer has become unstable, resulting in server crashes when fetching skins on the main thread.
+
+---
+
+<p align="center">
 ItemJoin-v6.1.6-RELEASE
 </p>
 
