@@ -21,6 +21,7 @@ If you <a href="https://github.com/RockinChaos/ItemJoin/issues">open a bug repor
 * [Knowledge Book Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-knowledge-book-issues)
 * [CMI Issues](https://github.com/RockinChaos/ItemJoin/wiki/troubleshooting#-cmi-issues)
 * [Oraxen Models](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting#-oraxen-models)
+* [NBT Errors on Paper](https://github.com/RockinChaos/ItemJoin/wiki/Troubleshooting#-nbt-errors-on-paper)
 ---
 
 <br />
@@ -168,6 +169,13 @@ This will set the user who ran the item command to creative.
 <b>Scenario:</b> I would like to use Oraxen models on ItemJoin items.
 
 <b>Solution:</b> Oraxen models can be used by defining `model-data` on your ItemJoin item. The model should be referenced directly via `model-data: 'oraxen:<item_id>'`; the key is to use Oraxen's registered model identifiers.
+
+---
+
+## > NBT Errors on Paper
+<b>Scenario:</b> I am getting errors like `An error has occurred when setting NBTData to an item` and ItemJoin is not functioning properly.
+
+<b>Solution:</b> You might have plugin remapping disabled! ItemJoin requires plugin remapping to function on Paper versions 1.20.5 - 1.21.11, check if you have `-Dpaper.disablePluginRemapping=true` in your startup args, if you do then remove it.
 
 ---
 
