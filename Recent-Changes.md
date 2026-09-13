@@ -2,6 +2,39 @@
 ---
 
 <p align="center">
+ItemJoin-v6.1.8-RELEASE
+</p>
+
+
+## Changelog
+
+#### Added:
+
+*   **Support 26.2** ([bb433cc](https://github.com/RockinChaos/ItemJoin/commit/bb433cc2e01f5c37cab349dc806e06889f1ce57a))
+*   **Support 26.1/26.1.1/26.1.2** ([7bb385a](https://github.com/RockinChaos/ItemJoin/commit/7bb385aea530bcd8f11896ad03b2e84aae564c92))
+
+#### Fixed:
+
+*   **move-next itemflag** ([32f0377](https://github.com/RockinChaos/ItemJoin/commit/32f037788518aa1866535f90b34b77c694773712))
+    *   Fixes issues with offhand and armor slots not functioning properly with the move-next itemflag.
+*   **death-keep itemflag** ([78f04e6](https://github.com/RockinChaos/ItemJoin/commit/78f04e6bb88fc7766765e523f1bdecbe807eccde))
+*   **display banner pattern in menu** ([e029188](https://github.com/RockinChaos/ItemJoin/commit/e029188e5534c42250595e572132ba7d203fdb59))
+*   **show failed to give in debug** ([8fa6ce1](https://github.com/RockinChaos/ItemJoin/commit/8fa6ce11e2e07a2a37208eff4989aa7a162f1388))
+*   **item-store itemflag for shelfs and glow item frames** ([41b5d6b](https://github.com/RockinChaos/ItemJoin/commit/41b5d6bde1916cfe545e01eddca6e0ea762b5704))
+*   **TradeSelectEvent registration error** ([81f9cbd](https://github.com/RockinChaos/ItemJoin/commit/81f9cbd0a2ef6743b7f7406d18b4060d26fb637a))
+*   **fix(folia): safely schedule player tasks and clean up state** ([71bce47](https://github.com/RockinChaos/ItemJoin/commit/71bce47107e71b515e238c53475eae2b16a610ee))
+*   **anvil container on 1.12** ([bda6a42](https://github.com/RockinChaos/ChaosCore/commit/bda6a426d0b86173865b054d77e4c7ef50dbd6f8))
+*   **SkinsRestorer throwing errors** ([2c071ef](https://github.com/RockinChaos/ChaosCore/commit/2c071efcd77b7253b47544a4509cf45676858c38))
+*   **fix(protocol): restore scheduling and reload safety** ([85ccbce](https://github.com/RockinChaos/ChaosCore/commit/85ccbcee78eb6559208ade9d2f523516c080e603))
+
+#### Chore:
+
+*   **check before enabling** ([aa1cae3](https://github.com/RockinChaos/ItemJoin/commit/aa1cae3ff83cacf9cbee106e5ef76ef8d9dfa8d8))
+*   **update deps** ([6cc458d](https://github.com/RockinChaos/ItemJoin/commit/6cc458de56cc47b8286baf11262256e651dcc9f3))
+
+---
+
+<p align="center">
 ItemJoin-v6.1.7-RELEASE
 </p>
 
