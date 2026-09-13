@@ -79,7 +79,7 @@ items:
 How do Placeholders work?
 ItemJoin supports PlaceholderAPI, meaning it can hook into the plugin and use [those placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)! You can use ANY of these placeholders, in all parts of ItemJoin. Such as skull-owner, name, lore, book pages, commands, cooldown-messages, and more! Placeholders will be supported by all parts of ItemJoin!!
 
-If you do not use PlaceholderAPI, ItemJoin currently only has two placeholders by default; which is %player% and %hitplayer%. This will be expanded upon in the future but it is highly recommended that you use PlaceholderAPI, as it is so useful and has so many features!
+If you do not use PlaceholderAPI, ItemJoin currently only has two placeholders by default; which is %player% and %player_hit%. This will be expanded upon in the future but it is highly recommended that you use PlaceholderAPI, as it is so useful and has so many features!
 
 
 ## How does [WorldGuard](https://dev.bukkit.org/projects/worldguard) work?
