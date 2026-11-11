@@ -2,6 +2,23 @@
 ---
 
 <p align="center">
+ItemJoin-v6.1.9-RELEASE
+</p>
+
+
+## Changelog
+
+#### Added:
+
+*   **Support 26.3** ([de88d6b](https://github.com/RockinChaos/ItemJoin/commit/de88d6bfee066733e1756cd6b9016cb94c928acd))
+
+#### Fixed:
+
+*   **preserve nbt keys and types** ([7f5ff0c](https://github.com/RockinChaos/ItemJoin/commit/7f5ff0c8f86930b0f4033ba16d8e459b673b4149))
+
+---
+
+<p align="center">
 ItemJoin-v6.1.8-RELEASE
 </p>
 
